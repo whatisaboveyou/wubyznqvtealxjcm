@@ -1,0 +1,64 @@
+operator:
+  name: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorDiscardRequestBoundaryInt32TinyB2V004
+  category: SamplerSpecDecode
+  difficulty: L0
+  formula: "ngram speculative decode accept/scatter"
+  description: "20 public cases vary discard_request_boundary, token_major, and decode while exercising contract fields [discard_request_mask, token_ids, sampled_token_ids]. Include a small readable case where discard_request_mask toggles a boundary row; token_ids_mutated_inplace changes only non-discarded rows; discard_request_mask toggles only selected rows while token_ids in non-discarded rows are updated in place. The reference must numerically check outputs [token_ids_mutated_inplace[B,Len], next_token_ids[B], draft_token_ids[B,K]], not only the primary tensor."
+  shape_support: "token_ids[B,Len]; num_tokens_no_spec[B]; sampled_token_ids[B]; discard_request_mask[B]"
+  attrs:
+  - name: vocab_size
+    type: int
+    default: 11939
+    description: "Attribute from source contract: vocab_size"
+    required: false
+  - name: min_n
+    type: int
+    default: 3
+    description: "Attribute from source contract: min_n"
+    required: false
+  - name: max_n
+    type: int
+    default: 6
+    description: "Attribute from source contract: max_n"
+    required: false
+  - name: k
+    type: int
+    default: 8
+    description: "Attribute from source contract: k"
+    required: false
+  inputs:
+  - name: token_ids
+    description: "Source contract input token_ids[B,Len]"
+    dtype:
+    - int32
+  - name: num_tokens_no_spec
+    description: "Source contract input num_tokens_no_spec[B]"
+    dtype:
+    - int32
+  - name: sampled_token_ids
+    description: "Source contract input sampled_token_ids[B]"
+    dtype:
+    - int32
+  - name: discard_request_mask
+    description: "Source contract input discard_request_mask[B]"
+    dtype:
+    - int32
+  outputs:
+  - name: token_ids_mutated_inplace
+    description: "Source contract output token_ids_mutated_inplace[B,Len]"
+    dtype:
+    - int32
+  - name: next_token_ids
+    description: "Source contract output next_token_ids[B]"
+    dtype:
+    - int32
+  - name: draft_token_ids
+    description: "Source contract output draft_token_ids[B,K]"
+    dtype:
+    - int32
+  - name: num_valid_draft_tokens
+    description: "Source contract output num_valid_draft_tokens[B]"
+    dtype:
+    - int32
+  schema: sampler_spec_decode_ngram_spec_decode_decode_token_major_discard_request_boundary_int32_tiny_b2_v004(Tensor token_ids, Tensor num_tokens_no_spec, Tensor sampled_token_ids, Tensor discard_request_mask, int vocab_size=11939, int min_n=3, int max_n=6, int k=8) -> (Tensor token_ids_mutated_inplace, Tensor next_token_ids, Tensor draft_token_ids, Tensor num_valid_draft_tokens)
+  note: Materialized from the Level0 training bank with semantic, non-hash task naming.

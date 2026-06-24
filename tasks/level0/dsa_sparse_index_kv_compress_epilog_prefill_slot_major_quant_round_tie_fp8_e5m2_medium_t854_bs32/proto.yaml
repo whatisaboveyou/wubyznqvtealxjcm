@@ -1,0 +1,48 @@
+operator:
+  name: DsaSparseIndexKvCompressEpilogPrefillSlotMajorQuantRoundTieFp8E5m2MediumT854Bs32
+  category: DsaSparseIndex
+  difficulty: L0
+  formula: "KV compression epilog for selected long-context blocks"
+  description: "20 public cases vary quant_round_tie, slot_major, and prefill while exercising contract fields [round_scale_flag, quant_group_size, kv_compress_cache, x]. Include a small readable case where values are exactly half-way between quant bins; round_scale_flag changes updated quant cache values; values land exactly halfway between quant bins and round_scale_flag controls the stored int8 value. The reference must numerically check outputs [kv_compress_cache_mutated_inplace[Slots,Groups,D]], not only the primary tensor."
+  shape_support: "kv_compress_cache[Slots,Groups,D]; x[T,Groups,D]; slot_mapping[T]; quant_group_size"
+  attrs:
+  - name: quant_group_size
+    type: int
+    default: 8
+    description: "Scalar contract field from source spec: quant_group_size"
+    required: false
+  - name: quant_mode
+    type: int
+    default: 1
+    description: "Attribute from source contract: quant_mode"
+    required: false
+  - name: round_scale_flag
+    type: int
+    default: 0
+    description: "Attribute from source contract: round_scale_flag"
+    required: false
+  - name: layout
+    type: int
+    default: 3
+    description: "Attribute from source contract: layout"
+    required: false
+  inputs:
+  - name: kv_compress_cache
+    description: "Source contract input kv_compress_cache[Slots,Groups,D]"
+    dtype:
+    - float32
+  - name: x
+    description: "Source contract input x[T,Groups,D]"
+    dtype:
+    - float32
+  - name: slot_mapping
+    description: "Source contract input slot_mapping[T]"
+    dtype:
+    - int32
+  outputs:
+  - name: kv_compress_cache_mutated_inplace
+    description: "Source contract output kv_compress_cache_mutated_inplace[Slots,Groups,D]"
+    dtype:
+    - float32
+  schema: dsa_sparse_index_kv_compress_epilog_prefill_slot_major_quant_round_tie_fp8_e5m2_medium_t854_bs32(Tensor kv_compress_cache, Tensor x, Tensor slot_mapping, int quant_group_size=8, int quant_mode=1, int round_scale_flag=0, int layout=3) -> Tensor kv_compress_cache_mutated_inplace
+  note: Materialized from the Level0 training bank with semantic, non-hash task naming.

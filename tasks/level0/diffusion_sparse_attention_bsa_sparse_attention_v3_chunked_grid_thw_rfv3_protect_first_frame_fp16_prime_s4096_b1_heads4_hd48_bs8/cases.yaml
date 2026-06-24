@@ -1,0 +1,141 @@
+cases:
+- operator: DiffusionSparseAttentionBsaSparseAttentionV3ChunkedGridThwRfv3ProtectFirstFrameFp16PrimeS4096B1Heads4Hd48Bs8
+  case_id: 1
+  input_shape: [[1, 5, 247, 26], [1, 5, 247, 26], [1, 5, 247, 24], [1, 5, 16, 16], [3], [3]]
+  dtype: ["float16", "float16", "float16", "int32", "int32", "int32"]
+  attrs: {"pool_size": 16, "sparsity": 0.5, "scale": 0.196116, "input_layout": 0, "protect_first_frame": 1, "txt_len": 1023}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [0, 3], [1, 17], [1, 17]]
+  note: "rfv3_protect_first_frame-case-1-repaired-1-promoted-2073-1"
+- operator: DiffusionSparseAttentionBsaSparseAttentionV3ChunkedGridThwRfv3ProtectFirstFrameFp16PrimeS4096B1Heads4Hd48Bs8
+  case_id: 2
+  input_shape: [[1, 6, 251, 29], [1, 6, 251, 29], [1, 6, 251, 24], [1, 6, 8, 8], [3], [3]]
+  dtype: ["float16", "float16", "float16", "int32", "int32", "int32"]
+  attrs: {"pool_size": 32, "sparsity": 0.55, "scale": 0.185695, "input_layout": 0, "protect_first_frame": 1, "txt_len": 1024}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [0, 3], [1, 17], [1, 17]]
+  note: "rfv3_protect_first_frame-case-2-repaired-2-promoted-2073-2"
+- operator: DiffusionSparseAttentionBsaSparseAttentionV3ChunkedGridThwRfv3ProtectFirstFrameFp16PrimeS4096B1Heads4Hd48Bs8
+  case_id: 3
+  input_shape: [[2, 1, 16, 32], [2, 1, 16, 32], [2, 1, 16, 32], [2, 1, 4, 4], [3], [3]]
+  dtype: ["float16", "float16", "float16", "int32", "int32", "int32"]
+  attrs: {"pool_size": 4, "sparsity": 0, "scale": 0, "input_layout": 0, "protect_first_frame": 0, "txt_len": 1024}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [0, 3], [1, 6], [1, 6]]
+  note: "rfv3_protect_first_frame-case-3-repaired-3-promoted-2073-3"
+- operator: DiffusionSparseAttentionBsaSparseAttentionV3ChunkedGridThwRfv3ProtectFirstFrameFp16PrimeS4096B1Heads4Hd48Bs8
+  case_id: 4
+  input_shape: [[3, 2, 20, 34], [3, 2, 20, 34], [3, 2, 20, 32], null, [3], [3]]
+  dtype: ["float16", "float16", "float16", null, "int32", "int32"]
+  attrs: {"pool_size": 8, "sparsity": 0.05, "scale": 0.171499, "input_layout": 0, "protect_first_frame": 0, "txt_len": 1024}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], null, [1, 6], [1, 6]]
+  note: "rfv3_protect_first_frame-case-4-repaired-4-promoted-2073-4"
+- operator: DiffusionSparseAttentionBsaSparseAttentionV3ChunkedGridThwRfv3ProtectFirstFrameFp16PrimeS4096B1Heads4Hd48Bs8
+  case_id: 5
+  input_shape: [[2, 3, 24, 37], [2, 3, 24, 37], [2, 3, 24, 32], [2, 3, 2, 2], [3], [3]]
+  dtype: ["float16", "float16", "float16", "int32", "int32", "int32"]
+  attrs: {"pool_size": 16, "sparsity": 0.1, "scale": 0.164399, "input_layout": 0, "protect_first_frame": 1, "txt_len": 1023}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [0, 3], [1, 6], [1, 6]]
+  note: "rfv3_protect_first_frame-case-5-repaired-5-promoted-2073-5"
+- operator: DiffusionSparseAttentionBsaSparseAttentionV3ChunkedGridThwRfv3ProtectFirstFrameFp16PrimeS4096B1Heads4Hd48Bs8
+  case_id: 6
+  input_shape: [[3, 4, 29, 39], [3, 4, 29, 39], [3, 4, 29, 32], [3, 4, 1, 1], [3], [3]]
+  dtype: ["float16", "float16", "float16", "int32", "int32", "int32"]
+  attrs: {"pool_size": 32, "sparsity": 0.15, "scale": 0, "input_layout": 0, "protect_first_frame": 1, "txt_len": 1023}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [0, 3], [1, 7], [1, 7]]
+  note: "rfv3_protect_first_frame-case-6-repaired-6-promoted-2073-6"
+- operator: DiffusionSparseAttentionBsaSparseAttentionV3ChunkedGridThwRfv3ProtectFirstFrameFp16PrimeS4096B1Heads4Hd48Bs8
+  case_id: 7
+  input_shape: [[2, 5, 33, 42], [2, 5, 33, 42], [2, 5, 33, 40], [2, 5, 9, 9], [3], [3]]
+  dtype: ["float16", "float16", "float16", "int32", "int32", "int32"]
+  attrs: {"pool_size": 4, "sparsity": 0.2, "scale": 0.154303, "input_layout": 0, "protect_first_frame": 0, "txt_len": 1024}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [0, 3], [1, 7], [1, 7]]
+  note: "rfv3_protect_first_frame-case-7-repaired-7-promoted-2073-7"
+- operator: DiffusionSparseAttentionBsaSparseAttentionV3ChunkedGridThwRfv3ProtectFirstFrameFp16PrimeS4096B1Heads4Hd48Bs8
+  case_id: 8
+  input_shape: [[2, 6, 37, 45], [2, 6, 37, 45], [2, 6, 37, 40], null, [3], [3]]
+  dtype: ["float16", "float16", "float16", null, "int32", "int32"]
+  attrs: {"pool_size": 8, "sparsity": 0.25, "scale": 0.149071, "input_layout": 0, "protect_first_frame": 0, "txt_len": 1024}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], null, [1, 8], [1, 8]]
+  note: "rfv3_protect_first_frame-case-8-repaired-8-promoted-2073-8"
+- operator: DiffusionSparseAttentionBsaSparseAttentionV3ChunkedGridThwRfv3ProtectFirstFrameFp16PrimeS4096B1Heads4Hd48Bs8
+  case_id: 9
+  input_shape: [[3, 1, 42, 47], [3, 1, 42, 47], [3, 1, 42, 40], [3, 1, 3, 3], [3], [3]]
+  dtype: ["float16", "float16", "float16", "int32", "int32", "int32"]
+  attrs: {"pool_size": 16, "sparsity": 0.3, "scale": 0, "input_layout": 0, "protect_first_frame": 1, "txt_len": 1024}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [0, 3], [1, 8], [1, 8]]
+  note: "rfv3_protect_first_frame-case-9-repaired-9-promoted-2073-9"
+- operator: DiffusionSparseAttentionBsaSparseAttentionV3ChunkedGridThwRfv3ProtectFirstFrameFp16PrimeS4096B1Heads4Hd48Bs8
+  case_id: 10
+  input_shape: [[4, 2, 46, 50], [4, 2, 46, 50], [4, 2, 46, 48], [4, 2, 2, 2], [3], [3]]
+  dtype: ["float16", "float16", "float16", "int32", "int32", "int32"]
+  attrs: {"pool_size": 32, "sparsity": 0.35, "scale": 0.141421, "input_layout": 0, "protect_first_frame": 1, "txt_len": 1023}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [0, 3], [1, 8], [1, 8]]
+  note: "rfv3_protect_first_frame-case-10-repaired-10-promoted-2073-10"
+- operator: DiffusionSparseAttentionBsaSparseAttentionV3ChunkedGridThwRfv3ProtectFirstFrameFp16PrimeS4096B1Heads4Hd48Bs8
+  case_id: 11
+  input_shape: [[5, 3, 50, 52], [5, 3, 50, 52], [5, 3, 50, 48], [5, 3, 13, 13], [3], [3]]
+  dtype: ["float16", "float16", "float16", "int32", "int32", "int32"]
+  attrs: {"pool_size": 4, "sparsity": 0.4, "scale": 0.138675, "input_layout": 0, "protect_first_frame": 0, "txt_len": 1023}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [0, 3], [1, 9], [1, 9]]
+  note: "rfv3_protect_first_frame-case-11-repaired-11-promoted-2073-11"
+- operator: DiffusionSparseAttentionBsaSparseAttentionV3ChunkedGridThwRfv3ProtectFirstFrameFp16PrimeS4096B1Heads4Hd48Bs8
+  case_id: 12
+  input_shape: [[1, 4, 55, 55], [1, 4, 55, 55], [1, 4, 55, 48], null, [3], [3]]
+  dtype: ["float16", "float16", "float16", null, "int32", "int32"]
+  attrs: {"pool_size": 8, "sparsity": 0.45, "scale": 0, "input_layout": 0, "protect_first_frame": 0, "txt_len": 1024}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], null, [1, 9], [1, 9]]
+  note: "rfv3_protect_first_frame-case-12-repaired-12-promoted-2073-12"
+- operator: DiffusionSparseAttentionBsaSparseAttentionV3ChunkedGridThwRfv3ProtectFirstFrameFp16PrimeS4096B1Heads4Hd48Bs8
+  case_id: 13
+  input_shape: [[3, 5, 59, 58], [3, 5, 59, 58], [3, 5, 59, 56], [3, 5, 4, 4], [3], [3]]
+  dtype: ["float16", "float16", "float16", "int32", "int32", "int32"]
+  attrs: {"pool_size": 16, "sparsity": 0.5, "scale": 0.131306, "input_layout": 0, "protect_first_frame": 1, "txt_len": 1024}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [0, 3], [1, 9], [1, 9]]
+  note: "rfv3_protect_first_frame-case-13-repaired-13-promoted-2073-13"
+- operator: DiffusionSparseAttentionBsaSparseAttentionV3ChunkedGridThwRfv3ProtectFirstFrameFp16PrimeS4096B1Heads4Hd48Bs8
+  case_id: 14
+  input_shape: [[4, 6, 63, 60], [4, 6, 63, 60], [4, 6, 63, 56], [4, 6, 2, 2], [4], [4]]
+  dtype: ["float16", "float16", "float16", "int32", "int32", "int32"]
+  attrs: {"pool_size": 32, "sparsity": 0.55, "scale": 0.129099, "input_layout": 0, "protect_first_frame": 1, "txt_len": 1024}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [0, 3], [1, 9], [1, 9]]
+  note: "rfv3_protect_first_frame-case-14-repaired-14-promoted-2073-14"
+- operator: DiffusionSparseAttentionBsaSparseAttentionV3ChunkedGridThwRfv3ProtectFirstFrameFp16PrimeS4096B1Heads4Hd48Bs8
+  case_id: 15
+  input_shape: [[6, 1, 68, 63], [6, 1, 68, 63], [6, 1, 68, 56], [6, 1, 17, 17], [3], [3]]
+  dtype: ["float16", "float16", "float16", "int32", "int32", "int32"]
+  attrs: {"pool_size": 4, "sparsity": 0, "scale": 0, "input_layout": 0, "protect_first_frame": 0, "txt_len": 1023}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [0, 3], [1, 10], [1, 10]]
+  note: "rfv3_protect_first_frame-case-15-repaired-15-promoted-2073-15"
+- operator: DiffusionSparseAttentionBsaSparseAttentionV3ChunkedGridThwRfv3ProtectFirstFrameFp16PrimeS4096B1Heads4Hd48Bs8
+  case_id: 16
+  input_shape: [[1, 2, 72, 65], [1, 2, 72, 65], [1, 2, 72, 64], null, [3], [3]]
+  dtype: ["float16", "float16", "float16", null, "int32", "int32"]
+  attrs: {"pool_size": 8, "sparsity": 0.05, "scale": 0.124035, "input_layout": 0, "protect_first_frame": 0, "txt_len": 1023}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], null, [1, 10], [1, 10]]
+  note: "rfv3_protect_first_frame-case-16-repaired-16-promoted-2073-16"
+- operator: DiffusionSparseAttentionBsaSparseAttentionV3ChunkedGridThwRfv3ProtectFirstFrameFp16PrimeS4096B1Heads4Hd48Bs8
+  case_id: 17
+  input_shape: [[3, 3, 76, 68], [3, 3, 76, 68], [3, 3, 76, 64], [3, 3, 5, 5], [3], [3]]
+  dtype: ["float16", "float16", "float16", "int32", "int32", "int32"]
+  attrs: {"pool_size": 16, "sparsity": 0.1, "scale": 0.121268, "input_layout": 0, "protect_first_frame": 1, "txt_len": 1024}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [0, 3], [1, 10], [1, 10]]
+  note: "rfv3_protect_first_frame-case-17-repaired-17-promoted-2073-17"
+- operator: DiffusionSparseAttentionBsaSparseAttentionV3ChunkedGridThwRfv3ProtectFirstFrameFp16PrimeS4096B1Heads4Hd48Bs8
+  case_id: 18
+  input_shape: [[4, 4, 81, 71], [4, 4, 81, 71], [4, 4, 81, 64], [4, 4, 3, 3], [3], [3]]
+  dtype: ["float16", "float16", "float16", "int32", "int32", "int32"]
+  attrs: {"pool_size": 32, "sparsity": 0.15, "scale": 0, "input_layout": 0, "protect_first_frame": 1, "txt_len": 1024}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [0, 3], [1, 11], [1, 11]]
+  note: "rfv3_protect_first_frame-case-18-repaired-18-promoted-2073-18"
+- operator: DiffusionSparseAttentionBsaSparseAttentionV3ChunkedGridThwRfv3ProtectFirstFrameFp16PrimeS4096B1Heads4Hd48Bs8
+  case_id: 19
+  input_shape: [[5, 5, 85, 73], [5, 5, 85, 73], [5, 5, 85, 72], [5, 5, 22, 22], [5], [5]]
+  dtype: ["float16", "float16", "float16", "int32", "int32", "int32"]
+  attrs: {"pool_size": 4, "sparsity": 0.2, "scale": 0.117041, "input_layout": 0, "protect_first_frame": 0, "txt_len": 1024}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [0, 3], [1, 11], [1, 11]]
+  note: "rfv3_protect_first_frame-case-19-repaired-19-promoted-2073-19"
+- operator: DiffusionSparseAttentionBsaSparseAttentionV3ChunkedGridThwRfv3ProtectFirstFrameFp16PrimeS4096B1Heads4Hd48Bs8
+  case_id: 20
+  input_shape: [[2, 6, 89, 76], [2, 6, 89, 76], [2, 6, 89, 72], null, [3], [3]]
+  dtype: ["float16", "float16", "float16", null, "int32", "int32"]
+  attrs: {"pool_size": 8, "sparsity": 0.25, "scale": 0.114708, "input_layout": 0, "protect_first_frame": 0, "txt_len": 1023}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], null, [1, 11], [1, 11]]
+  note: "rfv3_protect_first_frame-case-20-repaired-20-promoted-2073-20"

@@ -1,0 +1,80 @@
+operator:
+  name: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsShortFinalChunkUint8MediumS310B1
+  category: RetrievalSampling
+  difficulty: L0
+  formula: "bit-packed Hamming distance top-k retrieval via convert_hamming_dist_top_k_output/aclnnHammingDistTopK"
+  description: "20 public cases vary short_final_chunk, packed_words, and retrieval_query while exercising contract fields [seq_len, chunk_size, max_seq_len]. Include a small readable case where seq_len % chunk_size != 0; final retrieval chunk masks padded key positions; seq_len leaves a final retrieval chunk shorter than chunk_size and the output tensor must ignore padded keys. The reference must numerically check outputs [topk_indices[B,K]], not only the primary tensor."
+  shape_support: "hashq[B,Words]; hashk_cache[Blocks,Words]; hashk_cache_rope[Blocks,Words]; topN; seq_len[B]; chunk_size?; block_table[B,MaxBlocks]?; mask[B,Blocks]?; indices[B,Blocks]?"
+  attrs:
+  - name: topN
+    type: int
+    default: 3
+    description: "Scalar contract field from source spec: topN"
+    required: false
+  - name: chunk_size
+    type: int
+    default: 6
+    description: "Scalar contract field from source spec: chunk_size?"
+    required: false
+  - name: max_seq_len
+    type: int
+    default: 31
+    description: "Attribute from source contract: max_seq_len"
+    required: false
+  - name: sink
+    type: int
+    default: 0
+    description: "Attribute from source contract: sink"
+    required: false
+  - name: recent
+    type: int
+    default: 6
+    description: "Attribute from source contract: recent"
+    required: false
+  - name: support_offload
+    type: int
+    default: 1
+    description: "Attribute from source contract: support_offload"
+    required: false
+  inputs:
+  - name: hashq
+    description: "Source contract input hashq[B,Words]"
+    dtype:
+    - uint8
+  - name: hashk_cache
+    description: "Source contract input hashk_cache[Blocks,Words]"
+    dtype:
+    - uint8
+  - name: hashk_cache_rope
+    description: "Source contract input hashk_cache_rope[Blocks,Words]"
+    dtype:
+    - uint8
+  - name: seq_len
+    description: "Source contract input seq_len[B]"
+    dtype:
+    - int32
+  - name: block_table
+    description: "Source contract input block_table[B,MaxBlocks]?"
+    dtype:
+    - int32
+    required: false
+    nullable: true
+  - name: mask
+    description: "Source contract input mask[B,Blocks]?"
+    dtype:
+    - int32
+    required: false
+    nullable: true
+  - name: indices
+    description: "Source contract input indices[B,Blocks]?"
+    dtype:
+    - int32
+    required: false
+    nullable: true
+  outputs:
+  - name: topk_indices
+    description: "Source contract output topk_indices[B,K]"
+    dtype:
+    - int32
+  schema: retrieval_sampling_hamming_dist_top_k_retrieval_query_packed_words_short_final_chunk_uint8_medium_s310_b1(Tensor hashq, Tensor hashk_cache, Tensor hashk_cache_rope, Tensor seq_len, Tensor block_table, Tensor mask, Tensor indices, int topN=3, int chunk_size=6, int max_seq_len=31, int sink=0, int recent=6, int support_offload=1) -> Tensor topk_indices
+  note: Materialized from the Level0 training bank with semantic, non-hash task naming.

@@ -1,0 +1,141 @@
+cases:
+- operator: DsaSparseIndexKvCompressEpilogSingleTokenSlotMajorQuantRoundTieFp8E5m2ManyHeadsT104Bs32
+  case_id: 1
+  input_shape: [[8, 1, 45], [103, 1, 45], [103]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 1, "round_scale_flag": 0, "layout": 1, "quant_group_size": 2}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "quant_round_tie-case-1-repaired-1-promoted-816-1"
+- operator: DsaSparseIndexKvCompressEpilogSingleTokenSlotMajorQuantRoundTieFp8E5m2ManyHeadsT104Bs32
+  case_id: 2
+  input_shape: [[8, 2, 27], [104, 2, 27], [104]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 2, "round_scale_flag": 0, "layout": 2, "quant_group_size": 4}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "quant_round_tie-case-2-repaired-2-promoted-816-2"
+- operator: DsaSparseIndexKvCompressEpilogSingleTokenSlotMajorQuantRoundTieFp8E5m2ManyHeadsT104Bs32
+  case_id: 3
+  input_shape: [[8, 1, 40], [105, 1, 40], [105]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 0, "round_scale_flag": 1, "layout": 3, "quant_group_size": 8}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "quant_round_tie-case-3-repaired-3-promoted-816-3"
+- operator: DsaSparseIndexKvCompressEpilogSingleTokenSlotMajorQuantRoundTieFp8E5m2ManyHeadsT104Bs32
+  case_id: 4
+  input_shape: [[8, 3, 22], [106, 3, 22], [106]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 1, "round_scale_flag": 1, "layout": 0, "quant_group_size": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "quant_round_tie-case-4-repaired-4-promoted-816-4"
+- operator: DsaSparseIndexKvCompressEpilogSingleTokenSlotMajorQuantRoundTieFp8E5m2ManyHeadsT104Bs32
+  case_id: 5
+  input_shape: [[8, 1, 35], [102, 1, 35], [102]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 2, "round_scale_flag": 1, "layout": 1, "quant_group_size": 2}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "quant_round_tie-case-5-repaired-5-promoted-816-5"
+- operator: DsaSparseIndexKvCompressEpilogSingleTokenSlotMajorQuantRoundTieFp8E5m2ManyHeadsT104Bs32
+  case_id: 6
+  input_shape: [[9, 1, 17], [103, 1, 17], [103]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 0, "round_scale_flag": 0, "layout": 2, "quant_group_size": 4}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "quant_round_tie-case-6-repaired-6-promoted-816-6"
+- operator: DsaSparseIndexKvCompressEpilogSingleTokenSlotMajorQuantRoundTieFp8E5m2ManyHeadsT104Bs32
+  case_id: 7
+  input_shape: [[9, 2, 30], [104, 2, 30], [104]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 1, "round_scale_flag": 0, "layout": 3, "quant_group_size": 8}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "quant_round_tie-case-7-repaired-7-promoted-816-7"
+- operator: DsaSparseIndexKvCompressEpilogSingleTokenSlotMajorQuantRoundTieFp8E5m2ManyHeadsT104Bs32
+  case_id: 8
+  input_shape: [[9, 1, 43], [105, 1, 43], [105]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 2, "round_scale_flag": 0, "layout": 0, "quant_group_size": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "quant_round_tie-case-8-repaired-8-promoted-816-8"
+- operator: DsaSparseIndexKvCompressEpilogSingleTokenSlotMajorQuantRoundTieFp8E5m2ManyHeadsT104Bs32
+  case_id: 9
+  input_shape: [[9, 3, 25], [106, 3, 25], [106]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 0, "round_scale_flag": 1, "layout": 1, "quant_group_size": 2}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "quant_round_tie-case-9-repaired-9-promoted-816-9"
+- operator: DsaSparseIndexKvCompressEpilogSingleTokenSlotMajorQuantRoundTieFp8E5m2ManyHeadsT104Bs32
+  case_id: 10
+  input_shape: [[9, 1, 38], [102, 1, 38], [102]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 1, "round_scale_flag": 1, "layout": 2, "quant_group_size": 4}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "quant_round_tie-case-10-repaired-10-promoted-816-10"
+- operator: DsaSparseIndexKvCompressEpilogSingleTokenSlotMajorQuantRoundTieFp8E5m2ManyHeadsT104Bs32
+  case_id: 11
+  input_shape: [[10, 1, 20], [103, 1, 20], [103]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 2, "round_scale_flag": 1, "layout": 3, "quant_group_size": 8}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "quant_round_tie-case-11-repaired-11-promoted-816-11"
+- operator: DsaSparseIndexKvCompressEpilogSingleTokenSlotMajorQuantRoundTieFp8E5m2ManyHeadsT104Bs32
+  case_id: 12
+  input_shape: [[10, 2, 33], [104, 2, 33], [104]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 0, "round_scale_flag": 0, "layout": 0, "quant_group_size": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "quant_round_tie-case-12-repaired-12-promoted-816-12"
+- operator: DsaSparseIndexKvCompressEpilogSingleTokenSlotMajorQuantRoundTieFp8E5m2ManyHeadsT104Bs32
+  case_id: 13
+  input_shape: [[10, 1, 46], [105, 1, 46], [105]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 1, "round_scale_flag": 0, "layout": 1, "quant_group_size": 2}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "quant_round_tie-case-13-repaired-13-promoted-816-13"
+- operator: DsaSparseIndexKvCompressEpilogSingleTokenSlotMajorQuantRoundTieFp8E5m2ManyHeadsT104Bs32
+  case_id: 14
+  input_shape: [[10, 3, 28], [106, 3, 28], [106]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 2, "round_scale_flag": 0, "layout": 2, "quant_group_size": 4}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "quant_round_tie-case-14-repaired-14-promoted-816-14"
+- operator: DsaSparseIndexKvCompressEpilogSingleTokenSlotMajorQuantRoundTieFp8E5m2ManyHeadsT104Bs32
+  case_id: 15
+  input_shape: [[10, 1, 41], [102, 1, 41], [102]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 0, "round_scale_flag": 1, "layout": 3, "quant_group_size": 8}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "quant_round_tie-case-15-repaired-15-promoted-816-15"
+- operator: DsaSparseIndexKvCompressEpilogSingleTokenSlotMajorQuantRoundTieFp8E5m2ManyHeadsT104Bs32
+  case_id: 16
+  input_shape: [[11, 1, 23], [103, 1, 23], [103]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 1, "round_scale_flag": 1, "layout": 0, "quant_group_size": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "quant_round_tie-case-16-repaired-16-promoted-816-16"
+- operator: DsaSparseIndexKvCompressEpilogSingleTokenSlotMajorQuantRoundTieFp8E5m2ManyHeadsT104Bs32
+  case_id: 17
+  input_shape: [[11, 2, 36], [104, 2, 36], [104]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 2, "round_scale_flag": 1, "layout": 1, "quant_group_size": 2}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "quant_round_tie-case-17-repaired-17-promoted-816-17"
+- operator: DsaSparseIndexKvCompressEpilogSingleTokenSlotMajorQuantRoundTieFp8E5m2ManyHeadsT104Bs32
+  case_id: 18
+  input_shape: [[11, 1, 18], [105, 1, 18], [105]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 0, "round_scale_flag": 0, "layout": 2, "quant_group_size": 4}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "quant_round_tie-case-18-repaired-18-promoted-816-18"
+- operator: DsaSparseIndexKvCompressEpilogSingleTokenSlotMajorQuantRoundTieFp8E5m2ManyHeadsT104Bs32
+  case_id: 19
+  input_shape: [[11, 3, 31], [106, 3, 31], [106]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 1, "round_scale_flag": 0, "layout": 3, "quant_group_size": 8}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "quant_round_tie-case-19-repaired-19-promoted-816-19"
+- operator: DsaSparseIndexKvCompressEpilogSingleTokenSlotMajorQuantRoundTieFp8E5m2ManyHeadsT104Bs32
+  case_id: 20
+  input_shape: [[11, 1, 44], [102, 1, 44], [102]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 2, "round_scale_flag": 0, "layout": 0, "quant_group_size": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "quant_round_tie-case-20-repaired-20-promoted-816-20"

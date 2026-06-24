@@ -1,0 +1,141 @@
+cases:
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsKeyBlockTableGapUint8LargeS1568B1
+  case_id: 1
+  input_shape: [[1, 7], [24, 7], [24, 7], [1], [1, 24], [1, 24], [1, 24]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 26, "sink": 2, "recent": 0, "support_offload": 1, "topN": 3, "chunk_size": 4}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "key_block_table_gap-case-1-repaired-1-promoted-4829-1"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsKeyBlockTableGapUint8LargeS1568B1
+  case_id: 2
+  input_shape: [[1, 10], [38, 10], [38, 10], [1], [1, 38], [1, 38], [1, 38]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 42, "sink": 0, "recent": 5, "support_offload": 1, "topN": 8, "chunk_size": 3}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "key_block_table_gap-case-2-repaired-2-promoted-4829-2"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsKeyBlockTableGapUint8LargeS1568B1
+  case_id: 3
+  input_shape: [[2, 8], [23, 8], [23, 8], [2], [2, 23], [2, 23], [2, 23]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 29, "sink": 1, "recent": 1, "support_offload": 0, "topN": 5, "chunk_size": 2}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "key_block_table_gap-case-3-repaired-3-promoted-4829-3"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsKeyBlockTableGapUint8LargeS1568B1
+  case_id: 4
+  input_shape: [[3, 6], [37, 6], [37, 6], [3], null, null, null]
+  dtype: ["uint8", "uint8", "uint8", "int32", null, null, null]
+  attrs: {"max_seq_len": 45, "sink": 2, "recent": 5, "support_offload": 1, "topN": 2, "chunk_size": 1}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], null, null, null]
+  note: "key_block_table_gap-case-4-repaired-4-promoted-4829-4"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsKeyBlockTableGapUint8LargeS1568B1
+  case_id: 5
+  input_shape: [[1, 9], [17, 9], [17, 9], [1], [1, 17], [1, 17], [1, 17]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 27, "sink": 0, "recent": 2, "support_offload": 1, "topN": 7, "chunk_size": 7}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "key_block_table_gap-case-5-repaired-5-promoted-4829-5"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsKeyBlockTableGapUint8LargeS1568B1
+  case_id: 6
+  input_shape: [[2, 7], [31, 7], [31, 7], [2], [2, 31], [2, 31], [2, 31]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 32, "sink": 1, "recent": 6, "support_offload": 0, "topN": 4, "chunk_size": 6}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "key_block_table_gap-case-6-repaired-6-promoted-4829-6"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsKeyBlockTableGapUint8LargeS1568B1
+  case_id: 7
+  input_shape: [[2, 10], [45, 10], [45, 10], [2], [2, 45], [2, 45], [2, 45]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 48, "sink": 2, "recent": 2, "support_offload": 0, "topN": 1, "chunk_size": 5}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "key_block_table_gap-case-7-repaired-7-promoted-4829-7"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsKeyBlockTableGapUint8LargeS1568B1
+  case_id: 8
+  input_shape: [[2, 8], [30, 8], [30, 8], [2], null, null, null]
+  dtype: ["uint8", "uint8", "uint8", "int32", null, null, null]
+  attrs: {"max_seq_len": 35, "sink": 0, "recent": 7, "support_offload": 1, "topN": 6, "chunk_size": 4}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], null, null, null]
+  note: "key_block_table_gap-case-8-repaired-8-promoted-4829-8"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsKeyBlockTableGapUint8LargeS1568B1
+  case_id: 9
+  input_shape: [[3, 6], [44, 6], [44, 6], [3], [3, 44], [3, 44], [3, 44]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 51, "sink": 1, "recent": 3, "support_offload": 0, "topN": 3, "chunk_size": 3}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "key_block_table_gap-case-9-repaired-9-promoted-4829-9"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsKeyBlockTableGapUint8LargeS1568B1
+  case_id: 10
+  input_shape: [[2, 9], [24, 9], [24, 9], [2], [2, 24], [2, 24], [2, 24]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 33, "sink": 2, "recent": 7, "support_offload": 0, "topN": 8, "chunk_size": 2}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "key_block_table_gap-case-10-repaired-10-promoted-4829-10"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsKeyBlockTableGapUint8LargeS1568B1
+  case_id: 11
+  input_shape: [[3, 7], [38, 7], [38, 7], [3], [3, 38], [3, 38], [3, 38]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 38, "sink": 0, "recent": 4, "support_offload": 1, "topN": 5, "chunk_size": 1}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "key_block_table_gap-case-11-repaired-11-promoted-4829-11"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsKeyBlockTableGapUint8LargeS1568B1
+  case_id: 12
+  input_shape: [[1, 10], [23, 10], [23, 10], [1], null, null, null]
+  dtype: ["uint8", "uint8", "uint8", "int32", null, null, null]
+  attrs: {"max_seq_len": 25, "sink": 1, "recent": 0, "support_offload": 1, "topN": 2, "chunk_size": 7}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], null, null, null]
+  note: "key_block_table_gap-case-12-repaired-12-promoted-4829-12"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsKeyBlockTableGapUint8LargeS1568B1
+  case_id: 13
+  input_shape: [[3, 8], [37, 8], [37, 8], [3], [3, 37], [3, 37], [3, 37]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 41, "sink": 2, "recent": 4, "support_offload": 0, "topN": 7, "chunk_size": 6}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "key_block_table_gap-case-13-repaired-13-promoted-4829-13"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsKeyBlockTableGapUint8LargeS1568B1
+  case_id: 14
+  input_shape: [[4, 6], [22, 6], [22, 6], [4], [4, 22], [4, 22], [4, 22]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 28, "sink": 0, "recent": 1, "support_offload": 1, "topN": 4, "chunk_size": 5}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "key_block_table_gap-case-14-repaired-14-promoted-4829-14"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsKeyBlockTableGapUint8LargeS1568B1
+  case_id: 15
+  input_shape: [[3, 9], [31, 9], [31, 9], [3], [3, 31], [3, 31], [3, 31]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 39, "sink": 1, "recent": 5, "support_offload": 1, "topN": 1, "chunk_size": 4}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "key_block_table_gap-case-15-repaired-15-promoted-4829-15"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsKeyBlockTableGapUint8LargeS1568B1
+  case_id: 16
+  input_shape: [[1, 7], [45, 7], [45, 7], [1], null, null, null]
+  dtype: ["uint8", "uint8", "uint8", "int32", null, null, null]
+  attrs: {"max_seq_len": 55, "sink": 2, "recent": 1, "support_offload": 0, "topN": 6, "chunk_size": 3}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], null, null, null]
+  note: "key_block_table_gap-case-16-repaired-16-promoted-4829-16"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsKeyBlockTableGapUint8LargeS1568B1
+  case_id: 17
+  input_shape: [[3, 10], [30, 10], [30, 10], [3], [3, 30], [3, 30], [3, 30]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 31, "sink": 0, "recent": 6, "support_offload": 0, "topN": 3, "chunk_size": 2}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "key_block_table_gap-case-17-repaired-17-promoted-4829-17"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsKeyBlockTableGapUint8LargeS1568B1
+  case_id: 18
+  input_shape: [[4, 8], [44, 8], [44, 8], [4], [4, 44], [4, 44], [4, 44]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 47, "sink": 1, "recent": 2, "support_offload": 1, "topN": 8, "chunk_size": 1}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "key_block_table_gap-case-18-repaired-18-promoted-4829-18"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsKeyBlockTableGapUint8LargeS1568B1
+  case_id: 19
+  input_shape: [[5, 6], [29, 6], [29, 6], [5], [5, 29], [5, 29], [5, 29]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 34, "sink": 2, "recent": 6, "support_offload": 0, "topN": 5, "chunk_size": 7}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "key_block_table_gap-case-19-repaired-19-promoted-4829-19"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsKeyBlockTableGapUint8LargeS1568B1
+  case_id: 20
+  input_shape: [[1, 9], [38, 9], [38, 9], [1], null, null, null]
+  dtype: ["uint8", "uint8", "uint8", "int32", null, null, null]
+  attrs: {"max_seq_len": 45, "sink": 0, "recent": 3, "support_offload": 0, "topN": 2, "chunk_size": 6}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], null, null, null]
+  note: "key_block_table_gap-case-20-repaired-20-promoted-4829-20"

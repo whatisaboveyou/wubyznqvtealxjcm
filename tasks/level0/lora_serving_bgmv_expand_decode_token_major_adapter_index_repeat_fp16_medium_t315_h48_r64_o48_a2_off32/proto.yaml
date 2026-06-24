@@ -1,0 +1,42 @@
+operator:
+  name: LoraServingBgmvExpandDecodeTokenMajorAdapterIndexRepeatFp16MediumT315H48R64O48A2Off32
+  category: LoraServing
+  difficulty: L0
+  formula: "LoRA decode adapter B slice accumulation"
+  description: "20 public cases vary adapter_index_repeat, token_major, and decode while exercising contract fields [indices, weight, y]. Include a small readable case where indices contain repeated and interleaved adapter ids; each token gathers its own LoRA-B weight before accumulating into y_out; decode batch repeats one adapter id while interleaving a different adapter, so bgmv_expand must gather per-token LoRA-B weights from indices. The reference must numerically check outputs [y_out[T,O]], not only the primary tensor."
+  shape_support: "x[T,R]; weight[N,O,R]; indices[T]; y[T,O]"
+  attrs:
+  - name: slice_offset
+    type: int
+    default: 32
+    description: "Attribute from source contract: slice_offset"
+    required: false
+  - name: slice_size
+    type: int
+    default: 16
+    description: "Attribute from source contract: slice_size"
+    required: false
+  inputs:
+  - name: x
+    description: "Source contract input x[T,R]"
+    dtype:
+    - float16
+  - name: weight
+    description: "Source contract input weight[N,O,R]"
+    dtype:
+    - float16
+  - name: indices
+    description: "Source contract input indices[T]"
+    dtype:
+    - int32
+  - name: y
+    description: "Source contract input y[T,O]"
+    dtype:
+    - float16
+  outputs:
+  - name: y_out
+    description: "Source contract output y_out[T,O]"
+    dtype:
+    - float16
+  schema: lora_serving_bgmv_expand_decode_token_major_adapter_index_repeat_fp16_medium_t315_h48_r64_o48_a2_off32(Tensor x, Tensor weight, Tensor indices, Tensor y, int slice_offset=32, int slice_size=16) -> Tensor y_out
+  note: Training-ready Level0 serving-contract task with verifier coverage and pruned duplicate signatures.

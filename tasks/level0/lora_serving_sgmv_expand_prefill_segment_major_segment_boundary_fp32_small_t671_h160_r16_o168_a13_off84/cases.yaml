@@ -1,0 +1,161 @@
+cases:
+- operator: LoraServingSgmvExpandPrefillSegmentMajorSegmentBoundaryFp32SmallT671H160R16O168A13Off84
+  case_id: 1
+  input_shape: [[670, 14], [8, 178, 14], [3], [3], [670, 178]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"slice_offset": 83, "slice_size": 82}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [1, 3], [223, 224], [-0.25, 0.25]]
+  input_values: [null, null, [1, 2, 3], [224, 223, 223], null]
+  note: "segment_boundary-case-1-repaired-1-lora-diverse-1-segment-values"
+- operator: LoraServingSgmvExpandPrefillSegmentMajorSegmentBoundaryFp32SmallT671H160R16O168A13Off84
+  case_id: 2
+  input_shape: [[671, 15], [8, 188, 15], [4], [4], [671, 188]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"slice_offset": 84, "slice_size": 83}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [2, 5], [167, 168], [-0.25, 0.25]]
+  input_values: [null, null, [2, 3, 4, 5], [168, 168, 168, 167], null]
+  note: "segment_boundary-case-2-repaired-2-lora-diverse-2-segment-values"
+- operator: LoraServingSgmvExpandPrefillSegmentMajorSegmentBoundaryFp32SmallT671H160R16O168A13Off84
+  case_id: 3
+  input_shape: [[672, 16], [8, 148, 16], [5], [5], [672, 148]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"slice_offset": 85, "slice_size": 63}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [3, 7], [134, 135], [-0.25, 0.25]]
+  input_values: [null, null, [3, 4, 5, 6, 7], [135, 135, 134, 134, 134], null]
+  note: "segment_boundary-case-3-repaired-3-lora-diverse-3-segment-values"
+- operator: LoraServingSgmvExpandPrefillSegmentMajorSegmentBoundaryFp32SmallT671H160R16O168A13Off84
+  case_id: 4
+  input_shape: [[673, 17], [8, 158, 17], [6], [6], [673, 158]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"slice_offset": 86, "slice_size": 72}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 7], [112, 113], [-0.25, 0.25]]
+  input_values: [null, null, [4, 5, 6, 7, 0, 1], [113, 112, 112, 112, 112, 112], null]
+  note: "segment_boundary-case-4-repaired-4-lora-diverse-4-segment-values"
+- operator: LoraServingSgmvExpandPrefillSegmentMajorSegmentBoundaryFp32SmallT671H160R16O168A13Off84
+  case_id: 5
+  input_shape: [[669, 18], [8, 168, 18], [2], [2], [669, 168]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"slice_offset": 82, "slice_size": 86}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [5, 6], [334, 335], [-0.25, 0.25]]
+  input_values: [null, null, [5, 6], [335, 334], null]
+  note: "segment_boundary-case-5-repaired-5-lora-diverse-5-segment-values"
+- operator: LoraServingSgmvExpandPrefillSegmentMajorSegmentBoundaryFp32SmallT671H160R16O168A13Off84
+  case_id: 6
+  input_shape: [[674, 19], [8, 178, 19], [3], [3], [674, 178]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"slice_offset": 83, "slice_size": 87}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 7], [224, 225], [-0.25, 0.25]]
+  input_values: [null, null, [6, 7, 0], [225, 225, 224], null]
+  note: "segment_boundary-case-6-repaired-6-lora-diverse-6-segment-values"
+- operator: LoraServingSgmvExpandPrefillSegmentMajorSegmentBoundaryFp32SmallT671H160R16O168A13Off84
+  case_id: 7
+  input_shape: [[718, 13], [8, 188, 13], [4], [4], [718, 188]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"slice_offset": 84, "slice_size": 81}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 7], [179, 180], [-0.25, 0.25]]
+  input_values: [null, null, [7, 0, 1, 2], [180, 180, 179, 179], null]
+  note: "segment_boundary-case-7-repaired-7-lora-diverse-7-segment-values"
+- operator: LoraServingSgmvExpandPrefillSegmentMajorSegmentBoundaryFp32SmallT671H160R16O168A13Off84
+  case_id: 8
+  input_shape: [[675, 14], [8, 148, 14], [5], [5], [675, 148]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"slice_offset": 85, "slice_size": 63}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [135, 135], [-0.25, 0.25]]
+  input_values: [null, null, [0, 1, 2, 3, 4], [135, 135, 135, 135, 135], null]
+  note: "segment_boundary-case-8-repaired-8-lora-diverse-8-segment-values"
+- operator: LoraServingSgmvExpandPrefillSegmentMajorSegmentBoundaryFp32SmallT671H160R16O168A13Off84
+  case_id: 9
+  input_shape: [[721, 15], [8, 158, 15], [6], [6], [721, 158]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"slice_offset": 86, "slice_size": 72}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [1, 6], [120, 121], [-0.25, 0.25]]
+  input_values: [null, null, [1, 2, 3, 4, 5, 6], [121, 120, 120, 120, 120, 120], null]
+  note: "segment_boundary-case-9-repaired-9-lora-diverse-9-segment-values"
+- operator: LoraServingSgmvExpandPrefillSegmentMajorSegmentBoundaryFp32SmallT671H160R16O168A13Off84
+  case_id: 10
+  input_shape: [[720, 16], [8, 168, 16], [2], [2], [720, 168]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"slice_offset": 82, "slice_size": 84}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [2, 3], [360, 360], [-0.25, 0.25]]
+  input_values: [null, null, [2, 3], [360, 360], null]
+  note: "segment_boundary-case-10-repaired-10-lora-diverse-10-segment-values"
+- operator: LoraServingSgmvExpandPrefillSegmentMajorSegmentBoundaryFp32SmallT671H160R16O168A13Off84
+  case_id: 11
+  input_shape: [[676, 17], [8, 178, 17], [3], [3], [676, 178]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"slice_offset": 83, "slice_size": 85}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [3, 5], [225, 226], [-0.25, 0.25]]
+  input_values: [null, null, [3, 4, 5], [226, 225, 225], null]
+  note: "segment_boundary-case-11-repaired-11-lora-diverse-11-segment-values"
+- operator: LoraServingSgmvExpandPrefillSegmentMajorSegmentBoundaryFp32SmallT671H160R16O168A13Off84
+  case_id: 12
+  input_shape: [[725, 18], [8, 188, 18], [4], [4], [725, 188]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"slice_offset": 84, "slice_size": 86}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [4, 7], [181, 182], [-0.25, 0.25]]
+  input_values: [null, null, [4, 5, 6, 7], [182, 181, 181, 181], null]
+  note: "segment_boundary-case-12-repaired-12-lora-diverse-12-segment-values"
+- operator: LoraServingSgmvExpandPrefillSegmentMajorSegmentBoundaryFp32SmallT671H160R16O168A13Off84
+  case_id: 13
+  input_shape: [[677, 19], [8, 148, 19], [5], [5], [677, 148]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"slice_offset": 85, "slice_size": 63}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 7], [135, 136], [-0.25, 0.25]]
+  input_values: [null, null, [5, 6, 7, 0, 1], [136, 136, 135, 135, 135], null]
+  note: "segment_boundary-case-13-repaired-13-lora-diverse-13-segment-values"
+- operator: LoraServingSgmvExpandPrefillSegmentMajorSegmentBoundaryFp32SmallT671H160R16O168A13Off84
+  case_id: 14
+  input_shape: [[728, 13], [8, 158, 13], [6], [6], [728, 158]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"slice_offset": 86, "slice_size": 72}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 7], [121, 122], [-0.25, 0.25]]
+  input_values: [null, null, [6, 7, 0, 1, 2, 3], [122, 122, 121, 121, 121, 121], null]
+  note: "segment_boundary-case-14-repaired-14-lora-diverse-14-segment-values"
+- operator: LoraServingSgmvExpandPrefillSegmentMajorSegmentBoundaryFp32SmallT671H160R16O168A13Off84
+  case_id: 15
+  input_shape: [[817, 14], [8, 168, 14], [2], [2], [817, 168]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"slice_offset": 82, "slice_size": 82}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 7], [408, 409], [-0.25, 0.25]]
+  input_values: [null, null, [7, 0], [409, 408], null]
+  note: "segment_boundary-case-15-repaired-15-lora-diverse-15-segment-values"
+- operator: LoraServingSgmvExpandPrefillSegmentMajorSegmentBoundaryFp32SmallT671H160R16O168A13Off84
+  case_id: 16
+  input_shape: [[730, 15], [8, 178, 15], [3], [3], [730, 178]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"slice_offset": 83, "slice_size": 83}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 2], [243, 244], [-0.25, 0.25]]
+  input_values: [null, null, [0, 1, 2], [244, 243, 243], null]
+  note: "segment_boundary-case-16-repaired-16-lora-diverse-16-segment-values"
+- operator: LoraServingSgmvExpandPrefillSegmentMajorSegmentBoundaryFp32SmallT671H160R16O168A13Off84
+  case_id: 17
+  input_shape: [[678, 16], [8, 188, 16], [4], [4], [678, 188]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"slice_offset": 84, "slice_size": 84}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [1, 4], [169, 170], [-0.25, 0.25]]
+  input_values: [null, null, [1, 2, 3, 4], [170, 170, 169, 169], null]
+  note: "segment_boundary-case-17-repaired-17-lora-diverse-17-segment-values"
+- operator: LoraServingSgmvExpandPrefillSegmentMajorSegmentBoundaryFp32SmallT671H160R16O168A13Off84
+  case_id: 18
+  input_shape: [[679, 17], [8, 148, 17], [5], [5], [679, 148]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"slice_offset": 85, "slice_size": 63}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [2, 6], [135, 136], [-0.25, 0.25]]
+  input_values: [null, null, [2, 3, 4, 5, 6], [136, 136, 136, 136, 135], null]
+  note: "segment_boundary-case-18-repaired-18-lora-diverse-18-segment-values"
+- operator: LoraServingSgmvExpandPrefillSegmentMajorSegmentBoundaryFp32SmallT671H160R16O168A13Off84
+  case_id: 19
+  input_shape: [[734, 18], [8, 158, 18], [6], [6], [734, 158]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"slice_offset": 86, "slice_size": 72}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 7], [122, 123], [-0.25, 0.25]]
+  input_values: [null, null, [3, 4, 5, 6, 7, 0], [123, 123, 122, 122, 122, 122], null]
+  note: "segment_boundary-case-19-repaired-19-lora-diverse-19-segment-values"
+- operator: LoraServingSgmvExpandPrefillSegmentMajorSegmentBoundaryFp32SmallT671H160R16O168A13Off84
+  case_id: 20
+  input_shape: [[736, 19], [8, 168, 19], [2], [2], [736, 168]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"slice_offset": 82, "slice_size": 86}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [4, 5], [368, 368], [-0.25, 0.25]]
+  input_values: [null, null, [4, 5], [368, 368], null]
+  note: "segment_boundary-case-20-repaired-20-lora-diverse-20-segment-values"

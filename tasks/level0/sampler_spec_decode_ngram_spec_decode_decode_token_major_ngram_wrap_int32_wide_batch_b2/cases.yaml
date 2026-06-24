@@ -1,0 +1,141 @@
+cases:
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorNgramWrapInt32WideBatchB2
+  case_id: 1
+  input_shape: [[2, 82], [2], [2], [2]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 6239, "min_n": 2, "max_n": 5, "k": 4}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "ngram_wrap-case-1-repaired-1-promoted-306-1"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorNgramWrapInt32WideBatchB2
+  case_id: 2
+  input_shape: [[3, 95], [3], [3], [3]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 6252, "min_n": 3, "max_n": 3, "k": 6}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "ngram_wrap-case-2-repaired-2-promoted-306-2"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorNgramWrapInt32WideBatchB2
+  case_id: 3
+  input_shape: [[4, 11], [4], [4], [4]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 6265, "min_n": 1, "max_n": 2, "k": 1}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "ngram_wrap-case-3-repaired-3-promoted-306-3"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorNgramWrapInt32WideBatchB2
+  case_id: 4
+  input_shape: [[5, 24], [5], [5], [5]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 6278, "min_n": 2, "max_n": 4, "k": 3}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "ngram_wrap-case-4-repaired-4-promoted-306-4"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorNgramWrapInt32WideBatchB2
+  case_id: 5
+  input_shape: [[6, 37], [6], [6], [6]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 6291, "min_n": 3, "max_n": 6, "k": 6}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "ngram_wrap-case-5-repaired-5-promoted-306-5"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorNgramWrapInt32WideBatchB2
+  case_id: 6
+  input_shape: [[1, 50], [1], [1], [1]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 6304, "min_n": 1, "max_n": 1, "k": 1}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "ngram_wrap-case-6-repaired-6-promoted-306-6"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorNgramWrapInt32WideBatchB2
+  case_id: 7
+  input_shape: [[2, 63], [2], [2], [2]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 6317, "min_n": 2, "max_n": 3, "k": 3}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "ngram_wrap-case-7-repaired-7-promoted-306-7"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorNgramWrapInt32WideBatchB2
+  case_id: 8
+  input_shape: [[3, 76], [3], [3], [3]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 6330, "min_n": 3, "max_n": 5, "k": 6}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "ngram_wrap-case-8-repaired-8-promoted-306-8"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorNgramWrapInt32WideBatchB2
+  case_id: 9
+  input_shape: [[4, 89], [4], [4], [4]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 6343, "min_n": 1, "max_n": 4, "k": 8}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "ngram_wrap-case-9-repaired-9-promoted-306-9"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorNgramWrapInt32WideBatchB2
+  case_id: 10
+  input_shape: [[5, 102], [5], [5], [5]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 6356, "min_n": 2, "max_n": 2, "k": 3}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "ngram_wrap-case-10-repaired-10-promoted-306-10"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorNgramWrapInt32WideBatchB2
+  case_id: 11
+  input_shape: [[6, 18], [6], [6], [6]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 6369, "min_n": 3, "max_n": 4, "k": 6}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "ngram_wrap-case-11-repaired-11-promoted-306-11"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorNgramWrapInt32WideBatchB2
+  case_id: 12
+  input_shape: [[1, 31], [1], [1], [1]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 6382, "min_n": 1, "max_n": 3, "k": 8}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "ngram_wrap-case-12-repaired-12-promoted-306-12"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorNgramWrapInt32WideBatchB2
+  case_id: 13
+  input_shape: [[2, 44], [2], [2], [2]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 6395, "min_n": 2, "max_n": 5, "k": 3}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "ngram_wrap-case-13-repaired-13-promoted-306-13"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorNgramWrapInt32WideBatchB2
+  case_id: 14
+  input_shape: [[3, 57], [3], [3], [3]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 6408, "min_n": 3, "max_n": 3, "k": 5}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "ngram_wrap-case-14-repaired-14-promoted-306-14"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorNgramWrapInt32WideBatchB2
+  case_id: 15
+  input_shape: [[4, 70], [4], [4], [4]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 6421, "min_n": 1, "max_n": 2, "k": 8}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "ngram_wrap-case-15-repaired-15-promoted-306-15"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorNgramWrapInt32WideBatchB2
+  case_id: 16
+  input_shape: [[5, 83], [5], [5], [5]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 6434, "min_n": 2, "max_n": 4, "k": 3}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "ngram_wrap-case-16-repaired-16-promoted-306-16"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorNgramWrapInt32WideBatchB2
+  case_id: 17
+  input_shape: [[6, 96], [6], [6], [6]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 6447, "min_n": 3, "max_n": 6, "k": 5}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "ngram_wrap-case-17-repaired-17-promoted-306-17"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorNgramWrapInt32WideBatchB2
+  case_id: 18
+  input_shape: [[1, 12], [1], [1], [1]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 6460, "min_n": 1, "max_n": 1, "k": 8}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "ngram_wrap-case-18-repaired-18-promoted-306-18"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorNgramWrapInt32WideBatchB2
+  case_id: 19
+  input_shape: [[2, 25], [2], [2], [2]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 6473, "min_n": 2, "max_n": 3, "k": 2}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "ngram_wrap-case-19-repaired-19-promoted-306-19"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorNgramWrapInt32WideBatchB2
+  case_id: 20
+  input_shape: [[3, 38], [3], [3], [3]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 6486, "min_n": 3, "max_n": 5, "k": 5}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "ngram_wrap-case-20-repaired-20-promoted-306-20"

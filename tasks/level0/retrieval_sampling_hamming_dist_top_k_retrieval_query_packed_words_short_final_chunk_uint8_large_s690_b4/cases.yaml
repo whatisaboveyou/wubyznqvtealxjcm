@@ -1,0 +1,141 @@
+cases:
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsShortFinalChunkUint8LargeS690B4
+  case_id: 1
+  input_shape: [[3, 3], [37, 3], [37, 3], [3], [3, 37], [3, 37], [3, 37]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 42, "sink": 0, "recent": 3, "support_offload": 0, "topN": 2, "chunk_size": 2}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "short_final_chunk-case-1-repaired-1-promoted-2404-1"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsShortFinalChunkUint8LargeS690B4
+  case_id: 2
+  input_shape: [[4, 6], [22, 6], [22, 6], [4], [4, 22], [4, 22], [4, 22]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 29, "sink": 1, "recent": 7, "support_offload": 0, "topN": 7, "chunk_size": 1}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "short_final_chunk-case-2-repaired-2-promoted-2404-2"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsShortFinalChunkUint8LargeS690B4
+  case_id: 3
+  input_shape: [[5, 4], [36, 4], [36, 4], [5], [5, 36], [5, 36], [5, 36]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 45, "sink": 2, "recent": 3, "support_offload": 1, "topN": 4, "chunk_size": 7}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "short_final_chunk-case-3-repaired-3-promoted-2404-3"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsShortFinalChunkUint8LargeS690B4
+  case_id: 4
+  input_shape: [[6, 2], [21, 2], [21, 2], [6], null, null, null]
+  dtype: ["uint8", "uint8", "uint8", "int32", null, null, null]
+  attrs: {"max_seq_len": 21, "sink": 0, "recent": 0, "support_offload": 0, "topN": 1, "chunk_size": 6}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], null, null, null]
+  note: "short_final_chunk-case-4-repaired-4-promoted-2404-4"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsShortFinalChunkUint8LargeS690B4
+  case_id: 5
+  input_shape: [[2, 5], [30, 5], [30, 5], [2], [2, 30], [2, 30], [2, 30]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 32, "sink": 1, "recent": 4, "support_offload": 0, "topN": 6, "chunk_size": 5}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "short_final_chunk-case-5-repaired-5-promoted-2404-5"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsShortFinalChunkUint8LargeS690B4
+  case_id: 6
+  input_shape: [[4, 3], [44, 3], [44, 3], [4], [4, 44], [4, 44], [4, 44]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 48, "sink": 2, "recent": 0, "support_offload": 1, "topN": 3, "chunk_size": 4}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "short_final_chunk-case-6-repaired-6-promoted-2404-6"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsShortFinalChunkUint8LargeS690B4
+  case_id: 7
+  input_shape: [[5, 6], [29, 6], [29, 6], [5], [5, 29], [5, 29], [5, 29]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 35, "sink": 0, "recent": 5, "support_offload": 1, "topN": 8, "chunk_size": 3}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "short_final_chunk-case-7-repaired-7-promoted-2404-7"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsShortFinalChunkUint8LargeS690B4
+  case_id: 8
+  input_shape: [[5, 4], [43, 4], [43, 4], [5], null, null, null]
+  dtype: ["uint8", "uint8", "uint8", "int32", null, null, null]
+  attrs: {"max_seq_len": 51, "sink": 1, "recent": 1, "support_offload": 0, "topN": 5, "chunk_size": 2}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], null, null, null]
+  note: "short_final_chunk-case-8-repaired-8-promoted-2404-8"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsShortFinalChunkUint8LargeS690B4
+  case_id: 9
+  input_shape: [[6, 2], [28, 2], [28, 2], [6], [6, 28], [6, 28], [6, 28]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 38, "sink": 2, "recent": 5, "support_offload": 1, "topN": 2, "chunk_size": 1}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "short_final_chunk-case-9-repaired-9-promoted-2404-9"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsShortFinalChunkUint8LargeS690B4
+  case_id: 10
+  input_shape: [[3, 5], [37, 5], [37, 5], [3], [3, 37], [3, 37], [3, 37]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 38, "sink": 0, "recent": 2, "support_offload": 1, "topN": 7, "chunk_size": 7}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "short_final_chunk-case-10-repaired-10-promoted-2404-10"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsShortFinalChunkUint8LargeS690B4
+  case_id: 11
+  input_shape: [[5, 3], [22, 3], [22, 3], [5], [5, 22], [5, 22], [5, 22]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 25, "sink": 1, "recent": 6, "support_offload": 0, "topN": 4, "chunk_size": 6}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "short_final_chunk-case-11-repaired-11-promoted-2404-11"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsShortFinalChunkUint8LargeS690B4
+  case_id: 12
+  input_shape: [[4, 6], [36, 6], [36, 6], [4], null, null, null]
+  dtype: ["uint8", "uint8", "uint8", "int32", null, null, null]
+  attrs: {"max_seq_len": 41, "sink": 2, "recent": 2, "support_offload": 0, "topN": 1, "chunk_size": 5}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], null, null, null]
+  note: "short_final_chunk-case-12-repaired-12-promoted-2404-12"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsShortFinalChunkUint8LargeS690B4
+  case_id: 13
+  input_shape: [[6, 4], [21, 4], [21, 4], [6], [6, 21], [6, 21], [6, 21]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 28, "sink": 0, "recent": 7, "support_offload": 1, "topN": 6, "chunk_size": 4}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "short_final_chunk-case-13-repaired-13-promoted-2404-13"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsShortFinalChunkUint8LargeS690B4
+  case_id: 14
+  input_shape: [[7, 2], [35, 2], [35, 2], [7], [7, 35], [7, 35], [7, 35]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 44, "sink": 1, "recent": 3, "support_offload": 0, "topN": 3, "chunk_size": 3}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "short_final_chunk-case-14-repaired-14-promoted-2404-14"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsShortFinalChunkUint8LargeS690B4
+  case_id: 15
+  input_shape: [[4, 5], [44, 5], [44, 5], [4], [4, 44], [4, 44], [4, 44]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 44, "sink": 2, "recent": 7, "support_offload": 0, "topN": 8, "chunk_size": 2}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "short_final_chunk-case-15-repaired-15-promoted-2404-15"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsShortFinalChunkUint8LargeS690B4
+  case_id: 16
+  input_shape: [[3, 3], [29, 3], [29, 3], [3], null, null, null]
+  dtype: ["uint8", "uint8", "uint8", "int32", null, null, null]
+  attrs: {"max_seq_len": 31, "sink": 0, "recent": 4, "support_offload": 1, "topN": 5, "chunk_size": 1}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], null, null, null]
+  note: "short_final_chunk-case-16-repaired-16-promoted-2404-16"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsShortFinalChunkUint8LargeS690B4
+  case_id: 17
+  input_shape: [[6, 6], [43, 6], [43, 6], [6], [6, 43], [6, 43], [6, 43]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 47, "sink": 1, "recent": 0, "support_offload": 1, "topN": 2, "chunk_size": 7}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "short_final_chunk-case-17-repaired-17-promoted-2404-17"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsShortFinalChunkUint8LargeS690B4
+  case_id: 18
+  input_shape: [[7, 4], [28, 4], [28, 4], [7], [7, 28], [7, 28], [7, 28]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 34, "sink": 2, "recent": 4, "support_offload": 0, "topN": 7, "chunk_size": 6}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "short_final_chunk-case-18-repaired-18-promoted-2404-18"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsShortFinalChunkUint8LargeS690B4
+  case_id: 19
+  input_shape: [[8, 2], [42, 2], [42, 2], [8], [8, 42], [8, 42], [8, 42]]
+  dtype: ["uint8", "uint8", "uint8", "int32", "int32", "int32", "int32"]
+  attrs: {"max_seq_len": 50, "sink": 0, "recent": 1, "support_offload": 1, "topN": 4, "chunk_size": 5}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], [0, 3], [0, 3], [-1, 3]]
+  note: "short_final_chunk-case-19-repaired-19-promoted-2404-19"
+- operator: RetrievalSamplingHammingDistTopKRetrievalQueryPackedWordsShortFinalChunkUint8LargeS690B4
+  case_id: 20
+  input_shape: [[2, 5], [22, 5], [22, 5], [2], null, null, null]
+  dtype: ["uint8", "uint8", "uint8", "int32", null, null, null]
+  attrs: {"max_seq_len": 32, "sink": 1, "recent": 5, "support_offload": 1, "topN": 1, "chunk_size": 4}
+  value_range: [[0, 255], [0, 255], [0, 255], [0, 3], null, null, null]
+  note: "short_final_chunk-case-20-repaired-20-promoted-2404-20"

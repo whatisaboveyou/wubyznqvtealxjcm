@@ -1,0 +1,42 @@
+operator:
+  name: LoraServingBgmvExpandDecodeAdapterMajorSliceTailFp16MediumT357H128R48O128A12Off96
+  category: LoraServing
+  difficulty: L0
+  formula: "LoRA decode adapter B slice accumulation"
+  description: "20 public cases vary slice_tail, adapter_major, and decode while exercising contract fields [slice_offset, slice_size, y]. Include a small readable case where slice_size is smaller than output_dim; only the selected output tail slice changes; slice_size covers a final partial output slice and y_out must preserve values outside the slice. The reference must numerically check outputs [y_out[T,O]], not only the primary tensor."
+  shape_support: "x[T,R]; weight[N,O,R]; indices[T]; y[T,O]"
+  attrs:
+  - name: slice_offset
+    type: int
+    default: 96
+    description: "Attribute from source contract: slice_offset"
+    required: false
+  - name: slice_size
+    type: int
+    default: 32
+    description: "Attribute from source contract: slice_size"
+    required: false
+  inputs:
+  - name: x
+    description: "Source contract input x[T,R]"
+    dtype:
+    - float16
+  - name: weight
+    description: "Source contract input weight[N,O,R]"
+    dtype:
+    - float16
+  - name: indices
+    description: "Source contract input indices[T]"
+    dtype:
+    - int32
+  - name: y
+    description: "Source contract input y[T,O]"
+    dtype:
+    - float16
+  outputs:
+  - name: y_out
+    description: "Source contract output y_out[T,O]"
+    dtype:
+    - float16
+  schema: lora_serving_bgmv_expand_decode_adapter_major_slice_tail_fp16_medium_t357_h128_r48_o128_a12_off96(Tensor x, Tensor weight, Tensor indices, Tensor y, int slice_offset=96, int slice_size=32) -> Tensor y_out
+  note: Training-ready Level0 serving-contract task with verifier coverage and pruned duplicate signatures.

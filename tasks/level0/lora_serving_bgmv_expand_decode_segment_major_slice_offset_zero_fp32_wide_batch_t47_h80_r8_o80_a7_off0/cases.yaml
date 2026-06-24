@@ -1,0 +1,141 @@
+cases:
+- operator: LoraServingBgmvExpandDecodeSegmentMajorSliceOffsetZeroFp32WideBatchT47H80R8O80A7Off0
+  case_id: 1
+  input_shape: [[46, 6], [7, 85, 6], [46], [46, 85]]
+  dtype: ["float32", "float32", "int32", "float32"]
+  attrs: {"slice_offset": 0, "slice_size": 18}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "slice_offset_zero-case-1-repaired-1-lora-diverse-1"
+- operator: LoraServingBgmvExpandDecodeSegmentMajorSliceOffsetZeroFp32WideBatchT47H80R8O80A7Off0
+  case_id: 2
+  input_shape: [[47, 7], [7, 90, 7], [47], [47, 90]]
+  dtype: ["float32", "float32", "int32", "float32"]
+  attrs: {"slice_offset": 0, "slice_size": 19}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "slice_offset_zero-case-2-repaired-2-lora-diverse-2"
+- operator: LoraServingBgmvExpandDecodeSegmentMajorSliceOffsetZeroFp32WideBatchT47H80R8O80A7Off0
+  case_id: 3
+  input_shape: [[48, 8], [7, 70, 8], [48], [48, 70]]
+  dtype: ["float32", "float32", "int32", "float32"]
+  attrs: {"slice_offset": 0, "slice_size": 20}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "slice_offset_zero-case-3-repaired-3-lora-diverse-3"
+- operator: LoraServingBgmvExpandDecodeSegmentMajorSliceOffsetZeroFp32WideBatchT47H80R8O80A7Off0
+  case_id: 4
+  input_shape: [[49, 9], [7, 75, 9], [49], [49, 75]]
+  dtype: ["float32", "float32", "int32", "float32"]
+  attrs: {"slice_offset": 0, "slice_size": 21}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "slice_offset_zero-case-4-repaired-4-lora-diverse-4"
+- operator: LoraServingBgmvExpandDecodeSegmentMajorSliceOffsetZeroFp32WideBatchT47H80R8O80A7Off0
+  case_id: 5
+  input_shape: [[45, 10], [7, 80, 10], [45], [45, 80]]
+  dtype: ["float32", "float32", "int32", "float32"]
+  attrs: {"slice_offset": 0, "slice_size": 22}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "slice_offset_zero-case-5-repaired-5-lora-diverse-5"
+- operator: LoraServingBgmvExpandDecodeSegmentMajorSliceOffsetZeroFp32WideBatchT47H80R8O80A7Off0
+  case_id: 6
+  input_shape: [[50, 11], [7, 85, 11], [50], [50, 85]]
+  dtype: ["float32", "float32", "int32", "float32"]
+  attrs: {"slice_offset": 0, "slice_size": 23}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "slice_offset_zero-case-6-repaired-6-lora-diverse-6"
+- operator: LoraServingBgmvExpandDecodeSegmentMajorSliceOffsetZeroFp32WideBatchT47H80R8O80A7Off0
+  case_id: 7
+  input_shape: [[94, 5], [7, 90, 5], [94], [94, 90]]
+  dtype: ["float32", "float32", "int32", "float32"]
+  attrs: {"slice_offset": 0, "slice_size": 17}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "slice_offset_zero-case-7-repaired-7-lora-diverse-7"
+- operator: LoraServingBgmvExpandDecodeSegmentMajorSliceOffsetZeroFp32WideBatchT47H80R8O80A7Off0
+  case_id: 8
+  input_shape: [[51, 6], [7, 70, 6], [51], [51, 70]]
+  dtype: ["float32", "float32", "int32", "float32"]
+  attrs: {"slice_offset": 0, "slice_size": 18}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "slice_offset_zero-case-8-repaired-8-lora-diverse-8"
+- operator: LoraServingBgmvExpandDecodeSegmentMajorSliceOffsetZeroFp32WideBatchT47H80R8O80A7Off0
+  case_id: 9
+  input_shape: [[97, 7], [7, 75, 7], [97], [97, 75]]
+  dtype: ["float32", "float32", "int32", "float32"]
+  attrs: {"slice_offset": 0, "slice_size": 19}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "slice_offset_zero-case-9-repaired-9-lora-diverse-9"
+- operator: LoraServingBgmvExpandDecodeSegmentMajorSliceOffsetZeroFp32WideBatchT47H80R8O80A7Off0
+  case_id: 10
+  input_shape: [[96, 8], [7, 80, 8], [96], [96, 80]]
+  dtype: ["float32", "float32", "int32", "float32"]
+  attrs: {"slice_offset": 0, "slice_size": 20}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "slice_offset_zero-case-10-repaired-10-lora-diverse-10"
+- operator: LoraServingBgmvExpandDecodeSegmentMajorSliceOffsetZeroFp32WideBatchT47H80R8O80A7Off0
+  case_id: 11
+  input_shape: [[52, 9], [7, 85, 9], [52], [52, 85]]
+  dtype: ["float32", "float32", "int32", "float32"]
+  attrs: {"slice_offset": 0, "slice_size": 21}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "slice_offset_zero-case-11-repaired-11-lora-diverse-11"
+- operator: LoraServingBgmvExpandDecodeSegmentMajorSliceOffsetZeroFp32WideBatchT47H80R8O80A7Off0
+  case_id: 12
+  input_shape: [[101, 10], [7, 90, 10], [101], [101, 90]]
+  dtype: ["float32", "float32", "int32", "float32"]
+  attrs: {"slice_offset": 0, "slice_size": 22}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "slice_offset_zero-case-12-repaired-12-lora-diverse-12"
+- operator: LoraServingBgmvExpandDecodeSegmentMajorSliceOffsetZeroFp32WideBatchT47H80R8O80A7Off0
+  case_id: 13
+  input_shape: [[53, 11], [7, 70, 11], [53], [53, 70]]
+  dtype: ["float32", "float32", "int32", "float32"]
+  attrs: {"slice_offset": 0, "slice_size": 23}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "slice_offset_zero-case-13-repaired-13-lora-diverse-13"
+- operator: LoraServingBgmvExpandDecodeSegmentMajorSliceOffsetZeroFp32WideBatchT47H80R8O80A7Off0
+  case_id: 14
+  input_shape: [[104, 5], [7, 75, 5], [104], [104, 75]]
+  dtype: ["float32", "float32", "int32", "float32"]
+  attrs: {"slice_offset": 0, "slice_size": 17}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "slice_offset_zero-case-14-repaired-14-lora-diverse-14"
+- operator: LoraServingBgmvExpandDecodeSegmentMajorSliceOffsetZeroFp32WideBatchT47H80R8O80A7Off0
+  case_id: 15
+  input_shape: [[193, 6], [7, 80, 6], [193], [193, 80]]
+  dtype: ["float32", "float32", "int32", "float32"]
+  attrs: {"slice_offset": 0, "slice_size": 18}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "slice_offset_zero-case-15-repaired-15-lora-diverse-15"
+- operator: LoraServingBgmvExpandDecodeSegmentMajorSliceOffsetZeroFp32WideBatchT47H80R8O80A7Off0
+  case_id: 16
+  input_shape: [[106, 7], [7, 85, 7], [106], [106, 85]]
+  dtype: ["float32", "float32", "int32", "float32"]
+  attrs: {"slice_offset": 0, "slice_size": 19}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "slice_offset_zero-case-16-repaired-16-lora-diverse-16"
+- operator: LoraServingBgmvExpandDecodeSegmentMajorSliceOffsetZeroFp32WideBatchT47H80R8O80A7Off0
+  case_id: 17
+  input_shape: [[54, 8], [7, 90, 8], [54], [54, 90]]
+  dtype: ["float32", "float32", "int32", "float32"]
+  attrs: {"slice_offset": 0, "slice_size": 20}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "slice_offset_zero-case-17-repaired-17-lora-diverse-17"
+- operator: LoraServingBgmvExpandDecodeSegmentMajorSliceOffsetZeroFp32WideBatchT47H80R8O80A7Off0
+  case_id: 18
+  input_shape: [[55, 9], [7, 70, 9], [55], [55, 70]]
+  dtype: ["float32", "float32", "int32", "float32"]
+  attrs: {"slice_offset": 0, "slice_size": 21}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "slice_offset_zero-case-18-repaired-18-lora-diverse-18"
+- operator: LoraServingBgmvExpandDecodeSegmentMajorSliceOffsetZeroFp32WideBatchT47H80R8O80A7Off0
+  case_id: 19
+  input_shape: [[110, 10], [7, 75, 10], [110], [110, 75]]
+  dtype: ["float32", "float32", "int32", "float32"]
+  attrs: {"slice_offset": 0, "slice_size": 22}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "slice_offset_zero-case-19-repaired-19-lora-diverse-19"
+- operator: LoraServingBgmvExpandDecodeSegmentMajorSliceOffsetZeroFp32WideBatchT47H80R8O80A7Off0
+  case_id: 20
+  input_shape: [[112, 11], [7, 80, 11], [112], [112, 80]]
+  dtype: ["float32", "float32", "int32", "float32"]
+  attrs: {"slice_offset": 0, "slice_size": 23}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "slice_offset_zero-case-20-repaired-20-lora-diverse-20"

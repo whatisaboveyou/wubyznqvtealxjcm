@@ -1,0 +1,42 @@
+operator:
+  name: LoraServingBgmvExpandDecodeSegmentMajorSliceOffsetZeroBf16TinyT872H32R16O32A7Off0
+  category: LoraServing
+  difficulty: L0
+  formula: "LoRA decode adapter B slice accumulation"
+  description: "20 public cases vary slice_offset_zero, segment_major, and decode while exercising contract fields [slice_offset, slice_size, indices, y]. Include a small readable case where slice_offset == 0 and slice_size < output_dim; the untouched tail of y_out remains bit-identical to y; decode LoRA expand writes a prefix slice starting at zero while preserving the untouched output tail. The reference must numerically check outputs [y_out[T,O]], not only the primary tensor."
+  shape_support: "x[T,R]; weight[N,O,R]; indices[T]; y[T,O]"
+  attrs:
+  - name: slice_offset
+    type: int
+    default: 0
+    description: "Attribute from source contract: slice_offset"
+    required: false
+  - name: slice_size
+    type: int
+    default: 8
+    description: "Attribute from source contract: slice_size"
+    required: false
+  inputs:
+  - name: x
+    description: "Source contract input x[T,R]"
+    dtype:
+    - bfloat16
+  - name: weight
+    description: "Source contract input weight[N,O,R]"
+    dtype:
+    - bfloat16
+  - name: indices
+    description: "Source contract input indices[T]"
+    dtype:
+    - int32
+  - name: y
+    description: "Source contract input y[T,O]"
+    dtype:
+    - bfloat16
+  outputs:
+  - name: y_out
+    description: "Source contract output y_out[T,O]"
+    dtype:
+    - bfloat16
+  schema: lora_serving_bgmv_expand_decode_segment_major_slice_offset_zero_bf16_tiny_t872_h32_r16_o32_a7_off0(Tensor x, Tensor weight, Tensor indices, Tensor y, int slice_offset=0, int slice_size=8) -> Tensor y_out
+  note: Training-ready Level0 serving-contract task with verifier coverage and pruned duplicate signatures.

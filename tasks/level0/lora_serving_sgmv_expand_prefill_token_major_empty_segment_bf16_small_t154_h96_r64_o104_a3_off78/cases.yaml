@@ -1,0 +1,161 @@
+cases:
+- operator: LoraServingSgmvExpandPrefillTokenMajorEmptySegmentBf16SmallT154H96R64O104A3Off78
+  case_id: 1
+  input_shape: [[153, 56], [3, 110, 56], [2], [2], [153, 110]]
+  dtype: ["bfloat16", "bfloat16", "int32", "int32", "bfloat16"]
+  attrs: {"slice_offset": 77, "slice_size": 24}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [1, 2], [0, 153], [-0.25, 0.25]]
+  input_values: [null, null, [1, 2], [0, 153], null]
+  note: "empty_segment-case-1-repaired-1-lora-diverse-1-segment-values"
+- operator: LoraServingSgmvExpandPrefillTokenMajorEmptySegmentBf16SmallT154H96R64O104A3Off78
+  case_id: 2
+  input_shape: [[154, 60], [3, 116, 60], [3], [3], [154, 116]]
+  dtype: ["bfloat16", "bfloat16", "int32", "int32", "bfloat16"]
+  attrs: {"slice_offset": 78, "slice_size": 25}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 2], [0, 77], [-0.25, 0.25]]
+  input_values: [null, null, [2, 0, 1], [77, 0, 77], null]
+  note: "empty_segment-case-2-repaired-2-lora-diverse-2-segment-values"
+- operator: LoraServingSgmvExpandPrefillTokenMajorEmptySegmentBf16SmallT154H96R64O104A3Off78
+  case_id: 3
+  input_shape: [[155, 64], [3, 92, 64], [4], [4], [155, 92]]
+  dtype: ["bfloat16", "bfloat16", "int32", "int32", "bfloat16"]
+  attrs: {"slice_offset": 79, "slice_size": 13}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 2], [0, 52], [-0.25, 0.25]]
+  input_values: [null, null, [0, 1, 2, 0], [52, 52, 0, 51], null]
+  note: "empty_segment-case-3-repaired-3-lora-diverse-3-segment-values"
+- operator: LoraServingSgmvExpandPrefillTokenMajorEmptySegmentBf16SmallT154H96R64O104A3Off78
+  case_id: 4
+  input_shape: [[156, 68], [3, 98, 68], [5], [5], [156, 98]]
+  dtype: ["bfloat16", "bfloat16", "int32", "int32", "bfloat16"]
+  attrs: {"slice_offset": 80, "slice_size": 18}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 2], [0, 39], [-0.25, 0.25]]
+  input_values: [null, null, [1, 2, 0, 1, 2], [39, 39, 39, 0, 39], null]
+  note: "empty_segment-case-4-repaired-4-lora-diverse-4-segment-values"
+- operator: LoraServingSgmvExpandPrefillTokenMajorEmptySegmentBf16SmallT154H96R64O104A3Off78
+  case_id: 5
+  input_shape: [[152, 72], [3, 104, 72], [2], [2], [152, 104]]
+  dtype: ["bfloat16", "bfloat16", "int32", "int32", "bfloat16"]
+  attrs: {"slice_offset": 76, "slice_size": 28}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 2], [0, 152], [-0.25, 0.25]]
+  input_values: [null, null, [2, 0], [0, 152], null]
+  note: "empty_segment-case-5-repaired-5-lora-diverse-5-segment-values"
+- operator: LoraServingSgmvExpandPrefillTokenMajorEmptySegmentBf16SmallT154H96R64O104A3Off78
+  case_id: 6
+  input_shape: [[157, 76], [3, 110, 76], [2], [2], [157, 110]]
+  dtype: ["bfloat16", "bfloat16", "int32", "int32", "bfloat16"]
+  attrs: {"slice_offset": 77, "slice_size": 29}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 1], [0, 157], [-0.25, 0.25]]
+  input_values: [null, null, [0, 1], [157, 0], null]
+  note: "empty_segment-case-6-repaired-6-lora-diverse-6-segment-values"
+- operator: LoraServingSgmvExpandPrefillTokenMajorEmptySegmentBf16SmallT154H96R64O104A3Off78
+  case_id: 7
+  input_shape: [[201, 52], [3, 116, 52], [3], [3], [201, 116]]
+  dtype: ["bfloat16", "bfloat16", "int32", "int32", "bfloat16"]
+  attrs: {"slice_offset": 78, "slice_size": 23}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 2], [0, 101], [-0.25, 0.25]]
+  input_values: [null, null, [1, 2, 0], [0, 101, 100], null]
+  note: "empty_segment-case-7-repaired-7-lora-diverse-7-segment-values"
+- operator: LoraServingSgmvExpandPrefillTokenMajorEmptySegmentBf16SmallT154H96R64O104A3Off78
+  case_id: 8
+  input_shape: [[158, 56], [3, 92, 56], [4], [4], [158, 92]]
+  dtype: ["bfloat16", "bfloat16", "int32", "int32", "bfloat16"]
+  attrs: {"slice_offset": 79, "slice_size": 13}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 2], [0, 53], [-0.25, 0.25]]
+  input_values: [null, null, [2, 0, 1, 2], [53, 53, 52, 0], null]
+  note: "empty_segment-case-8-repaired-8-lora-diverse-8-segment-values"
+- operator: LoraServingSgmvExpandPrefillTokenMajorEmptySegmentBf16SmallT154H96R64O104A3Off78
+  case_id: 9
+  input_shape: [[204, 60], [3, 98, 60], [5], [5], [204, 98]]
+  dtype: ["bfloat16", "bfloat16", "int32", "int32", "bfloat16"]
+  attrs: {"slice_offset": 80, "slice_size": 18}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 2], [0, 51], [-0.25, 0.25]]
+  input_values: [null, null, [0, 1, 2, 0, 1], [51, 51, 51, 0, 51], null]
+  note: "empty_segment-case-9-repaired-9-lora-diverse-9-segment-values"
+- operator: LoraServingSgmvExpandPrefillTokenMajorEmptySegmentBf16SmallT154H96R64O104A3Off78
+  case_id: 10
+  input_shape: [[203, 64], [3, 104, 64], [2], [2], [203, 104]]
+  dtype: ["bfloat16", "bfloat16", "int32", "int32", "bfloat16"]
+  attrs: {"slice_offset": 76, "slice_size": 26}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [1, 2], [0, 203], [-0.25, 0.25]]
+  input_values: [null, null, [1, 2], [203, 0], null]
+  note: "empty_segment-case-10-repaired-10-lora-diverse-10-segment-values"
+- operator: LoraServingSgmvExpandPrefillTokenMajorEmptySegmentBf16SmallT154H96R64O104A3Off78
+  case_id: 11
+  input_shape: [[159, 68], [3, 110, 68], [2], [2], [159, 110]]
+  dtype: ["bfloat16", "bfloat16", "int32", "int32", "bfloat16"]
+  attrs: {"slice_offset": 77, "slice_size": 27}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 2], [0, 159], [-0.25, 0.25]]
+  input_values: [null, null, [2, 0], [0, 159], null]
+  note: "empty_segment-case-11-repaired-11-lora-diverse-11-segment-values"
+- operator: LoraServingSgmvExpandPrefillTokenMajorEmptySegmentBf16SmallT154H96R64O104A3Off78
+  case_id: 12
+  input_shape: [[208, 72], [3, 116, 72], [3], [3], [208, 116]]
+  dtype: ["bfloat16", "bfloat16", "int32", "int32", "bfloat16"]
+  attrs: {"slice_offset": 78, "slice_size": 28}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 2], [0, 104], [-0.25, 0.25]]
+  input_values: [null, null, [0, 1, 2], [104, 104, 0], null]
+  note: "empty_segment-case-12-repaired-12-lora-diverse-12-segment-values"
+- operator: LoraServingSgmvExpandPrefillTokenMajorEmptySegmentBf16SmallT154H96R64O104A3Off78
+  case_id: 13
+  input_shape: [[160, 76], [3, 92, 76], [4], [4], [160, 92]]
+  dtype: ["bfloat16", "bfloat16", "int32", "int32", "bfloat16"]
+  attrs: {"slice_offset": 79, "slice_size": 13}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 2], [0, 54], [-0.25, 0.25]]
+  input_values: [null, null, [1, 2, 0, 1], [0, 54, 53, 53], null]
+  note: "empty_segment-case-13-repaired-13-lora-diverse-13-segment-values"
+- operator: LoraServingSgmvExpandPrefillTokenMajorEmptySegmentBf16SmallT154H96R64O104A3Off78
+  case_id: 14
+  input_shape: [[211, 52], [3, 98, 52], [5], [5], [211, 98]]
+  dtype: ["bfloat16", "bfloat16", "int32", "int32", "bfloat16"]
+  attrs: {"slice_offset": 80, "slice_size": 18}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 2], [0, 53], [-0.25, 0.25]]
+  input_values: [null, null, [2, 0, 1, 2, 0], [53, 53, 53, 0, 52], null]
+  note: "empty_segment-case-14-repaired-14-lora-diverse-14-segment-values"
+- operator: LoraServingSgmvExpandPrefillTokenMajorEmptySegmentBf16SmallT154H96R64O104A3Off78
+  case_id: 15
+  input_shape: [[300, 56], [3, 104, 56], [2], [2], [300, 104]]
+  dtype: ["bfloat16", "bfloat16", "int32", "int32", "bfloat16"]
+  attrs: {"slice_offset": 76, "slice_size": 24}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 1], [0, 300], [-0.25, 0.25]]
+  input_values: [null, null, [0, 1], [0, 300], null]
+  note: "empty_segment-case-15-repaired-15-lora-diverse-15-segment-values"
+- operator: LoraServingSgmvExpandPrefillTokenMajorEmptySegmentBf16SmallT154H96R64O104A3Off78
+  case_id: 16
+  input_shape: [[213, 60], [3, 110, 60], [2], [2], [213, 110]]
+  dtype: ["bfloat16", "bfloat16", "int32", "int32", "bfloat16"]
+  attrs: {"slice_offset": 77, "slice_size": 25}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [1, 2], [0, 213], [-0.25, 0.25]]
+  input_values: [null, null, [1, 2], [213, 0], null]
+  note: "empty_segment-case-16-repaired-16-lora-diverse-16-segment-values"
+- operator: LoraServingSgmvExpandPrefillTokenMajorEmptySegmentBf16SmallT154H96R64O104A3Off78
+  case_id: 17
+  input_shape: [[161, 64], [3, 116, 64], [3], [3], [161, 116]]
+  dtype: ["bfloat16", "bfloat16", "int32", "int32", "bfloat16"]
+  attrs: {"slice_offset": 78, "slice_size": 26}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 2], [0, 81], [-0.25, 0.25]]
+  input_values: [null, null, [2, 0, 1], [81, 0, 80], null]
+  note: "empty_segment-case-17-repaired-17-lora-diverse-17-segment-values"
+- operator: LoraServingSgmvExpandPrefillTokenMajorEmptySegmentBf16SmallT154H96R64O104A3Off78
+  case_id: 18
+  input_shape: [[162, 68], [3, 92, 68], [4], [4], [162, 92]]
+  dtype: ["bfloat16", "bfloat16", "int32", "int32", "bfloat16"]
+  attrs: {"slice_offset": 79, "slice_size": 13}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 2], [0, 54], [-0.25, 0.25]]
+  input_values: [null, null, [0, 1, 2, 0], [54, 0, 54, 54], null]
+  note: "empty_segment-case-18-repaired-18-lora-diverse-18-segment-values"
+- operator: LoraServingSgmvExpandPrefillTokenMajorEmptySegmentBf16SmallT154H96R64O104A3Off78
+  case_id: 19
+  input_shape: [[217, 72], [3, 98, 72], [5], [5], [217, 98]]
+  dtype: ["bfloat16", "bfloat16", "int32", "int32", "bfloat16"]
+  attrs: {"slice_offset": 80, "slice_size": 18}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 2], [0, 55], [-0.25, 0.25]]
+  input_values: [null, null, [1, 2, 0, 1, 2], [55, 54, 54, 0, 54], null]
+  note: "empty_segment-case-19-repaired-19-lora-diverse-19-segment-values"
+- operator: LoraServingSgmvExpandPrefillTokenMajorEmptySegmentBf16SmallT154H96R64O104A3Off78
+  case_id: 20
+  input_shape: [[219, 76], [3, 104, 76], [2], [2], [219, 104]]
+  dtype: ["bfloat16", "bfloat16", "int32", "int32", "bfloat16"]
+  attrs: {"slice_offset": 76, "slice_size": 28}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 2], [0, 219], [-0.25, 0.25]]
+  input_values: [null, null, [2, 0], [219, 0], null]
+  note: "empty_segment-case-20-repaired-20-lora-diverse-20-segment-values"

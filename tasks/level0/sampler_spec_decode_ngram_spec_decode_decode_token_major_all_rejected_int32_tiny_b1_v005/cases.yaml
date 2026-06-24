@@ -1,0 +1,141 @@
+cases:
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorAllRejectedInt32TinyB1V005
+  case_id: 1
+  input_shape: [[1, 17], [1], [1], [1]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 21714, "min_n": 1, "max_n": 3, "k": 3}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [1, 1]]
+  note: "all_rejected-case-1-repaired-1-promoted-4981-1"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorAllRejectedInt32TinyB1V005
+  case_id: 2
+  input_shape: [[2, 30], [2], [2], [2]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 21727, "min_n": 2, "max_n": 5, "k": 5}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [1, 1]]
+  note: "all_rejected-case-2-repaired-2-promoted-4981-2"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorAllRejectedInt32TinyB1V005
+  case_id: 3
+  input_shape: [[3, 43], [3], [3], [3]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 21740, "min_n": 3, "max_n": 3, "k": 8}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [1, 1]]
+  note: "all_rejected-case-3-repaired-3-promoted-4981-3"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorAllRejectedInt32TinyB1V005
+  case_id: 4
+  input_shape: [[4, 56], [4], [4], [4]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 21753, "min_n": 1, "max_n": 2, "k": 2}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [1, 1]]
+  note: "all_rejected-case-4-repaired-4-promoted-4981-4"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorAllRejectedInt32TinyB1V005
+  case_id: 5
+  input_shape: [[5, 69], [5], [5], [5]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 21766, "min_n": 2, "max_n": 4, "k": 5}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [1, 1]]
+  note: "all_rejected-case-5-repaired-5-promoted-4981-5"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorAllRejectedInt32TinyB1V005
+  case_id: 6
+  input_shape: [[6, 82], [6], [6], [6]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 21779, "min_n": 3, "max_n": 6, "k": 8}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [1, 1]]
+  note: "all_rejected-case-6-repaired-6-promoted-4981-6"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorAllRejectedInt32TinyB1V005
+  case_id: 7
+  input_shape: [[1, 95], [1], [1], [1]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 21792, "min_n": 1, "max_n": 1, "k": 2}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [1, 1]]
+  note: "all_rejected-case-7-repaired-7-promoted-4981-7"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorAllRejectedInt32TinyB1V005
+  case_id: 8
+  input_shape: [[2, 11], [2], [2], [2]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 21805, "min_n": 2, "max_n": 3, "k": 5}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [1, 1]]
+  note: "all_rejected-case-8-repaired-8-promoted-4981-8"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorAllRejectedInt32TinyB1V005
+  case_id: 9
+  input_shape: [[3, 24], [3], [3], [3]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 21818, "min_n": 3, "max_n": 5, "k": 7}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [1, 1]]
+  note: "all_rejected-case-9-repaired-9-promoted-4981-9"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorAllRejectedInt32TinyB1V005
+  case_id: 10
+  input_shape: [[4, 37], [4], [4], [4]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 21831, "min_n": 1, "max_n": 4, "k": 2}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [1, 1]]
+  note: "all_rejected-case-10-repaired-10-promoted-4981-10"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorAllRejectedInt32TinyB1V005
+  case_id: 11
+  input_shape: [[5, 50], [5], [5], [5]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 21844, "min_n": 2, "max_n": 2, "k": 5}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [1, 1]]
+  note: "all_rejected-case-11-repaired-11-promoted-4981-11"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorAllRejectedInt32TinyB1V005
+  case_id: 12
+  input_shape: [[6, 63], [6], [6], [6]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 21857, "min_n": 3, "max_n": 4, "k": 7}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [1, 1]]
+  note: "all_rejected-case-12-repaired-12-promoted-4981-12"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorAllRejectedInt32TinyB1V005
+  case_id: 13
+  input_shape: [[1, 76], [1], [1], [1]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 21870, "min_n": 1, "max_n": 3, "k": 2}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [1, 1]]
+  note: "all_rejected-case-13-repaired-13-promoted-4981-13"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorAllRejectedInt32TinyB1V005
+  case_id: 14
+  input_shape: [[2, 89], [2], [2], [2]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 21883, "min_n": 2, "max_n": 5, "k": 4}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [1, 1]]
+  note: "all_rejected-case-14-repaired-14-promoted-4981-14"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorAllRejectedInt32TinyB1V005
+  case_id: 15
+  input_shape: [[3, 102], [3], [3], [3]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 21896, "min_n": 3, "max_n": 3, "k": 7}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [1, 1]]
+  note: "all_rejected-case-15-repaired-15-promoted-4981-15"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorAllRejectedInt32TinyB1V005
+  case_id: 16
+  input_shape: [[4, 18], [4], [4], [4]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 21909, "min_n": 1, "max_n": 2, "k": 2}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [1, 1]]
+  note: "all_rejected-case-16-repaired-16-promoted-4981-16"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorAllRejectedInt32TinyB1V005
+  case_id: 17
+  input_shape: [[5, 31], [5], [5], [5]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 21922, "min_n": 2, "max_n": 4, "k": 4}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [1, 1]]
+  note: "all_rejected-case-17-repaired-17-promoted-4981-17"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorAllRejectedInt32TinyB1V005
+  case_id: 18
+  input_shape: [[6, 44], [6], [6], [6]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 21935, "min_n": 3, "max_n": 6, "k": 7}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [1, 1]]
+  note: "all_rejected-case-18-repaired-18-promoted-4981-18"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorAllRejectedInt32TinyB1V005
+  case_id: 19
+  input_shape: [[1, 57], [1], [1], [1]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 21948, "min_n": 1, "max_n": 1, "k": 1}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [1, 1]]
+  note: "all_rejected-case-19-repaired-19-promoted-4981-19"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorAllRejectedInt32TinyB1V005
+  case_id: 20
+  input_shape: [[2, 70], [2], [2], [2]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 21961, "min_n": 2, "max_n": 3, "k": 4}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [1, 1]]
+  note: "all_rejected-case-20-repaired-20-promoted-4981-20"

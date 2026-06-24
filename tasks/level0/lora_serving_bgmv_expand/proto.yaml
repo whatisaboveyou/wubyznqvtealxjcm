@@ -1,0 +1,54 @@
+# ----------------------------------------------------------------------------
+# Copyright (c) 2026 Huawei Technologies Co., Ltd.
+# This program is free software, you can redistribute it and/or modify it under the terms and conditions of
+# CANN Open Software License Agreement Version 2.0 (the "License").
+# Please refer to the License for details. You may not use this file except in compliance with the License.
+# THIS SOFTWARE IS PROVIDED ON AN "AS IS" BASIS, WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED,
+# INCLUDING BUT NOT LIMITED TO NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE.
+# See LICENSE in the root of the software repository for the full text of the License.
+# ----------------------------------------------------------------------------
+operator:
+  name: LoraServingBgmvExpand
+  category: LoRA
+  difficulty: L0
+  formula: y_out[:, :] = y; y_out[t, offset:offset+S] += x[t] @ weight[indices[t]].T when indices[t] >= 0.
+  description: vllm-ascend LoRA decode adapter B slice accumulation with repeated and interleaved adapter ids.
+  shape_support: x [T,R], weight [N,S,R], indices [T], y [T,O], with offset+S <= O.
+  attrs:
+  - name: slice_offset
+    type: int
+    default: 0
+    description: Start column in y that receives the LoRA B projection.
+    required: false
+  - name: slice_size
+    type: int
+    default: 0
+    description: Number of columns updated by the LoRA B projection; 0 means infer from weight.
+    required: false
+  inputs:
+  - name: x
+    description: Low-rank LoRA token buffer [T,R].
+    dtype:
+    - float32
+  - name: weight
+    description: Per-adapter LoRA B weights [N,S,R].
+    dtype:
+    - float16
+    - bfloat16
+  - name: indices
+    description: Adapter id per token [T]; negative id leaves the row unchanged.
+    dtype:
+    - int64
+  - name: y
+    description: Base output tensor [T,O] that receives a slice update.
+    dtype:
+    - float16
+    - bfloat16
+  outputs:
+  - name: y_out
+    description: Updated output tensor [T,O].
+    dtype:
+    - float16
+    - bfloat16
+  schema: lora_serving_bgmv_expand(Tensor x, Tensor weight, Tensor indices, Tensor y, int slice_offset=0, int slice_size=0) -> Tensor y_out
+  note: Reviewed Level0 LoRA serving bgmv_expand task; preserves serving semantics, adapter indirection, and non-updated y columns.

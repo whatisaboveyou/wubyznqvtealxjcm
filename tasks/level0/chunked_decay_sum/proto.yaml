@@ -1,0 +1,44 @@
+# ----------------------------------------------------------------------------
+# Copyright (c) 2026 Huawei Technologies Co., Ltd.
+# This program is free software, you can redistribute it and/or modify it under the terms and conditions of
+# CANN Open Software License Agreement Version 2.0 (the "License").
+# Please refer to the License for details. You may not use this file except in compliance with the License.
+# THIS SOFTWARE IS PROVIDED ON AN "AS IS" BASIS, WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED,
+# INCLUDING BUT NOT LIMITED TO NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE.
+# See LICENSE in the root of the software repository for the full text of the License.
+# ----------------------------------------------------------------------------
+operator:
+  name: ChunkedDecaySum
+  category: SequenceScan
+  difficulty: L0
+  formula: acc_t = exp(g_t) * acc_{t-1} + x_t, reset at chunk boundaries
+  description: Chunk-local decayed prefix sum.
+  shape_support: x [B,T,D], g [B,T,D], chunk_size positive.
+  attrs:
+  - name: chunk_size
+    type: int
+    default: 4
+    description: Reset interval for the scan.
+    required: false
+  inputs:
+  - name: x
+    description: Input sequence.
+    dtype:
+    - float16
+    - float32
+    - bfloat16
+  - name: g
+    description: Log-space per-element decay.
+    dtype:
+    - float16
+    - float32
+    - bfloat16
+  outputs:
+  - name: y
+    description: Chunk-local decayed prefix sum.
+    dtype:
+    - float16
+    - float32
+    - bfloat16
+  schema: chunked_decay_sum(Tensor x, Tensor g, int chunk_size=4) -> Tensor y
+  note: 'Level0 is a special marker for tasks not split by difficulty. '

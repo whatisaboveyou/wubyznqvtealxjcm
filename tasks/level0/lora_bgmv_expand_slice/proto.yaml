@@ -1,0 +1,54 @@
+# ----------------------------------------------------------------------------
+# Copyright (c) 2026 Huawei Technologies Co., Ltd.
+# This program is free software, you can redistribute it and/or modify it under the terms and conditions of
+# CANN Open Software License Agreement Version 2.0 (the "License").
+# Please refer to the License for details. You may not use this file except in compliance with the License.
+# THIS SOFTWARE IS PROVIDED ON AN "AS IS" BASIS, WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED,
+# INCLUDING BUT NOT LIMITED TO NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE.
+# See LICENSE in the root of the software repository for the full text of the License.
+# ----------------------------------------------------------------------------
+operator:
+  name: LoraBgmvExpandSlice
+  category: LoRA
+  difficulty: L0
+  formula: y_out[:, :] = base_y; y_out[b, offset:offset+S] += x[b] @ B[indices[b]].T when indices[b] >= 0.
+  description: vllm-ascend LoRA bgmv_expand style adapter-indexed slice accumulation.
+  shape_support: x [B,R], lora_b_weight [N,S,R] or [N,1,S,R], lora_indices [B], base_y [B,O], with R in {8,16,32,64} and offset+S <= O.
+  attrs:
+  - name: slice_offset
+    type: int
+    default: 0
+    description: Start column in base_y that receives the LoRA B projection.
+    required: false
+  - name: slice_size
+    type: int
+    default: 0
+    description: Number of output columns updated by the LoRA B projection; 0 means infer from weight.
+    required: false
+  inputs:
+  - name: x
+    description: Low-rank LoRA buffer [B,R], usually the bgmv_shrink output.
+    dtype:
+    - float32
+  - name: lora_b_weight
+    description: Per-adapter LoRA B weights [N,S,R] or [N,1,S,R].
+    dtype:
+    - float16
+    - bfloat16
+  - name: lora_indices
+    description: Adapter id per token [B]; negative id leaves the row unchanged.
+    dtype:
+    - int64
+  - name: base_y
+    description: Base output tensor [B,O] that receives a slice update.
+    dtype:
+    - float16
+    - bfloat16
+  outputs:
+  - name: y_out
+    description: Updated output tensor [B,O].
+    dtype:
+    - float16
+    - bfloat16
+  schema: lora_bgmv_expand_slice(Tensor x, Tensor lora_b_weight, Tensor lora_indices, Tensor base_y, int slice_offset=0, int slice_size=0) -> Tensor y_out
+  note: Derived from vllm-ascend csrc/torch_binding.cpp bgmv_expand and tests/e2e/nightly/single_node/ops/singlecard_ops/test_bgmv_expand.py.

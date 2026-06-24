@@ -1,0 +1,141 @@
+cases:
+- operator: DsaSparseIndexKvCompressEpilogVarlenSlotMajorTailBlockFp8E5m2PrimeT90Bs8
+  case_id: 1
+  input_shape: [[8, 2, 46], [89, 2, 46], [89]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 2, "round_scale_flag": 0, "layout": 2, "quant_group_size": 4}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-1-repaired-1-promoted-641-1"
+- operator: DsaSparseIndexKvCompressEpilogVarlenSlotMajorTailBlockFp8E5m2PrimeT90Bs8
+  case_id: 2
+  input_shape: [[8, 5, 28], [90, 5, 28], [90]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 0, "round_scale_flag": 1, "layout": 3, "quant_group_size": 8}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-2-repaired-2-promoted-641-2"
+- operator: DsaSparseIndexKvCompressEpilogVarlenSlotMajorTailBlockFp8E5m2PrimeT90Bs8
+  case_id: 3
+  input_shape: [[8, 3, 41], [91, 3, 41], [91]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 1, "round_scale_flag": 1, "layout": 0, "quant_group_size": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-3-repaired-3-promoted-641-3"
+- operator: DsaSparseIndexKvCompressEpilogVarlenSlotMajorTailBlockFp8E5m2PrimeT90Bs8
+  case_id: 4
+  input_shape: [[8, 6, 23], [92, 6, 23], [92]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 2, "round_scale_flag": 1, "layout": 1, "quant_group_size": 2}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-4-repaired-4-promoted-641-4"
+- operator: DsaSparseIndexKvCompressEpilogVarlenSlotMajorTailBlockFp8E5m2PrimeT90Bs8
+  case_id: 5
+  input_shape: [[8, 4, 36], [88, 4, 36], [88]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 0, "round_scale_flag": 0, "layout": 2, "quant_group_size": 4}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-5-repaired-5-promoted-641-5"
+- operator: DsaSparseIndexKvCompressEpilogVarlenSlotMajorTailBlockFp8E5m2PrimeT90Bs8
+  case_id: 6
+  input_shape: [[9, 2, 18], [89, 2, 18], [89]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 1, "round_scale_flag": 0, "layout": 3, "quant_group_size": 8}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-6-repaired-6-promoted-641-6"
+- operator: DsaSparseIndexKvCompressEpilogVarlenSlotMajorTailBlockFp8E5m2PrimeT90Bs8
+  case_id: 7
+  input_shape: [[9, 5, 31], [90, 5, 31], [90]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 2, "round_scale_flag": 0, "layout": 0, "quant_group_size": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-7-repaired-7-promoted-641-7"
+- operator: DsaSparseIndexKvCompressEpilogVarlenSlotMajorTailBlockFp8E5m2PrimeT90Bs8
+  case_id: 8
+  input_shape: [[9, 3, 44], [91, 3, 44], [91]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 0, "round_scale_flag": 1, "layout": 1, "quant_group_size": 2}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-8-repaired-8-promoted-641-8"
+- operator: DsaSparseIndexKvCompressEpilogVarlenSlotMajorTailBlockFp8E5m2PrimeT90Bs8
+  case_id: 9
+  input_shape: [[9, 6, 26], [92, 6, 26], [92]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 1, "round_scale_flag": 1, "layout": 2, "quant_group_size": 4}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-9-repaired-9-promoted-641-9"
+- operator: DsaSparseIndexKvCompressEpilogVarlenSlotMajorTailBlockFp8E5m2PrimeT90Bs8
+  case_id: 10
+  input_shape: [[9, 4, 39], [88, 4, 39], [88]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 2, "round_scale_flag": 1, "layout": 3, "quant_group_size": 8}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-10-repaired-10-promoted-641-10"
+- operator: DsaSparseIndexKvCompressEpilogVarlenSlotMajorTailBlockFp8E5m2PrimeT90Bs8
+  case_id: 11
+  input_shape: [[10, 2, 21], [89, 2, 21], [89]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 0, "round_scale_flag": 0, "layout": 0, "quant_group_size": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-11-repaired-11-promoted-641-11"
+- operator: DsaSparseIndexKvCompressEpilogVarlenSlotMajorTailBlockFp8E5m2PrimeT90Bs8
+  case_id: 12
+  input_shape: [[10, 5, 34], [90, 5, 34], [90]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 1, "round_scale_flag": 0, "layout": 1, "quant_group_size": 2}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-12-repaired-12-promoted-641-12"
+- operator: DsaSparseIndexKvCompressEpilogVarlenSlotMajorTailBlockFp8E5m2PrimeT90Bs8
+  case_id: 13
+  input_shape: [[10, 3, 47], [91, 3, 47], [91]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 2, "round_scale_flag": 0, "layout": 2, "quant_group_size": 4}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-13-repaired-13-promoted-641-13"
+- operator: DsaSparseIndexKvCompressEpilogVarlenSlotMajorTailBlockFp8E5m2PrimeT90Bs8
+  case_id: 14
+  input_shape: [[10, 6, 29], [92, 6, 29], [92]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 0, "round_scale_flag": 1, "layout": 3, "quant_group_size": 8}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-14-repaired-14-promoted-641-14"
+- operator: DsaSparseIndexKvCompressEpilogVarlenSlotMajorTailBlockFp8E5m2PrimeT90Bs8
+  case_id: 15
+  input_shape: [[10, 4, 42], [88, 4, 42], [88]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 1, "round_scale_flag": 1, "layout": 0, "quant_group_size": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-15-repaired-15-promoted-641-15"
+- operator: DsaSparseIndexKvCompressEpilogVarlenSlotMajorTailBlockFp8E5m2PrimeT90Bs8
+  case_id: 16
+  input_shape: [[11, 2, 24], [89, 2, 24], [89]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 2, "round_scale_flag": 1, "layout": 1, "quant_group_size": 2}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-16-repaired-16-promoted-641-16"
+- operator: DsaSparseIndexKvCompressEpilogVarlenSlotMajorTailBlockFp8E5m2PrimeT90Bs8
+  case_id: 17
+  input_shape: [[11, 5, 37], [90, 5, 37], [90]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 0, "round_scale_flag": 0, "layout": 2, "quant_group_size": 4}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-17-repaired-17-promoted-641-17"
+- operator: DsaSparseIndexKvCompressEpilogVarlenSlotMajorTailBlockFp8E5m2PrimeT90Bs8
+  case_id: 18
+  input_shape: [[11, 3, 19], [91, 3, 19], [91]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 1, "round_scale_flag": 0, "layout": 3, "quant_group_size": 8}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-18-repaired-18-promoted-641-18"
+- operator: DsaSparseIndexKvCompressEpilogVarlenSlotMajorTailBlockFp8E5m2PrimeT90Bs8
+  case_id: 19
+  input_shape: [[11, 6, 32], [92, 6, 32], [92]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 2, "round_scale_flag": 0, "layout": 0, "quant_group_size": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-19-repaired-19-promoted-641-19"
+- operator: DsaSparseIndexKvCompressEpilogVarlenSlotMajorTailBlockFp8E5m2PrimeT90Bs8
+  case_id: 20
+  input_shape: [[11, 4, 45], [88, 4, 45], [88]]
+  dtype: ["float32", "float32", "int32"]
+  attrs: {"quant_mode": 0, "round_scale_flag": 1, "layout": 1, "quant_group_size": 2}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-20-repaired-20-promoted-641-20"

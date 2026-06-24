@@ -1,0 +1,141 @@
+cases:
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorDiscardRequestBoundaryInt32WideBatchB3
+  case_id: 1
+  input_shape: [[3, 17], [3], [3], [3]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 3264, "min_n": 3, "max_n": 3, "k": 1}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "discard_request_boundary-case-1-repaired-1-promoted-131-1"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorDiscardRequestBoundaryInt32WideBatchB3
+  case_id: 2
+  input_shape: [[4, 30], [4], [4], [4]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 3277, "min_n": 1, "max_n": 2, "k": 3}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "discard_request_boundary-case-2-repaired-2-promoted-131-2"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorDiscardRequestBoundaryInt32WideBatchB3
+  case_id: 3
+  input_shape: [[5, 43], [5], [5], [5]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 3290, "min_n": 2, "max_n": 4, "k": 6}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "discard_request_boundary-case-3-repaired-3-promoted-131-3"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorDiscardRequestBoundaryInt32WideBatchB3
+  case_id: 4
+  input_shape: [[6, 56], [6], [6], [6]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 3303, "min_n": 3, "max_n": 6, "k": 8}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "discard_request_boundary-case-4-repaired-4-promoted-131-4"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorDiscardRequestBoundaryInt32WideBatchB3
+  case_id: 5
+  input_shape: [[1, 69], [1], [1], [1]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 3316, "min_n": 1, "max_n": 1, "k": 3}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "discard_request_boundary-case-5-repaired-5-promoted-131-5"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorDiscardRequestBoundaryInt32WideBatchB3
+  case_id: 6
+  input_shape: [[2, 82], [2], [2], [2]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 3329, "min_n": 2, "max_n": 3, "k": 6}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "discard_request_boundary-case-6-repaired-6-promoted-131-6"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorDiscardRequestBoundaryInt32WideBatchB3
+  case_id: 7
+  input_shape: [[3, 95], [3], [3], [3]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 3342, "min_n": 3, "max_n": 5, "k": 8}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "discard_request_boundary-case-7-repaired-7-promoted-131-7"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorDiscardRequestBoundaryInt32WideBatchB3
+  case_id: 8
+  input_shape: [[4, 11], [4], [4], [4]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 3355, "min_n": 1, "max_n": 4, "k": 3}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "discard_request_boundary-case-8-repaired-8-promoted-131-8"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorDiscardRequestBoundaryInt32WideBatchB3
+  case_id: 9
+  input_shape: [[5, 24], [5], [5], [5]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 3368, "min_n": 2, "max_n": 2, "k": 5}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "discard_request_boundary-case-9-repaired-9-promoted-131-9"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorDiscardRequestBoundaryInt32WideBatchB3
+  case_id: 10
+  input_shape: [[6, 37], [6], [6], [6]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 3381, "min_n": 3, "max_n": 4, "k": 8}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "discard_request_boundary-case-10-repaired-10-promoted-131-10"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorDiscardRequestBoundaryInt32WideBatchB3
+  case_id: 11
+  input_shape: [[1, 50], [1], [1], [1]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 3394, "min_n": 1, "max_n": 3, "k": 3}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "discard_request_boundary-case-11-repaired-11-promoted-131-11"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorDiscardRequestBoundaryInt32WideBatchB3
+  case_id: 12
+  input_shape: [[2, 63], [2], [2], [2]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 3407, "min_n": 2, "max_n": 5, "k": 5}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "discard_request_boundary-case-12-repaired-12-promoted-131-12"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorDiscardRequestBoundaryInt32WideBatchB3
+  case_id: 13
+  input_shape: [[3, 76], [3], [3], [3]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 3420, "min_n": 3, "max_n": 3, "k": 8}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "discard_request_boundary-case-13-repaired-13-promoted-131-13"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorDiscardRequestBoundaryInt32WideBatchB3
+  case_id: 14
+  input_shape: [[4, 89], [4], [4], [4]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 3433, "min_n": 1, "max_n": 2, "k": 2}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "discard_request_boundary-case-14-repaired-14-promoted-131-14"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorDiscardRequestBoundaryInt32WideBatchB3
+  case_id: 15
+  input_shape: [[5, 102], [5], [5], [5]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 3446, "min_n": 2, "max_n": 4, "k": 5}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "discard_request_boundary-case-15-repaired-15-promoted-131-15"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorDiscardRequestBoundaryInt32WideBatchB3
+  case_id: 16
+  input_shape: [[6, 18], [6], [6], [6]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 3459, "min_n": 3, "max_n": 6, "k": 8}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "discard_request_boundary-case-16-repaired-16-promoted-131-16"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorDiscardRequestBoundaryInt32WideBatchB3
+  case_id: 17
+  input_shape: [[1, 31], [1], [1], [1]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 3472, "min_n": 1, "max_n": 1, "k": 2}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "discard_request_boundary-case-17-repaired-17-promoted-131-17"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorDiscardRequestBoundaryInt32WideBatchB3
+  case_id: 18
+  input_shape: [[2, 44], [2], [2], [2]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 3485, "min_n": 2, "max_n": 3, "k": 5}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "discard_request_boundary-case-18-repaired-18-promoted-131-18"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorDiscardRequestBoundaryInt32WideBatchB3
+  case_id: 19
+  input_shape: [[3, 57], [3], [3], [3]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 3498, "min_n": 3, "max_n": 5, "k": 7}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "discard_request_boundary-case-19-repaired-19-promoted-131-19"
+- operator: SamplerSpecDecodeNgramSpecDecodeDecodeTokenMajorDiscardRequestBoundaryInt32WideBatchB3
+  case_id: 20
+  input_shape: [[4, 70], [4], [4], [4]]
+  dtype: ["int32", "int32", "int32", "int32"]
+  attrs: {"vocab_size": 3511, "min_n": 1, "max_n": 4, "k": 2}
+  value_range: [[-1, 3], [0, 3], [-1, 3], [0, 3]]
+  note: "discard_request_boundary-case-20-repaired-20-promoted-131-20"

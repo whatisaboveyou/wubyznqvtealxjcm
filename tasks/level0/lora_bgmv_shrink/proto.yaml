@@ -1,0 +1,44 @@
+# ----------------------------------------------------------------------------
+# Copyright (c) 2026 Huawei Technologies Co., Ltd.
+# This program is free software, you can redistribute it and/or modify it under the terms and conditions of
+# CANN Open Software License Agreement Version 2.0 (the "License").
+# Please refer to the License for details. You may not use this file except in compliance with the License.
+# THIS SOFTWARE IS PROVIDED ON AN "AS IS" BASIS, WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED,
+# INCLUDING BUT NOT LIMITED TO NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE.
+# See LICENSE in the root of the software repository for the full text of the License.
+# ----------------------------------------------------------------------------
+operator:
+  name: LoraBgmvShrink
+  category: LoRA
+  difficulty: L0
+  formula: y[b, r] = scale * sum_k x[b, k] * A[indices[b], r, k], with indices[b] < 0 leaving y[b, :] as zero.
+  description: vllm-ascend LoRA bgmv_shrink style batched adapter-indexed low-rank projection.
+  shape_support: x [B,K], lora_a_weight [N,R,K] or [N,1,R,K], lora_indices [B]. K must be greater than R.
+  attrs:
+  - name: scale
+    type: float
+    default: 1.0
+    description: Multiplicative LoRA scaling applied after the dot product.
+    required: false
+  inputs:
+  - name: x
+    description: Token hidden states [B,K].
+    dtype:
+    - float16
+    - bfloat16
+  - name: lora_a_weight
+    description: Per-adapter LoRA A weights [N,R,K] or [N,1,R,K].
+    dtype:
+    - float16
+    - bfloat16
+  - name: lora_indices
+    description: Adapter id per token [B]; negative id skips the token.
+    dtype:
+    - int64
+  outputs:
+  - name: y
+    description: Low-rank LoRA buffer [B,R] in float32 accumulation dtype.
+    dtype:
+    - float32
+  schema: lora_bgmv_shrink(Tensor x, Tensor lora_a_weight, Tensor lora_indices, float scale=1.0) -> Tensor y
+  note: Derived from vllm-ascend csrc/torch_binding.cpp bgmv_shrink and tests/e2e/nightly/single_node/ops/singlecard_ops/test_bgmv_shrink.py.

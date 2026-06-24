@@ -1,0 +1,598 @@
+# ----------------------------------------------------------------------------
+# Copyright (c) 2026 Huawei Technologies Co., Ltd.
+# This program is free software, you can redistribute it and/or modify it under the terms and conditions of
+# CANN Open Software License Agreement Version 2.0 (the "License").
+# Please refer to the License for details. You may not use this file except in compliance with the License.
+# THIS SOFTWARE IS PROVIDED ON AN "AS IS" BASIS, WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED,
+# INCLUDING BUT NOT LIMITED TO NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE.
+# See LICENSE in the root of the software repository for the full text of the License.
+# ----------------------------------------------------------------------------
+cases:
+- operator: LoraBgmvExpandSlice
+  case_id: 1
+  input_shape:
+  - - 21
+    - 8
+  - - 3
+    - 13
+    - 8
+  - - 21
+  - - 21
+    - 13
+  dtype:
+  - float32
+  - float16
+  - int64
+  - float16
+  attrs:
+    slice_offset: 0
+    slice_size: 13
+  value_range:
+  - - -0.25
+    - 0.25
+  - - -0.25
+    - 0.25
+  - - -1
+    - 2
+  - - -0.5
+    - 0.5
+  note: lora-bgmv-expand-slice-full-width-rank8
+- operator: LoraBgmvExpandSlice
+  case_id: 2
+  input_shape:
+  - - 22
+    - 16
+  - - 4
+    - 1
+    - 19
+    - 16
+  - - 22
+  - - 22
+    - 31
+  dtype:
+  - float32
+  - bfloat16
+  - int64
+  - bfloat16
+  attrs:
+    slice_offset: 5
+    slice_size: 19
+  value_range:
+  - - -0.25
+    - 0.25
+  - - -0.25
+    - 0.25
+  - - -1
+    - 3
+  - - -0.5
+    - 0.5
+  note: lora-bgmv-expand-slice-offset-slice-rank16-four-dimensional
+- operator: LoraBgmvExpandSlice
+  case_id: 3
+  input_shape:
+  - - 23
+    - 32
+  - - 5
+    - 37
+    - 32
+  - - 23
+  - - 23
+    - 43
+  dtype:
+  - float32
+  - float16
+  - int64
+  - float16
+  attrs:
+    slice_offset: 2
+    slice_size: 37
+  value_range:
+  - - -0.25
+    - 0.25
+  - - -0.25
+    - 0.25
+  - - -1
+    - 4
+  - - -0.5
+    - 0.5
+  note: lora-bgmv-expand-slice-rank32-prime-slice
+- operator: LoraBgmvExpandSlice
+  case_id: 4
+  input_shape:
+  - - 24
+    - 64
+  - - 3
+    - 71
+    - 64
+  - - 24
+  - - 24
+    - 96
+  dtype:
+  - float32
+  - bfloat16
+  - int64
+  - bfloat16
+  attrs:
+    slice_offset: 11
+    slice_size: 71
+  value_range:
+  - - -0.25
+    - 0.25
+  - - -0.25
+    - 0.25
+  - - -1
+    - 2
+  - - -0.5
+    - 0.5
+  note: lora-bgmv-expand-slice-rank64-wide-slice
+- operator: LoraBgmvExpandSlice
+  case_id: 5
+  input_shape:
+  - - 25
+    - 8
+  - - 6
+    - 1
+    - 17
+    - 8
+  - - 25
+  - - 25
+    - 28
+  dtype:
+  - float32
+  - float16
+  - int64
+  - float16
+  attrs:
+    slice_offset: 3
+    slice_size: 17
+  value_range:
+  - - -0.25
+    - 0.25
+  - - -0.25
+    - 0.25
+  - - -1
+    - 5
+  - - -0.5
+    - 0.5
+  note: lora-bgmv-expand-slice-rank8-offset-four-dimensional
+- operator: LoraBgmvExpandSlice
+  case_id: 6
+  input_shape:
+  - - 26
+    - 16
+  - - 2
+    - 32
+    - 16
+  - - 26
+  - - 26
+    - 64
+  dtype:
+  - float32
+  - bfloat16
+  - int64
+  - bfloat16
+  attrs:
+    slice_offset: 0
+    slice_size: 32
+  value_range:
+  - - -0.25
+    - 0.25
+  - - -0.25
+    - 0.25
+  - - -1
+    - 1
+  - - -0.5
+    - 0.5
+  note: lora-bgmv-expand-slice-rank16-half-output
+- operator: LoraBgmvExpandSlice
+  case_id: 7
+  input_shape:
+  - - 27
+    - 32
+  - - 7
+    - 1
+    - 48
+    - 32
+  - - 27
+  - - 27
+    - 70
+  dtype:
+  - float32
+  - float16
+  - int64
+  - float16
+  attrs:
+    slice_offset: 7
+    slice_size: 48
+  value_range:
+  - - -0.25
+    - 0.25
+  - - -0.25
+    - 0.25
+  - - -1
+    - 6
+  - - -0.5
+    - 0.5
+  note: lora-bgmv-expand-slice-rank32-seven-adapter-four-dimensional
+- operator: LoraBgmvExpandSlice
+  case_id: 8
+  input_shape:
+  - - 28
+    - 64
+  - - 4
+    - 80
+    - 64
+  - - 28
+  - - 28
+    - 101
+  dtype:
+  - float32
+  - bfloat16
+  - int64
+  - bfloat16
+  attrs:
+    slice_offset: 13
+    slice_size: 80
+  value_range:
+  - - -0.25
+    - 0.25
+  - - -0.25
+    - 0.25
+  - - -1
+    - 3
+  - - -0.5
+    - 0.5
+  note: lora-bgmv-expand-slice-rank64-offset-bfloat16
+- operator: LoraBgmvExpandSlice
+  case_id: 9
+  input_shape:
+  - - 29
+    - 8
+  - - 8
+    - 23
+    - 8
+  - - 29
+  - - 29
+    - 41
+  dtype:
+  - float32
+  - float16
+  - int64
+  - float16
+  attrs:
+    slice_offset: 9
+    slice_size: 23
+  value_range:
+  - - -0.25
+    - 0.25
+  - - -0.25
+    - 0.25
+  - - -1
+    - 7
+  - - -0.5
+    - 0.5
+  note: lora-bgmv-expand-slice-rank8-many-adapters
+- operator: LoraBgmvExpandSlice
+  case_id: 10
+  input_shape:
+  - - 30
+    - 16
+  - - 5
+    - 1
+    - 29
+    - 16
+  - - 30
+  - - 30
+    - 33
+  dtype:
+  - float32
+  - bfloat16
+  - int64
+  - bfloat16
+  attrs:
+    slice_offset: 1
+    slice_size: 29
+  value_range:
+  - - -0.25
+    - 0.25
+  - - -0.25
+    - 0.25
+  - - -1
+    - 4
+  - - -0.5
+    - 0.5
+  note: lora-bgmv-expand-slice-rank16-narrow-tail-four-dimensional
+- operator: LoraBgmvExpandSlice
+  case_id: 11
+  input_shape:
+  - - 31
+    - 32
+  - - 3
+    - 64
+    - 32
+  - - 31
+  - - 31
+    - 68
+  dtype:
+  - float32
+  - float16
+  - int64
+  - float16
+  attrs:
+    slice_offset: 0
+    slice_size: 64
+  value_range:
+  - - -0.25
+    - 0.25
+  - - -0.25
+    - 0.25
+  - - -1
+    - 2
+  - - -0.5
+    - 0.5
+  note: lora-bgmv-expand-slice-rank32-zero-offset
+- operator: LoraBgmvExpandSlice
+  case_id: 12
+  input_shape:
+  - - 32
+    - 64
+  - - 6
+    - 1
+    - 96
+    - 64
+  - - 32
+  - - 32
+    - 123
+  dtype:
+  - float32
+  - bfloat16
+  - int64
+  - bfloat16
+  attrs:
+    slice_offset: 5
+    slice_size: 96
+  value_range:
+  - - -0.25
+    - 0.25
+  - - -0.25
+    - 0.25
+  - - -1
+    - 5
+  - - -0.5
+    - 0.5
+  note: lora-bgmv-expand-slice-rank64-wide-four-dimensional
+- operator: LoraBgmvExpandSlice
+  case_id: 13
+  input_shape:
+  - - 33
+    - 8
+  - - 9
+    - 10
+    - 8
+  - - 33
+  - - 33
+    - 27
+  dtype:
+  - float32
+  - float16
+  - int64
+  - float16
+  attrs:
+    slice_offset: 14
+    slice_size: 10
+  value_range:
+  - - -0.25
+    - 0.25
+  - - -0.25
+    - 0.25
+  - - -1
+    - 8
+  - - -0.5
+    - 0.5
+  note: lora-bgmv-expand-slice-rank8-small-slice-late-offset
+- operator: LoraBgmvExpandSlice
+  case_id: 14
+  input_shape:
+  - - 34
+    - 16
+  - - 4
+    - 40
+    - 16
+  - - 34
+  - - 34
+    - 80
+  dtype:
+  - float32
+  - bfloat16
+  - int64
+  - bfloat16
+  attrs:
+    slice_offset: 17
+    slice_size: 40
+  value_range:
+  - - -0.25
+    - 0.25
+  - - -0.25
+    - 0.25
+  - - -1
+    - 3
+  - - -0.5
+    - 0.5
+  note: lora-bgmv-expand-slice-rank16-late-offset
+- operator: LoraBgmvExpandSlice
+  case_id: 15
+  input_shape:
+  - - 35
+    - 32
+  - - 7
+    - 1
+    - 52
+    - 32
+  - - 35
+  - - 35
+    - 75
+  dtype:
+  - float32
+  - float16
+  - int64
+  - float16
+  attrs:
+    slice_offset: 6
+    slice_size: 52
+  value_range:
+  - - -0.25
+    - 0.25
+  - - -0.25
+    - 0.25
+  - - -1
+    - 6
+  - - -0.5
+    - 0.5
+  note: lora-bgmv-expand-slice-rank32-mid-slice-four-dimensional
+- operator: LoraBgmvExpandSlice
+  case_id: 16
+  input_shape:
+  - - 36
+    - 64
+  - - 5
+    - 73
+    - 64
+  - - 36
+  - - 36
+    - 90
+  dtype:
+  - float32
+  - bfloat16
+  - int64
+  - bfloat16
+  attrs:
+    slice_offset: 0
+    slice_size: 73
+  value_range:
+  - - -0.25
+    - 0.25
+  - - -0.25
+    - 0.25
+  - - -1
+    - 4
+  - - -0.5
+    - 0.5
+  note: lora-bgmv-expand-slice-rank64-zero-offset
+- operator: LoraBgmvExpandSlice
+  case_id: 17
+  input_shape:
+  - - 37
+    - 8
+  - - 3
+    - 31
+    - 8
+  - - 37
+  - - 37
+    - 54
+  dtype:
+  - float32
+  - float16
+  - int64
+  - float16
+  attrs:
+    slice_offset: 2
+    slice_size: 31
+  value_range:
+  - - -0.25
+    - 0.25
+  - - -0.25
+    - 0.25
+  - - -1
+    - 2
+  - - -0.5
+    - 0.5
+  note: lora-bgmv-expand-slice-rank8-wide-output
+- operator: LoraBgmvExpandSlice
+  case_id: 18
+  input_shape:
+  - - 38
+    - 16
+  - - 8
+    - 1
+    - 44
+    - 16
+  - - 38
+  - - 38
+    - 66
+  dtype:
+  - float32
+  - bfloat16
+  - int64
+  - bfloat16
+  attrs:
+    slice_offset: 11
+    slice_size: 44
+  value_range:
+  - - -0.25
+    - 0.25
+  - - -0.25
+    - 0.25
+  - - -1
+    - 7
+  - - -0.5
+    - 0.5
+  note: lora-bgmv-expand-slice-rank16-eight-adapters-four-dimensional
+- operator: LoraBgmvExpandSlice
+  case_id: 19
+  input_shape:
+  - - 39
+    - 32
+  - - 6
+    - 57
+    - 32
+  - - 39
+  - - 39
+    - 99
+  dtype:
+  - float32
+  - float16
+  - int64
+  - float16
+  attrs:
+    slice_offset: 19
+    slice_size: 57
+  value_range:
+  - - -0.25
+    - 0.25
+  - - -0.25
+    - 0.25
+  - - -1
+    - 5
+  - - -0.5
+    - 0.5
+  note: lora-bgmv-expand-slice-rank32-late-slice
+- operator: LoraBgmvExpandSlice
+  case_id: 20
+  input_shape:
+  - - 40
+    - 64
+  - - 9
+    - 1
+    - 88
+    - 64
+  - - 40
+  - - 40
+    - 111
+  dtype:
+  - float32
+  - bfloat16
+  - int64
+  - bfloat16
+  attrs:
+    slice_offset: 4
+    slice_size: 88
+  value_range:
+  - - -0.25
+    - 0.25
+  - - -0.25
+    - 0.25
+  - - -1
+    - 8
+  - - -0.5
+    - 0.5
+  note: lora-bgmv-expand-slice-rank64-nine-adapters-four-dimensional

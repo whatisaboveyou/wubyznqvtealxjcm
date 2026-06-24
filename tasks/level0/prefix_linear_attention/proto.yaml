@@ -1,0 +1,50 @@
+# ----------------------------------------------------------------------------
+# Copyright (c) 2026 Huawei Technologies Co., Ltd.
+# This program is free software, you can redistribute it and/or modify it under the terms and conditions of
+# CANN Open Software License Agreement Version 2.0 (the "License").
+# Please refer to the License for details. You may not use this file except in compliance with the License.
+# THIS SOFTWARE IS PROVIDED ON AN "AS IS" BASIS, WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED,
+# INCLUDING BUT NOT LIMITED TO NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE.
+# See LICENSE in the root of the software repository for the full text of the License.
+# ----------------------------------------------------------------------------
+operator:
+  name: PrefixLinearAttention
+  category: LinearAttention
+  difficulty: L0
+  formula: S_t = S_{t-1} + k_t v_t^T; o_t = scale * q_t^T S_t
+  description: Causal prefix linear attention recurrence.
+  shape_support: q/k [B,T,H,K], v [B,T,H,V].
+  attrs:
+  - name: scale
+    type: float
+    default: -1.0
+    description: If <=0 use 1/sqrt(K).
+    required: false
+  inputs:
+  - name: q
+    description: Query tensor.
+    dtype:
+    - float16
+    - float32
+    - bfloat16
+  - name: k
+    description: Key tensor.
+    dtype:
+    - float16
+    - float32
+    - bfloat16
+  - name: v
+    description: Value tensor.
+    dtype:
+    - float16
+    - float32
+    - bfloat16
+  outputs:
+  - name: o
+    description: Prefix linear attention output.
+    dtype:
+    - float16
+    - float32
+    - bfloat16
+  schema: prefix_linear_attention(Tensor q, Tensor k, Tensor v, float scale=-1.0) -> Tensor o
+  note: 'Level0 is a special marker for tasks not split by difficulty. '

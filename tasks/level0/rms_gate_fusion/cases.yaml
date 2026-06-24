@@ -1,0 +1,580 @@
+# ----------------------------------------------------------------------------
+# Copyright (c) 2026 Huawei Technologies Co., Ltd.
+# This program is free software, you can redistribute it and/or modify it under the terms and conditions of
+# CANN Open Software License Agreement Version 2.0 (the "License").
+# Please refer to the License for details. You can not use this file except in compliance with the License.
+# THIS SOFTWARE IS PROVIDED ON AN "AS IS" BASIS, WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED,
+# INCLUDING BUT NOT LIMITED TO NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE.
+# See LICENSE in the root of the software repository for the full text of the License.
+# ----------------------------------------------------------------------------
+cases:
+- operator: RmsGateFusion
+  case_id: 1
+  input_shape:
+  - - 1
+    - 13
+    - 6
+  - - 1
+    - 13
+    - 6
+  - - 1
+    - 13
+    - 6
+  - - 6
+  dtype:
+  - float32
+  - float32
+  - float32
+  - float32
+  attrs:
+    epsilon: 1.0e-06
+  value_range:
+  - &id001
+    - -0.75
+    - 0.75
+  - *id001
+  - - -6.0
+    - 6.0
+  - - 0.5
+    - 1.5
+  note: rms-gate-fusion-minimal-boundary-float32
+- operator: RmsGateFusion
+  case_id: 2
+  input_shape:
+  - - 2
+    - 18
+    - 10
+  - - 2
+    - 18
+    - 10
+  - - 2
+    - 18
+    - 10
+  - - 10
+  dtype:
+  - float16
+  - float16
+  - float16
+  - float16
+  attrs:
+    epsilon: 1.0e-05
+  value_range:
+  - &id002
+    - -1.5
+    - 1.5
+  - *id002
+  - - -2.0
+    - 2.0
+  - - -1.0
+    - 1.0
+  note: rms-gate-fusion-small-prime-length-float16
+- operator: RmsGateFusion
+  case_id: 3
+  input_shape:
+  - - 1
+    - 27
+    - 4
+  - - 1
+    - 27
+    - 4
+  - - 1
+    - 27
+    - 4
+  - - 4
+  dtype:
+  - bfloat16
+  - bfloat16
+  - bfloat16
+  - bfloat16
+  attrs:
+    epsilon: 0.0001
+  value_range:
+  - &id003
+    - -4.0
+    - 4.0
+  - *id003
+  - - 4.0
+    - 8.0
+  - - 0.01
+    - 0.1
+  note: rms-gate-fusion-odd-tail-bfloat16
+- operator: RmsGateFusion
+  case_id: 4
+  input_shape:
+  - - 3
+    - 11
+    - 8
+  - - 3
+    - 11
+    - 8
+  - - 3
+    - 11
+    - 8
+  - - 8
+  dtype:
+  - float32
+  - float32
+  - float32
+  - float32
+  attrs:
+    epsilon: 1.0e-08
+  value_range:
+  - &id004
+    - -0.25
+    - 0.25
+  - *id004
+  - - -8.0
+    - -4.0
+  - - 2.0
+    - 4.0
+  note: rms-gate-fusion-multi-batch-short-float32
+- operator: RmsGateFusion
+  case_id: 5
+  input_shape:
+  - - 1
+    - 42
+    - 5
+  - - 1
+    - 42
+    - 5
+  - - 1
+    - 42
+    - 5
+  - - 5
+  dtype:
+  - float16
+  - float16
+  - float16
+  - float16
+  attrs:
+    epsilon: 5.0e-06
+  value_range:
+  - &id005
+    - -1.0
+    - 1.0
+  - *id005
+  - - -0.5
+    - 0.5
+  - - -2.0
+    - -0.5
+  note: rms-gate-fusion-long-tail-float16
+- operator: RmsGateFusion
+  case_id: 6
+  input_shape:
+  - - 2
+    - 7
+    - 14
+  - - 2
+    - 7
+    - 14
+  - - 2
+    - 7
+    - 14
+  - - 14
+  dtype:
+  - bfloat16
+  - bfloat16
+  - bfloat16
+  - bfloat16
+  attrs:
+    epsilon: 2.0e-05
+  value_range:
+  - *id001
+  - *id001
+  - - -6.0
+    - 6.0
+  - - 0.5
+    - 1.5
+  note: rms-gate-fusion-wide-feature-bfloat16
+- operator: RmsGateFusion
+  case_id: 7
+  input_shape:
+  - - 4
+    - 6
+    - 9
+  - - 4
+    - 6
+    - 9
+  - - 4
+    - 6
+    - 9
+  - - 9
+  dtype:
+  - float32
+  - float32
+  - float32
+  - float32
+  attrs:
+    epsilon: 0.001
+  value_range:
+  - *id002
+  - *id002
+  - - -2.0
+    - 2.0
+  - - -1.0
+    - 1.0
+  note: rms-gate-fusion-multi-batch-ragged-float32
+- operator: RmsGateFusion
+  case_id: 8
+  input_shape:
+  - - 1
+    - 50
+    - 7
+  - - 1
+    - 50
+    - 7
+  - - 1
+    - 50
+    - 7
+  - - 7
+  dtype:
+  - float16
+  - float16
+  - float16
+  - float16
+  attrs:
+    epsilon: 1.0e-07
+  value_range:
+  - *id003
+  - *id003
+  - - 4.0
+    - 8.0
+  - - 0.01
+    - 0.1
+  note: rms-gate-fusion-long-single-batch-float16
+- operator: RmsGateFusion
+  case_id: 9
+  input_shape:
+  - - 2
+    - 24
+    - 6
+  - - 2
+    - 24
+    - 6
+  - - 2
+    - 24
+    - 6
+  - - 6
+  dtype:
+  - bfloat16
+  - bfloat16
+  - bfloat16
+  - bfloat16
+  attrs:
+    epsilon: 3.0e-06
+  value_range:
+  - *id004
+  - *id004
+  - - -8.0
+    - -4.0
+  - - 2.0
+    - 4.0
+  note: rms-gate-fusion-non-power-two-bfloat16
+- operator: RmsGateFusion
+  case_id: 10
+  input_shape:
+  - - 3
+    - 15
+    - 12
+  - - 3
+    - 15
+    - 12
+  - - 3
+    - 15
+    - 12
+  - - 12
+  dtype:
+  - float32
+  - float32
+  - float32
+  - float32
+  attrs:
+    epsilon: 7.0e-05
+  value_range:
+  - *id005
+  - *id005
+  - - -0.5
+    - 0.5
+  - - -2.0
+    - -0.5
+  note: rms-gate-fusion-mid-length-float32
+- operator: RmsGateFusion
+  case_id: 11
+  input_shape:
+  - - 1
+    - 61
+    - 8
+  - - 1
+    - 61
+    - 8
+  - - 1
+    - 61
+    - 8
+  - - 8
+  dtype:
+  - float16
+  - float16
+  - float16
+  - float16
+  attrs:
+    epsilon: 1.0e-06
+  value_range:
+  - *id001
+  - *id001
+  - - -6.0
+    - 6.0
+  - - 0.5
+    - 1.5
+  note: rms-gate-fusion-longer-accumulation-float16
+- operator: RmsGateFusion
+  case_id: 12
+  input_shape:
+  - - 2
+    - 33
+    - 4
+  - - 2
+    - 33
+    - 4
+  - - 2
+    - 33
+    - 4
+  - - 4
+  dtype:
+  - bfloat16
+  - bfloat16
+  - bfloat16
+  - bfloat16
+  attrs:
+    epsilon: 4.0e-05
+  value_range:
+  - *id002
+  - *id002
+  - - -2.0
+    - 2.0
+  - - -1.0
+    - 1.0
+  note: rms-gate-fusion-prime-time-bfloat16
+- operator: RmsGateFusion
+  case_id: 13
+  input_shape:
+  - - 1
+    - 20
+    - 20
+  - - 1
+    - 20
+    - 20
+  - - 1
+    - 20
+    - 20
+  - - 20
+  dtype:
+  - float32
+  - float32
+  - float32
+  - float32
+  attrs:
+    epsilon: 0.0001
+  value_range:
+  - *id003
+  - *id003
+  - - 4.0
+    - 8.0
+  - - 0.01
+    - 0.1
+  note: rms-gate-fusion-wide-state-float32
+- operator: RmsGateFusion
+  case_id: 14
+  input_shape:
+  - - 4
+    - 10
+    - 11
+  - - 4
+    - 10
+    - 11
+  - - 4
+    - 10
+    - 11
+  - - 11
+  dtype:
+  - float16
+  - float16
+  - float16
+  - float16
+  attrs:
+    epsilon: 1.0e-08
+  value_range:
+  - *id004
+  - *id004
+  - - -8.0
+    - -4.0
+  - - 2.0
+    - 4.0
+  note: rms-gate-fusion-attr-nondivisible-float16
+- operator: RmsGateFusion
+  case_id: 15
+  input_shape:
+  - - 2
+    - 22
+    - 13
+  - - 2
+    - 22
+    - 13
+  - - 2
+    - 22
+    - 13
+  - - 13
+  dtype:
+  - bfloat16
+  - bfloat16
+  - bfloat16
+  - bfloat16
+  attrs:
+    epsilon: 9.0e-06
+  value_range:
+  - *id005
+  - *id005
+  - - -0.5
+    - 0.5
+  - - -2.0
+    - -0.5
+  note: rms-gate-fusion-short-wide-bfloat16
+- operator: RmsGateFusion
+  case_id: 16
+  input_shape:
+  - - 1
+    - 6
+    - 30
+  - - 1
+    - 6
+    - 30
+  - - 1
+    - 6
+    - 30
+  - - 30
+  dtype:
+  - float32
+  - float32
+  - float32
+  - float32
+  attrs:
+    epsilon: 1.0e-05
+  value_range:
+  - *id001
+  - *id001
+  - - -6.0
+    - 6.0
+  - - 0.5
+    - 1.5
+  note: rms-gate-fusion-stress-tail-float32
+- operator: RmsGateFusion
+  case_id: 17
+  input_shape:
+  - - 3
+    - 29
+    - 5
+  - - 3
+    - 29
+    - 5
+  - - 3
+    - 29
+    - 5
+  - - 5
+  dtype:
+  - float16
+  - float16
+  - float16
+  - float16
+  attrs:
+    epsilon: 0.0002
+  value_range:
+  - *id002
+  - *id002
+  - - -2.0
+    - 2.0
+  - - -1.0
+    - 1.0
+  note: rms-gate-fusion-multi-head-mixed-float16
+- operator: RmsGateFusion
+  case_id: 18
+  input_shape:
+  - - 2
+    - 12
+    - 18
+  - - 2
+    - 12
+    - 18
+  - - 2
+    - 12
+    - 18
+  - - 18
+  dtype:
+  - bfloat16
+  - bfloat16
+  - bfloat16
+  - bfloat16
+  attrs:
+    epsilon: 6.0e-07
+  value_range:
+  - *id003
+  - *id003
+  - - 4.0
+    - 8.0
+  - - 0.01
+    - 0.1
+  note: rms-gate-fusion-unseen-aspect-bfloat16
+- operator: RmsGateFusion
+  case_id: 19
+  input_shape:
+  - - 1
+    - 57
+    - 9
+  - - 1
+    - 57
+    - 9
+  - - 1
+    - 57
+    - 9
+  - - 9
+  dtype:
+  - float32
+  - float32
+  - float32
+  - float32
+  attrs:
+    epsilon: 1.0e-06
+  value_range:
+  - *id004
+  - *id004
+  - - -8.0
+    - -4.0
+  - - 2.0
+    - 4.0
+  note: rms-gate-fusion-long-odd-float32
+- operator: RmsGateFusion
+  case_id: 20
+  input_shape:
+  - - 2
+    - 5
+    - 26
+  - - 2
+    - 5
+    - 26
+  - - 2
+    - 5
+    - 26
+  - - 26
+  dtype:
+  - float16
+  - float16
+  - float16
+  - float16
+  attrs:
+    epsilon: 3.0e-05
+  value_range:
+  - *id005
+  - *id005
+  - - -0.5
+    - 0.5
+  - - -2.0
+    - -0.5
+  note: rms-gate-fusion-micro-batch-wide-float16

@@ -1,0 +1,141 @@
+cases:
+- operator: StateSpaceGdnCausalConv1dFnChunkedChunkMajorCausalPaddingTailFp16MediumS885B4H384
+  case_id: 1
+  input_shape: [[3, 8, 884], [8, 5], [8], [8, 8, 4], [3], [3], [4]]
+  dtype: ["float16", "float16", "float32", "float16", "float16", "int32", "float16"]
+  attrs: {"activation": 1, "pad_slot_id": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "causal_padding_tail-case-1-repaired-1"
+- operator: StateSpaceGdnCausalConv1dFnChunkedChunkMajorCausalPaddingTailFp16MediumS885B4H384
+  case_id: 2
+  input_shape: [[4, 8, 885], [8, 5], [8], [8, 8, 4], [4], [4], [5]]
+  dtype: ["float16", "float16", "float32", "float16", "float16", "int32", "float16"]
+  attrs: {"activation": 1, "pad_slot_id": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "causal_padding_tail-case-2-repaired-2"
+- operator: StateSpaceGdnCausalConv1dFnChunkedChunkMajorCausalPaddingTailFp16MediumS885B4H384
+  case_id: 3
+  input_shape: [[5, 8, 886], [8, 5], [8], [8, 8, 4], [5], [5], [6]]
+  dtype: ["float16", "float16", "float32", "float16", "float16", "int32", "float16"]
+  attrs: {"activation": 1, "pad_slot_id": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "causal_padding_tail-case-3-repaired-3"
+- operator: StateSpaceGdnCausalConv1dFnChunkedChunkMajorCausalPaddingTailFp16MediumS885B4H384
+  case_id: 4
+  input_shape: [[6, 8, 887], [8, 5], null, null, null, null, null]
+  dtype: ["float16", "float16", null, null, null, null, null]
+  attrs: {"activation": 1, "pad_slot_id": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], null, null, null, null, null]
+  note: "causal_padding_tail-case-4-repaired-4"
+- operator: StateSpaceGdnCausalConv1dFnChunkedChunkMajorCausalPaddingTailFp16MediumS885B4H384
+  case_id: 5
+  input_shape: [[2, 8, 883], [8, 5], [8], [8, 8, 4], [2], [2], [3]]
+  dtype: ["float16", "float16", "float32", "float16", "float16", "int32", "float16"]
+  attrs: {"activation": 1, "pad_slot_id": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "causal_padding_tail-case-5-repaired-5"
+- operator: StateSpaceGdnCausalConv1dFnChunkedChunkMajorCausalPaddingTailFp16MediumS885B4H384
+  case_id: 6
+  input_shape: [[4, 8, 884], [8, 5], [8], [8, 8, 4], [4], [4], [4]]
+  dtype: ["float16", "float16", "float32", "float16", "float16", "int32", "float16"]
+  attrs: {"activation": 18, "pad_slot_id": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "causal_padding_tail-case-6-repaired-6"
+- operator: StateSpaceGdnCausalConv1dFnChunkedChunkMajorCausalPaddingTailFp16MediumS885B4H384
+  case_id: 7
+  input_shape: [[5, 8, 885], [8, 5], [8], [8, 8, 4], [5], [5], [5]]
+  dtype: ["float16", "float16", "float32", "float16", "float16", "int32", "float16"]
+  attrs: {"activation": 19, "pad_slot_id": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "causal_padding_tail-case-7-repaired-7"
+- operator: StateSpaceGdnCausalConv1dFnChunkedChunkMajorCausalPaddingTailFp16MediumS885B4H384
+  case_id: 8
+  input_shape: [[5, 8, 886], [8, 5], null, null, null, null, null]
+  dtype: ["float16", "float16", null, null, null, null, null]
+  attrs: {"activation": 1, "pad_slot_id": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], null, null, null, null, null]
+  note: "causal_padding_tail-case-8-repaired-8"
+- operator: StateSpaceGdnCausalConv1dFnChunkedChunkMajorCausalPaddingTailFp16MediumS885B4H384
+  case_id: 9
+  input_shape: [[6, 8, 887], [8, 5], [8], [8, 8, 4], [6], [6], [7]]
+  dtype: ["float16", "float16", "float32", "float16", "float16", "int32", "float16"]
+  attrs: {"activation": 1, "pad_slot_id": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "causal_padding_tail-case-9-repaired-9"
+- operator: StateSpaceGdnCausalConv1dFnChunkedChunkMajorCausalPaddingTailFp16MediumS885B4H384
+  case_id: 10
+  input_shape: [[3, 8, 883], [8, 5], [8], [8, 8, 4], [3], [3], [3]]
+  dtype: ["float16", "float16", "float32", "float16", "float16", "int32", "float16"]
+  attrs: {"activation": 22, "pad_slot_id": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "causal_padding_tail-case-10-repaired-10"
+- operator: StateSpaceGdnCausalConv1dFnChunkedChunkMajorCausalPaddingTailFp16MediumS885B4H384
+  case_id: 11
+  input_shape: [[5, 8, 884], [8, 5], [8], [8, 8, 4], [5], [5], [4]]
+  dtype: ["float16", "float16", "float32", "float16", "float16", "int32", "float16"]
+  attrs: {"activation": 34, "pad_slot_id": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "causal_padding_tail-case-11-repaired-11"
+- operator: StateSpaceGdnCausalConv1dFnChunkedChunkMajorCausalPaddingTailFp16MediumS885B4H384
+  case_id: 12
+  input_shape: [[4, 8, 885], [8, 5], null, null, null, null, null]
+  dtype: ["float16", "float16", null, null, null, null, null]
+  attrs: {"activation": 1, "pad_slot_id": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], null, null, null, null, null]
+  note: "causal_padding_tail-case-12-repaired-12"
+- operator: StateSpaceGdnCausalConv1dFnChunkedChunkMajorCausalPaddingTailFp16MediumS885B4H384
+  case_id: 13
+  input_shape: [[6, 8, 886], [8, 5], [8], [8, 8, 4], [6], [6], [6]]
+  dtype: ["float16", "float16", "float32", "float16", "float16", "int32", "float16"]
+  attrs: {"activation": 25, "pad_slot_id": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "causal_padding_tail-case-13-repaired-13"
+- operator: StateSpaceGdnCausalConv1dFnChunkedChunkMajorCausalPaddingTailFp16MediumS885B4H384
+  case_id: 14
+  input_shape: [[7, 8, 887], [8, 5], [8], [8, 8, 4], [7], [7], [7]]
+  dtype: ["float16", "float16", "float32", "float16", "float16", "int32", "float16"]
+  attrs: {"activation": 26, "pad_slot_id": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "causal_padding_tail-case-14-repaired-14"
+- operator: StateSpaceGdnCausalConv1dFnChunkedChunkMajorCausalPaddingTailFp16MediumS885B4H384
+  case_id: 15
+  input_shape: [[4, 8, 883], [8, 5], [8], [8, 8, 4], [4], [4], [3]]
+  dtype: ["float16", "float16", "float32", "float16", "float16", "int32", "float16"]
+  attrs: {"activation": 38, "pad_slot_id": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "causal_padding_tail-case-15-repaired-15"
+- operator: StateSpaceGdnCausalConv1dFnChunkedChunkMajorCausalPaddingTailFp16MediumS885B4H384
+  case_id: 16
+  input_shape: [[3, 8, 884], [8, 5], null, null, null, null, null]
+  dtype: ["float16", "float16", null, null, null, null, null]
+  attrs: {"activation": 1, "pad_slot_id": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], null, null, null, null, null]
+  note: "causal_padding_tail-case-16-repaired-16"
+- operator: StateSpaceGdnCausalConv1dFnChunkedChunkMajorCausalPaddingTailFp16MediumS885B4H384
+  case_id: 17
+  input_shape: [[6, 8, 885], [8, 5], [8], [8, 8, 4], [6], [6], [5]]
+  dtype: ["float16", "float16", "float32", "float16", "float16", "int32", "float16"]
+  attrs: {"activation": 40, "pad_slot_id": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "causal_padding_tail-case-17-repaired-17"
+- operator: StateSpaceGdnCausalConv1dFnChunkedChunkMajorCausalPaddingTailFp16MediumS885B4H384
+  case_id: 18
+  input_shape: [[7, 8, 886], [8, 5], [8], [8, 8, 4], [7], [7], [6]]
+  dtype: ["float16", "float16", "float32", "float16", "float16", "int32", "float16"]
+  attrs: {"activation": 41, "pad_slot_id": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "causal_padding_tail-case-18-repaired-18"
+- operator: StateSpaceGdnCausalConv1dFnChunkedChunkMajorCausalPaddingTailFp16MediumS885B4H384
+  case_id: 19
+  input_shape: [[8, 8, 887], [8, 5], [8], [8, 8, 4], [8], [8], [7]]
+  dtype: ["float16", "float16", "float32", "float16", "float16", "int32", "float16"]
+  attrs: {"activation": 42, "pad_slot_id": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25], [-1, 3], [-0.25, 0.25]]
+  note: "causal_padding_tail-case-19-repaired-19"
+- operator: StateSpaceGdnCausalConv1dFnChunkedChunkMajorCausalPaddingTailFp16MediumS885B4H384
+  case_id: 20
+  input_shape: [[2, 8, 883], [8, 5], null, null, null, null, null]
+  dtype: ["float16", "float16", null, null, null, null, null]
+  attrs: {"activation": 1, "pad_slot_id": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], null, null, null, null, null]
+  note: "causal_padding_tail-case-20-repaired-20"

@@ -1,0 +1,36 @@
+# ==================== 核心依赖 ====================
+# PyTorch 2.4+ 提供 torch.nn.functional.rms_norm（RmsNorm golden 直接复用）
+# 2.3+ 支持 numpy 2.x 和 uint16/uint32/uint64 类型
+torch>=2.4.0
+
+# TorchVision 用于 ROI 相关算子
+torchvision>=0.18.0
+
+# NumPy 2.x 需要 PyTorch 2.3+
+numpy>=1.21.0
+
+pyyaml>=6.0
+
+# ==================== 测试框架 ====================
+pytest>=7.0.0
+pytest-timeout>=2.1.0
+
+# ==================== NPU 核心依赖 ====================
+# torch_npu 是 NPU 评测路径的硬依赖（cli.py / evaluator.py 等无条件 import）。
+# 仅 CPU-only 单测可省略。
+# 版本须与 PyTorch 严格匹配，详见 https://www.hiascend.com/document
+torch_npu>=2.4.0
+
+# ==================== 可选依赖 ====================
+
+# 性能分析报告生成
+# pytest-html>=3.1.0
+# pytest-json-report>=1.5.0
+
+# 并行执行
+# pytest-xdist>=3.0.0
+
+# ==================== 开发依赖 ====================
+black>=23.0.0
+flake8>=6.0.0
+isort>=5.12.0

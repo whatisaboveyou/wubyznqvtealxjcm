@@ -1,0 +1,141 @@
+cases:
+- operator: NormalizationFusionRmsNormDynamicQuantPrefillContiguousSmoothScaleToggleInt8SmallS148B4H2048
+  case_id: 1
+  input_shape: [[16, 485], [485], [485], [485]]
+  dtype: ["int8", "float32", "float32", "float32"]
+  attrs: {"epsilon": 0.000002, "smooth_scale_present": 1, "beta_present": 1}
+  value_range: [[-8, 8], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25]]
+  note: "smooth_scale_toggle-case-1-repaired-1-promoted-1200-1"
+- operator: NormalizationFusionRmsNormDynamicQuantPrefillContiguousSmoothScaleToggleInt8SmallS148B4H2048
+  case_id: 2
+  input_shape: [[17, 522], [522], [522], [522]]
+  dtype: ["int8", "float32", "float32", "float32"]
+  attrs: {"epsilon": 0.000001, "smooth_scale_present": 1, "beta_present": 1}
+  value_range: [[-8, 8], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25]]
+  note: "smooth_scale_toggle-case-2-repaired-2-promoted-1200-2"
+- operator: NormalizationFusionRmsNormDynamicQuantPrefillContiguousSmoothScaleToggleInt8SmallS148B4H2048
+  case_id: 3
+  input_shape: [[18, 559], [559], [559], [559]]
+  dtype: ["int8", "float32", "float32", "float32"]
+  attrs: {"epsilon": 0.000007, "smooth_scale_present": 1, "beta_present": 1}
+  value_range: [[-8, 8], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25]]
+  note: "smooth_scale_toggle-case-3-repaired-3-promoted-1200-3"
+- operator: NormalizationFusionRmsNormDynamicQuantPrefillContiguousSmoothScaleToggleInt8SmallS148B4H2048
+  case_id: 4
+  input_shape: [[19, 596], [596], null, [596]]
+  dtype: ["int8", "float32", null, "float32"]
+  attrs: {"epsilon": 0.000006, "smooth_scale_present": 0, "beta_present": 1}
+  value_range: [[-8, 8], [-0.25, 0.25], null, [-0.25, 0.25]]
+  note: "smooth_scale_toggle-case-4-repaired-4-promoted-1200-4"
+- operator: NormalizationFusionRmsNormDynamicQuantPrefillContiguousSmoothScaleToggleInt8SmallS148B4H2048
+  case_id: 5
+  input_shape: [[15, 633], [633], [633], null]
+  dtype: ["int8", "float32", "float32", null]
+  attrs: {"epsilon": 0.000005, "smooth_scale_present": 1, "beta_present": 0}
+  value_range: [[-8, 8], [-0.25, 0.25], [-0.25, 0.25], null]
+  note: "smooth_scale_toggle-case-5-repaired-5-promoted-1200-5"
+- operator: NormalizationFusionRmsNormDynamicQuantPrefillContiguousSmoothScaleToggleInt8SmallS148B4H2048
+  case_id: 6
+  input_shape: [[17, 670], [670], [670], [670]]
+  dtype: ["int8", "float32", "float32", "float32"]
+  attrs: {"epsilon": 0.000004, "smooth_scale_present": 1, "beta_present": 1}
+  value_range: [[-8, 8], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25]]
+  note: "smooth_scale_toggle-case-6-repaired-6-promoted-1200-6"
+- operator: NormalizationFusionRmsNormDynamicQuantPrefillContiguousSmoothScaleToggleInt8SmallS148B4H2048
+  case_id: 7
+  input_shape: [[18, 707], [707], [707], [707]]
+  dtype: ["int8", "float32", "float32", "float32"]
+  attrs: {"epsilon": 0.000003, "smooth_scale_present": 1, "beta_present": 1}
+  value_range: [[-8, 8], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25]]
+  note: "smooth_scale_toggle-case-7-repaired-7-promoted-1200-7"
+- operator: NormalizationFusionRmsNormDynamicQuantPrefillContiguousSmoothScaleToggleInt8SmallS148B4H2048
+  case_id: 8
+  input_shape: [[18, 744], [744], null, [744]]
+  dtype: ["int8", "float32", null, "float32"]
+  attrs: {"epsilon": 0.000002, "smooth_scale_present": 0, "beta_present": 1}
+  value_range: [[-8, 8], [-0.25, 0.25], null, [-0.25, 0.25]]
+  note: "smooth_scale_toggle-case-8-repaired-8-promoted-1200-8"
+- operator: NormalizationFusionRmsNormDynamicQuantPrefillContiguousSmoothScaleToggleInt8SmallS148B4H2048
+  case_id: 9
+  input_shape: [[19, 781], [781], [781], [781]]
+  dtype: ["int8", "float32", "float32", "float32"]
+  attrs: {"epsilon": 0.000001, "smooth_scale_present": 1, "beta_present": 1}
+  value_range: [[-8, 8], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25]]
+  note: "smooth_scale_toggle-case-9-repaired-9-promoted-1200-9"
+- operator: NormalizationFusionRmsNormDynamicQuantPrefillContiguousSmoothScaleToggleInt8SmallS148B4H2048
+  case_id: 10
+  input_shape: [[16, 818], [818], [818], null]
+  dtype: ["int8", "float32", "float32", null]
+  attrs: {"epsilon": 0.000007, "smooth_scale_present": 1, "beta_present": 0}
+  value_range: [[-8, 8], [-0.25, 0.25], [-0.25, 0.25], null]
+  note: "smooth_scale_toggle-case-10-repaired-10-promoted-1200-10"
+- operator: NormalizationFusionRmsNormDynamicQuantPrefillContiguousSmoothScaleToggleInt8SmallS148B4H2048
+  case_id: 11
+  input_shape: [[18, 855], [855], [855], [855]]
+  dtype: ["int8", "float32", "float32", "float32"]
+  attrs: {"epsilon": 0.000006, "smooth_scale_present": 1, "beta_present": 1}
+  value_range: [[-8, 8], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25]]
+  note: "smooth_scale_toggle-case-11-repaired-11-promoted-1200-11"
+- operator: NormalizationFusionRmsNormDynamicQuantPrefillContiguousSmoothScaleToggleInt8SmallS148B4H2048
+  case_id: 12
+  input_shape: [[17, 892], [892], null, [892]]
+  dtype: ["int8", "float32", null, "float32"]
+  attrs: {"epsilon": 0.000005, "smooth_scale_present": 0, "beta_present": 1}
+  value_range: [[-8, 8], [-0.25, 0.25], null, [-0.25, 0.25]]
+  note: "smooth_scale_toggle-case-12-repaired-12-promoted-1200-12"
+- operator: NormalizationFusionRmsNormDynamicQuantPrefillContiguousSmoothScaleToggleInt8SmallS148B4H2048
+  case_id: 13
+  input_shape: [[19, 929], [929], [929], [929]]
+  dtype: ["int8", "float32", "float32", "float32"]
+  attrs: {"epsilon": 0.000004, "smooth_scale_present": 1, "beta_present": 1}
+  value_range: [[-8, 8], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25]]
+  note: "smooth_scale_toggle-case-13-repaired-13-promoted-1200-13"
+- operator: NormalizationFusionRmsNormDynamicQuantPrefillContiguousSmoothScaleToggleInt8SmallS148B4H2048
+  case_id: 14
+  input_shape: [[20, 966], [966], [966], [966]]
+  dtype: ["int8", "float32", "float32", "float32"]
+  attrs: {"epsilon": 0.000003, "smooth_scale_present": 1, "beta_present": 1}
+  value_range: [[-8, 8], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25]]
+  note: "smooth_scale_toggle-case-14-repaired-14-promoted-1200-14"
+- operator: NormalizationFusionRmsNormDynamicQuantPrefillContiguousSmoothScaleToggleInt8SmallS148B4H2048
+  case_id: 15
+  input_shape: [[17, 1003], [1003], [1003], null]
+  dtype: ["int8", "float32", "float32", null]
+  attrs: {"epsilon": 0.000002, "smooth_scale_present": 1, "beta_present": 0}
+  value_range: [[-8, 8], [-0.25, 0.25], [-0.25, 0.25], null]
+  note: "smooth_scale_toggle-case-15-repaired-15-promoted-1200-15"
+- operator: NormalizationFusionRmsNormDynamicQuantPrefillContiguousSmoothScaleToggleInt8SmallS148B4H2048
+  case_id: 16
+  input_shape: [[16, 1040], [1040], null, [1040]]
+  dtype: ["int8", "float32", null, "float32"]
+  attrs: {"epsilon": 0.000001, "smooth_scale_present": 0, "beta_present": 1}
+  value_range: [[-8, 8], [-0.25, 0.25], null, [-0.25, 0.25]]
+  note: "smooth_scale_toggle-case-16-repaired-16-promoted-1200-16"
+- operator: NormalizationFusionRmsNormDynamicQuantPrefillContiguousSmoothScaleToggleInt8SmallS148B4H2048
+  case_id: 17
+  input_shape: [[19, 1077], [1077], [1077], [1077]]
+  dtype: ["int8", "float32", "float32", "float32"]
+  attrs: {"epsilon": 0.000007, "smooth_scale_present": 1, "beta_present": 1}
+  value_range: [[-8, 8], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25]]
+  note: "smooth_scale_toggle-case-17-repaired-17-promoted-1200-17"
+- operator: NormalizationFusionRmsNormDynamicQuantPrefillContiguousSmoothScaleToggleInt8SmallS148B4H2048
+  case_id: 18
+  input_shape: [[20, 1114], [1114], [1114], [1114]]
+  dtype: ["int8", "float32", "float32", "float32"]
+  attrs: {"epsilon": 0.000006, "smooth_scale_present": 1, "beta_present": 1}
+  value_range: [[-8, 8], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25]]
+  note: "smooth_scale_toggle-case-18-repaired-18-promoted-1200-18"
+- operator: NormalizationFusionRmsNormDynamicQuantPrefillContiguousSmoothScaleToggleInt8SmallS148B4H2048
+  case_id: 19
+  input_shape: [[21, 1151], [1151], [1151], [1151]]
+  dtype: ["int8", "float32", "float32", "float32"]
+  attrs: {"epsilon": 0.000005, "smooth_scale_present": 1, "beta_present": 1}
+  value_range: [[-8, 8], [-0.25, 0.25], [-0.25, 0.25], [-0.25, 0.25]]
+  note: "smooth_scale_toggle-case-19-repaired-19-promoted-1200-19"
+- operator: NormalizationFusionRmsNormDynamicQuantPrefillContiguousSmoothScaleToggleInt8SmallS148B4H2048
+  case_id: 20
+  input_shape: [[15, 1188], [1188], null, null]
+  dtype: ["int8", "float32", null, null]
+  attrs: {"epsilon": 0.000004, "smooth_scale_present": 0, "beta_present": 0}
+  value_range: [[-8, 8], [-0.25, 0.25], null, null]
+  note: "smooth_scale_toggle-case-20-repaired-20-promoted-1200-20"

@@ -1,0 +1,141 @@
+cases:
+- operator: DsaSparseIndexIndexerCompressEpilogV2SingleTokenSlotMajorDuplicateSlotMappingBf16LargeT147Bs4
+  case_id: 1
+  input_shape: [[8, 7, 27], [146, 7, 27], [146]]
+  dtype: ["bfloat16", "bfloat16", "int32"]
+  attrs: {"layout": 1, "quant_mode": 1, "round_scale_flag": 0, "quant_group_size": 2}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "duplicate_slot_mapping-case-1-repaired-1-promoted-2664-1"
+- operator: DsaSparseIndexIndexerCompressEpilogV2SingleTokenSlotMajorDuplicateSlotMappingBf16LargeT147Bs4
+  case_id: 2
+  input_shape: [[8, 10, 40], [147, 10, 40], [147]]
+  dtype: ["bfloat16", "bfloat16", "int32"]
+  attrs: {"layout": 2, "quant_mode": 2, "round_scale_flag": 0, "quant_group_size": 4}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "duplicate_slot_mapping-case-2-repaired-2-promoted-2664-2"
+- operator: DsaSparseIndexIndexerCompressEpilogV2SingleTokenSlotMajorDuplicateSlotMappingBf16LargeT147Bs4
+  case_id: 3
+  input_shape: [[8, 8, 22], [148, 8, 22], [148]]
+  dtype: ["bfloat16", "bfloat16", "int32"]
+  attrs: {"layout": 3, "quant_mode": 0, "round_scale_flag": 1, "quant_group_size": 8}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "duplicate_slot_mapping-case-3-repaired-3-promoted-2664-3"
+- operator: DsaSparseIndexIndexerCompressEpilogV2SingleTokenSlotMajorDuplicateSlotMappingBf16LargeT147Bs4
+  case_id: 4
+  input_shape: [[8, 6, 35], [149, 6, 35], [149]]
+  dtype: ["bfloat16", "bfloat16", "int32"]
+  attrs: {"layout": 0, "quant_mode": 1, "round_scale_flag": 1, "quant_group_size": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "duplicate_slot_mapping-case-4-repaired-4-promoted-2664-4"
+- operator: DsaSparseIndexIndexerCompressEpilogV2SingleTokenSlotMajorDuplicateSlotMappingBf16LargeT147Bs4
+  case_id: 5
+  input_shape: [[8, 9, 17], [145, 9, 17], [145]]
+  dtype: ["bfloat16", "bfloat16", "int32"]
+  attrs: {"layout": 1, "quant_mode": 2, "round_scale_flag": 1, "quant_group_size": 2}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "duplicate_slot_mapping-case-5-repaired-5-promoted-2664-5"
+- operator: DsaSparseIndexIndexerCompressEpilogV2SingleTokenSlotMajorDuplicateSlotMappingBf16LargeT147Bs4
+  case_id: 6
+  input_shape: [[9, 7, 30], [146, 7, 30], [146]]
+  dtype: ["bfloat16", "bfloat16", "int32"]
+  attrs: {"layout": 2, "quant_mode": 0, "round_scale_flag": 0, "quant_group_size": 4}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "duplicate_slot_mapping-case-6-repaired-6-promoted-2664-6"
+- operator: DsaSparseIndexIndexerCompressEpilogV2SingleTokenSlotMajorDuplicateSlotMappingBf16LargeT147Bs4
+  case_id: 7
+  input_shape: [[9, 10, 43], [147, 10, 43], [147]]
+  dtype: ["bfloat16", "bfloat16", "int32"]
+  attrs: {"layout": 3, "quant_mode": 1, "round_scale_flag": 0, "quant_group_size": 8}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "duplicate_slot_mapping-case-7-repaired-7-promoted-2664-7"
+- operator: DsaSparseIndexIndexerCompressEpilogV2SingleTokenSlotMajorDuplicateSlotMappingBf16LargeT147Bs4
+  case_id: 8
+  input_shape: [[9, 8, 25], [148, 8, 25], [148]]
+  dtype: ["bfloat16", "bfloat16", "int32"]
+  attrs: {"layout": 0, "quant_mode": 2, "round_scale_flag": 0, "quant_group_size": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "duplicate_slot_mapping-case-8-repaired-8-promoted-2664-8"
+- operator: DsaSparseIndexIndexerCompressEpilogV2SingleTokenSlotMajorDuplicateSlotMappingBf16LargeT147Bs4
+  case_id: 9
+  input_shape: [[9, 6, 38], [149, 6, 38], [149]]
+  dtype: ["bfloat16", "bfloat16", "int32"]
+  attrs: {"layout": 1, "quant_mode": 0, "round_scale_flag": 1, "quant_group_size": 2}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "duplicate_slot_mapping-case-9-repaired-9-promoted-2664-9"
+- operator: DsaSparseIndexIndexerCompressEpilogV2SingleTokenSlotMajorDuplicateSlotMappingBf16LargeT147Bs4
+  case_id: 10
+  input_shape: [[9, 9, 20], [145, 9, 20], [145]]
+  dtype: ["bfloat16", "bfloat16", "int32"]
+  attrs: {"layout": 2, "quant_mode": 1, "round_scale_flag": 1, "quant_group_size": 4}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "duplicate_slot_mapping-case-10-repaired-10-promoted-2664-10"
+- operator: DsaSparseIndexIndexerCompressEpilogV2SingleTokenSlotMajorDuplicateSlotMappingBf16LargeT147Bs4
+  case_id: 11
+  input_shape: [[10, 7, 33], [146, 7, 33], [146]]
+  dtype: ["bfloat16", "bfloat16", "int32"]
+  attrs: {"layout": 3, "quant_mode": 2, "round_scale_flag": 1, "quant_group_size": 8}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "duplicate_slot_mapping-case-11-repaired-11-promoted-2664-11"
+- operator: DsaSparseIndexIndexerCompressEpilogV2SingleTokenSlotMajorDuplicateSlotMappingBf16LargeT147Bs4
+  case_id: 12
+  input_shape: [[10, 10, 46], [147, 10, 46], [147]]
+  dtype: ["bfloat16", "bfloat16", "int32"]
+  attrs: {"layout": 0, "quant_mode": 0, "round_scale_flag": 0, "quant_group_size": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "duplicate_slot_mapping-case-12-repaired-12-promoted-2664-12"
+- operator: DsaSparseIndexIndexerCompressEpilogV2SingleTokenSlotMajorDuplicateSlotMappingBf16LargeT147Bs4
+  case_id: 13
+  input_shape: [[10, 8, 28], [148, 8, 28], [148]]
+  dtype: ["bfloat16", "bfloat16", "int32"]
+  attrs: {"layout": 1, "quant_mode": 1, "round_scale_flag": 0, "quant_group_size": 2}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "duplicate_slot_mapping-case-13-repaired-13-promoted-2664-13"
+- operator: DsaSparseIndexIndexerCompressEpilogV2SingleTokenSlotMajorDuplicateSlotMappingBf16LargeT147Bs4
+  case_id: 14
+  input_shape: [[10, 6, 41], [149, 6, 41], [149]]
+  dtype: ["bfloat16", "bfloat16", "int32"]
+  attrs: {"layout": 2, "quant_mode": 2, "round_scale_flag": 0, "quant_group_size": 4}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "duplicate_slot_mapping-case-14-repaired-14-promoted-2664-14"
+- operator: DsaSparseIndexIndexerCompressEpilogV2SingleTokenSlotMajorDuplicateSlotMappingBf16LargeT147Bs4
+  case_id: 15
+  input_shape: [[10, 9, 23], [145, 9, 23], [145]]
+  dtype: ["bfloat16", "bfloat16", "int32"]
+  attrs: {"layout": 3, "quant_mode": 0, "round_scale_flag": 1, "quant_group_size": 8}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "duplicate_slot_mapping-case-15-repaired-15-promoted-2664-15"
+- operator: DsaSparseIndexIndexerCompressEpilogV2SingleTokenSlotMajorDuplicateSlotMappingBf16LargeT147Bs4
+  case_id: 16
+  input_shape: [[11, 7, 36], [146, 7, 36], [146]]
+  dtype: ["bfloat16", "bfloat16", "int32"]
+  attrs: {"layout": 0, "quant_mode": 1, "round_scale_flag": 1, "quant_group_size": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "duplicate_slot_mapping-case-16-repaired-16-promoted-2664-16"
+- operator: DsaSparseIndexIndexerCompressEpilogV2SingleTokenSlotMajorDuplicateSlotMappingBf16LargeT147Bs4
+  case_id: 17
+  input_shape: [[11, 10, 18], [147, 10, 18], [147]]
+  dtype: ["bfloat16", "bfloat16", "int32"]
+  attrs: {"layout": 1, "quant_mode": 2, "round_scale_flag": 1, "quant_group_size": 2}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "duplicate_slot_mapping-case-17-repaired-17-promoted-2664-17"
+- operator: DsaSparseIndexIndexerCompressEpilogV2SingleTokenSlotMajorDuplicateSlotMappingBf16LargeT147Bs4
+  case_id: 18
+  input_shape: [[11, 8, 31], [148, 8, 31], [148]]
+  dtype: ["bfloat16", "bfloat16", "int32"]
+  attrs: {"layout": 2, "quant_mode": 0, "round_scale_flag": 0, "quant_group_size": 4}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "duplicate_slot_mapping-case-18-repaired-18-promoted-2664-18"
+- operator: DsaSparseIndexIndexerCompressEpilogV2SingleTokenSlotMajorDuplicateSlotMappingBf16LargeT147Bs4
+  case_id: 19
+  input_shape: [[11, 6, 44], [149, 6, 44], [149]]
+  dtype: ["bfloat16", "bfloat16", "int32"]
+  attrs: {"layout": 3, "quant_mode": 1, "round_scale_flag": 0, "quant_group_size": 8}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "duplicate_slot_mapping-case-19-repaired-19-promoted-2664-19"
+- operator: DsaSparseIndexIndexerCompressEpilogV2SingleTokenSlotMajorDuplicateSlotMappingBf16LargeT147Bs4
+  case_id: 20
+  input_shape: [[11, 9, 26], [145, 9, 26], [145]]
+  dtype: ["bfloat16", "bfloat16", "int32"]
+  attrs: {"layout": 0, "quant_mode": 2, "round_scale_flag": 0, "quant_group_size": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "duplicate_slot_mapping-case-20-repaired-20-promoted-2664-20"

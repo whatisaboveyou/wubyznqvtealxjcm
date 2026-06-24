@@ -1,0 +1,161 @@
+cases:
+- operator: LoraServingSgmvShrinkPrefillTokenMajorSegmentBoundaryFp32TinyT472H384R8O408A5
+  case_id: 1
+  input_shape: [[471, 384], [5, 8, 384], [2], [2], [471, 8]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"scale": 1, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [1, 2], [235, 236], [-0.25, 0.25]]
+  input_values: [null, null, [1, 2], [236, 235], null]
+  note: "segment_boundary-case-1-repaired-1-segment-values"
+- operator: LoraServingSgmvShrinkPrefillTokenMajorSegmentBoundaryFp32TinyT472H384R8O408A5
+  case_id: 2
+  input_shape: [[472, 384], [5, 8, 384], [2], [2], [472, 8]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"scale": 1, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [2, 3], [236, 236], [-0.25, 0.25]]
+  input_values: [null, null, [2, 3], [236, 236], null]
+  note: "segment_boundary-case-2-repaired-2-segment-values"
+- operator: LoraServingSgmvShrinkPrefillTokenMajorSegmentBoundaryFp32TinyT472H384R8O408A5
+  case_id: 3
+  input_shape: [[473, 384], [5, 8, 384], [2], [2], [473, 8]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"scale": 1, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [3, 4], [236, 237], [-0.25, 0.25]]
+  input_values: [null, null, [3, 4], [237, 236], null]
+  note: "segment_boundary-case-3-repaired-3-segment-values"
+- operator: LoraServingSgmvShrinkPrefillTokenMajorSegmentBoundaryFp32TinyT472H384R8O408A5
+  case_id: 4
+  input_shape: [[474, 384], [5, 8, 384], [2], [2], [474, 8]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"scale": 1, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [237, 237], [-0.25, 0.25]]
+  input_values: [null, null, [4, 0], [237, 237], null]
+  note: "segment_boundary-case-4-repaired-4-segment-values"
+- operator: LoraServingSgmvShrinkPrefillTokenMajorSegmentBoundaryFp32TinyT472H384R8O408A5
+  case_id: 5
+  input_shape: [[470, 384], [5, 8, 384], [2], [2], [470, 8]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"scale": 1, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 1], [235, 235], [-0.25, 0.25]]
+  input_values: [null, null, [0, 1], [235, 235], null]
+  note: "segment_boundary-case-5-repaired-5-segment-values"
+- operator: LoraServingSgmvShrinkPrefillTokenMajorSegmentBoundaryFp32TinyT472H384R8O408A5
+  case_id: 6
+  input_shape: [[472, 384], [5, 8, 384], [2], [2], [472, 8]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"scale": 1.06, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [1, 2], [236, 236], [-0.25, 0.25]]
+  input_values: [null, null, [1, 2], [236, 236], null]
+  note: "segment_boundary-case-6-repaired-6-segment-values"
+- operator: LoraServingSgmvShrinkPrefillTokenMajorSegmentBoundaryFp32TinyT472H384R8O408A5
+  case_id: 7
+  input_shape: [[475, 384], [5, 8, 384], [2], [2], [475, 8]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"scale": 1.018, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [2, 3], [237, 238], [-0.25, 0.25]]
+  input_values: [null, null, [2, 3], [238, 237], null]
+  note: "segment_boundary-case-7-repaired-7-segment-values"
+- operator: LoraServingSgmvShrinkPrefillTokenMajorSegmentBoundaryFp32TinyT472H384R8O408A5
+  case_id: 8
+  input_shape: [[474, 384], [5, 8, 384], [2], [2], [474, 8]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"scale": 1.01, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [3, 4], [237, 237], [-0.25, 0.25]]
+  input_values: [null, null, [3, 4], [237, 237], null]
+  note: "segment_boundary-case-8-repaired-8-segment-values"
+- operator: LoraServingSgmvShrinkPrefillTokenMajorSegmentBoundaryFp32TinyT472H384R8O408A5
+  case_id: 9
+  input_shape: [[475, 384], [5, 8, 384], [2], [2], [475, 8]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"scale": 1.02, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [237, 238], [-0.25, 0.25]]
+  input_values: [null, null, [4, 0], [238, 237], null]
+  note: "segment_boundary-case-9-repaired-9-segment-values"
+- operator: LoraServingSgmvShrinkPrefillTokenMajorSegmentBoundaryFp32TinyT472H384R8O408A5
+  case_id: 10
+  input_shape: [[471, 384], [5, 8, 384], [2], [2], [471, 8]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"scale": 1.03, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 1], [235, 236], [-0.25, 0.25]]
+  input_values: [null, null, [0, 1], [236, 235], null]
+  note: "segment_boundary-case-10-repaired-10-segment-values"
+- operator: LoraServingSgmvShrinkPrefillTokenMajorSegmentBoundaryFp32TinyT472H384R8O408A5
+  case_id: 11
+  input_shape: [[473, 384], [5, 8, 384], [2], [2], [473, 8]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"scale": 1.04, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [1, 2], [236, 237], [-0.25, 0.25]]
+  input_values: [null, null, [1, 2], [237, 236], null]
+  note: "segment_boundary-case-11-repaired-11-segment-values"
+- operator: LoraServingSgmvShrinkPrefillTokenMajorSegmentBoundaryFp32TinyT472H384R8O408A5
+  case_id: 12
+  input_shape: [[474, 384], [5, 8, 384], [2], [2], [474, 8]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"scale": 1.05, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [2, 3], [237, 237], [-0.25, 0.25]]
+  input_values: [null, null, [2, 3], [237, 237], null]
+  note: "segment_boundary-case-12-repaired-12-segment-values"
+- operator: LoraServingSgmvShrinkPrefillTokenMajorSegmentBoundaryFp32TinyT472H384R8O408A5
+  case_id: 13
+  input_shape: [[475, 384], [5, 8, 384], [2], [2], [475, 8]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"scale": 1.06, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [3, 4], [237, 238], [-0.25, 0.25]]
+  input_values: [null, null, [3, 4], [238, 237], null]
+  note: "segment_boundary-case-13-repaired-13-segment-values"
+- operator: LoraServingSgmvShrinkPrefillTokenMajorSegmentBoundaryFp32TinyT472H384R8O408A5
+  case_id: 14
+  input_shape: [[476, 384], [5, 8, 384], [2], [2], [476, 8]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"scale": 1, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [238, 238], [-0.25, 0.25]]
+  input_values: [null, null, [4, 0], [238, 238], null]
+  note: "segment_boundary-case-14-repaired-14-segment-values"
+- operator: LoraServingSgmvShrinkPrefillTokenMajorSegmentBoundaryFp32TinyT472H384R8O408A5
+  case_id: 15
+  input_shape: [[472, 384], [5, 8, 384], [2], [2], [472, 8]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"scale": 1.01, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 1], [236, 236], [-0.25, 0.25]]
+  input_values: [null, null, [0, 1], [236, 236], null]
+  note: "segment_boundary-case-15-repaired-15-segment-values"
+- operator: LoraServingSgmvShrinkPrefillTokenMajorSegmentBoundaryFp32TinyT472H384R8O408A5
+  case_id: 16
+  input_shape: [[474, 384], [5, 8, 384], [2], [2], [474, 8]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"scale": 1.02, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [1, 2], [237, 237], [-0.25, 0.25]]
+  input_values: [null, null, [1, 2], [237, 237], null]
+  note: "segment_boundary-case-16-repaired-16-segment-values"
+- operator: LoraServingSgmvShrinkPrefillTokenMajorSegmentBoundaryFp32TinyT472H384R8O408A5
+  case_id: 17
+  input_shape: [[475, 384], [5, 8, 384], [2], [2], [475, 8]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"scale": 1.03, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [2, 3], [237, 238], [-0.25, 0.25]]
+  input_values: [null, null, [2, 3], [238, 237], null]
+  note: "segment_boundary-case-17-repaired-17-segment-values"
+- operator: LoraServingSgmvShrinkPrefillTokenMajorSegmentBoundaryFp32TinyT472H384R8O408A5
+  case_id: 18
+  input_shape: [[476, 384], [5, 8, 384], [2], [2], [476, 8]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"scale": 1.04, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [3, 4], [238, 238], [-0.25, 0.25]]
+  input_values: [null, null, [3, 4], [238, 238], null]
+  note: "segment_boundary-case-18-repaired-18-segment-values"
+- operator: LoraServingSgmvShrinkPrefillTokenMajorSegmentBoundaryFp32TinyT472H384R8O408A5
+  case_id: 19
+  input_shape: [[477, 384], [5, 8, 384], [2], [2], [477, 8]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"scale": 1.05, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [238, 239], [-0.25, 0.25]]
+  input_values: [null, null, [4, 0], [239, 238], null]
+  note: "segment_boundary-case-19-repaired-19-segment-values"
+- operator: LoraServingSgmvShrinkPrefillTokenMajorSegmentBoundaryFp32TinyT472H384R8O408A5
+  case_id: 20
+  input_shape: [[473, 384], [5, 8, 384], [2], [2], [473, 8]]
+  dtype: ["float32", "float32", "int32", "int32", "float32"]
+  attrs: {"scale": 1.06, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 1], [236, 237], [-0.25, 0.25]]
+  input_values: [null, null, [0, 1], [237, 236], null]
+  note: "segment_boundary-case-20-repaired-20-segment-values"

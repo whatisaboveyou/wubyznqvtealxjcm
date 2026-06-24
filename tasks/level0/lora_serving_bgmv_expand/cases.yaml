@@ -1,0 +1,150 @@
+# ----------------------------------------------------------------------------
+# Copyright (c) 2026 Huawei Technologies Co., Ltd.
+# This program is free software, you can redistribute it and/or modify it under the terms and conditions of
+# CANN Open Software License Agreement Version 2.0 (the "License").
+# Please refer to the License for details. You may not use this file except in compliance with the License.
+# THIS SOFTWARE IS PROVIDED ON AN "AS IS" BASIS, WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED,
+# INCLUDING BUT NOT LIMITED TO NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE.
+# See LICENSE in the root of the software repository for the full text of the License.
+# ----------------------------------------------------------------------------
+cases:
+- operator: LoraServingBgmvExpand
+  case_id: 1
+  input_shape: [[17, 8], [2, 16, 8], [17], [17, 32]]
+  dtype: [float32, float16, int64, float16]
+  attrs: {slice_offset: 16, slice_size: 16}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-1, 1], [-0.5, 0.5]]
+  note: adapter-index-repeat-candidate-shape
+- operator: LoraServingBgmvExpand
+  case_id: 2
+  input_shape: [[19, 8], [3, 12, 8], [19], [19, 24]]
+  dtype: [float32, bfloat16, int64, bfloat16]
+  attrs: {slice_offset: 4, slice_size: 12}
+  value_range: [[-0.3, 0.3], [-0.25, 0.25], [-1, 2], [-0.5, 0.5]]
+  note: interleaved-three-adapters-bfloat16
+- operator: LoraServingBgmvExpand
+  case_id: 3
+  input_shape: [[21, 16], [4, 20, 16], [21], [21, 40]]
+  dtype: [float32, float16, int64, float16]
+  attrs: {slice_offset: 10, slice_size: 20}
+  value_range: [[-0.2, 0.2], [-0.2, 0.2], [-1, 3], [-0.25, 0.25]]
+  note: rank16-mid-slice
+- operator: LoraServingBgmvExpand
+  case_id: 4
+  input_shape: [[23, 16], [2, 28, 16], [23], [23, 36]]
+  dtype: [float32, bfloat16, int64, bfloat16]
+  attrs: {slice_offset: 0, slice_size: 28}
+  value_range: [[-0.2, 0.2], [-0.2, 0.2], [-1, 1], [-0.25, 0.25]]
+  note: zero-offset-bfloat16
+- operator: LoraServingBgmvExpand
+  case_id: 5
+  input_shape: [[25, 32], [5, 24, 32], [25], [25, 64]]
+  dtype: [float32, float16, int64, float16]
+  attrs: {slice_offset: 8, slice_size: 24}
+  value_range: [[-0.18, 0.18], [-0.18, 0.18], [-1, 4], [-0.5, 0.5]]
+  note: rank32-five-adapters
+- operator: LoraServingBgmvExpand
+  case_id: 6
+  input_shape: [[27, 32], [3, 32, 32], [27], [27, 48]]
+  dtype: [float32, bfloat16, int64, bfloat16]
+  attrs: {slice_offset: 16, slice_size: 32}
+  value_range: [[-0.18, 0.18], [-0.18, 0.18], [-1, 2], [-0.5, 0.5]]
+  note: tail-slice-full-candidate-output
+- operator: LoraServingBgmvExpand
+  case_id: 7
+  input_shape: [[29, 8], [6, 18, 8], [29], [29, 48]]
+  dtype: [float32, float16, int64, float16]
+  attrs: {slice_offset: 13, slice_size: 18}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-1, 5], [-0.5, 0.5]]
+  note: many-adapters-prime-token-count
+- operator: LoraServingBgmvExpand
+  case_id: 8
+  input_shape: [[31, 16], [7, 36, 16], [31], [31, 72]]
+  dtype: [float32, bfloat16, int64, bfloat16]
+  attrs: {slice_offset: 5, slice_size: 36}
+  value_range: [[-0.16, 0.16], [-0.16, 0.16], [-1, 6], [-0.4, 0.4]]
+  note: seven-adapters-wide-slice
+- operator: LoraServingBgmvExpand
+  case_id: 9
+  input_shape: [[33, 64], [4, 40, 64], [33], [33, 80]]
+  dtype: [float32, float16, int64, float16]
+  attrs: {slice_offset: 20, slice_size: 40}
+  value_range: [[-0.12, 0.12], [-0.12, 0.12], [-1, 3], [-0.4, 0.4]]
+  note: rank64-late-slice
+- operator: LoraServingBgmvExpand
+  case_id: 10
+  input_shape: [[35, 64], [2, 48, 64], [35], [35, 96]]
+  dtype: [float32, bfloat16, int64, bfloat16]
+  attrs: {slice_offset: 0, slice_size: 48}
+  value_range: [[-0.12, 0.12], [-0.12, 0.12], [-1, 1], [-0.4, 0.4]]
+  note: rank64-zero-offset-two-adapters
+- operator: LoraServingBgmvExpand
+  case_id: 11
+  input_shape: [[37, 8], [8, 10, 8], [37], [37, 32]]
+  dtype: [float32, float16, int64, float16]
+  attrs: {slice_offset: 2, slice_size: 10}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-1, 7], [-0.3, 0.3]]
+  note: eight-adapters-small-slice
+- operator: LoraServingBgmvExpand
+  case_id: 12
+  input_shape: [[39, 16], [5, 44, 16], [39], [39, 64]]
+  dtype: [float32, bfloat16, int64, bfloat16]
+  attrs: {slice_offset: 19, slice_size: 44}
+  value_range: [[-0.16, 0.16], [-0.16, 0.16], [-1, 4], [-0.3, 0.3]]
+  note: late-offset-bfloat16-preserve-prefix
+- operator: LoraServingBgmvExpand
+  case_id: 13
+  input_shape: [[41, 32], [9, 52, 32], [41], [41, 88]]
+  dtype: [float32, float16, int64, float16]
+  attrs: {slice_offset: 7, slice_size: 52}
+  value_range: [[-0.14, 0.14], [-0.14, 0.14], [-1, 8], [-0.35, 0.35]]
+  note: nine-adapters-wide-output
+- operator: LoraServingBgmvExpand
+  case_id: 14
+  input_shape: [[43, 32], [4, 60, 32], [43], [43, 96]]
+  dtype: [float32, bfloat16, int64, bfloat16]
+  attrs: {slice_offset: 24, slice_size: 60}
+  value_range: [[-0.14, 0.14], [-0.14, 0.14], [-1, 3], [-0.35, 0.35]]
+  note: bfloat16-late-wide-slice
+- operator: LoraServingBgmvExpand
+  case_id: 15
+  input_shape: [[45, 64], [6, 72, 64], [45], [45, 128]]
+  dtype: [float32, float16, int64, float16]
+  attrs: {slice_offset: 32, slice_size: 72}
+  value_range: [[-0.1, 0.1], [-0.1, 0.1], [-1, 5], [-0.3, 0.3]]
+  note: rank64-large-slice-preserve-both-sides
+- operator: LoraServingBgmvExpand
+  case_id: 16
+  input_shape: [[47, 8], [3, 16, 8], [47], [47, 16]]
+  dtype: [float32, bfloat16, int64, bfloat16]
+  attrs: {slice_offset: 0, slice_size: 16}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [-1, 2], [-0.5, 0.5]]
+  note: full-width-output-bfloat16
+- operator: LoraServingBgmvExpand
+  case_id: 17
+  input_shape: [[49, 16], [10, 24, 16], [49], [49, 48]]
+  dtype: [float32, float16, int64, float16]
+  attrs: {slice_offset: 12, slice_size: 24}
+  value_range: [[-0.2, 0.2], [-0.2, 0.2], [-1, 9], [-0.4, 0.4]]
+  note: ten-adapters-repeat-heavy
+- operator: LoraServingBgmvExpand
+  case_id: 18
+  input_shape: [[51, 32], [5, 40, 32], [51], [51, 80]]
+  dtype: [float32, bfloat16, int64, bfloat16]
+  attrs: {slice_offset: 20, slice_size: 40}
+  value_range: [[-0.16, 0.16], [-0.16, 0.16], [-1, 4], [-0.4, 0.4]]
+  note: odd-token-count-tail-half
+- operator: LoraServingBgmvExpand
+  case_id: 19
+  input_shape: [[53, 64], [7, 56, 64], [53], [53, 112]]
+  dtype: [float32, float16, int64, float16]
+  attrs: {slice_offset: 0, slice_size: 56}
+  value_range: [[-0.1, 0.1], [-0.1, 0.1], [-1, 6], [-0.35, 0.35]]
+  note: zero-offset-large-rank
+- operator: LoraServingBgmvExpand
+  case_id: 20
+  input_shape: [[55, 64], [9, 88, 64], [55], [55, 128]]
+  dtype: [float32, bfloat16, int64, bfloat16]
+  attrs: {slice_offset: 16, slice_size: 88}
+  value_range: [[-0.1, 0.1], [-0.1, 0.1], [-1, 8], [-0.35, 0.35]]
+  note: nine-adapters-rank64-candidate-scale

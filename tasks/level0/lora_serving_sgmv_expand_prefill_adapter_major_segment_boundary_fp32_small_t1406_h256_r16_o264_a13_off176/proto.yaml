@@ -1,0 +1,46 @@
+operator:
+  name: LoraServingSgmvExpandPrefillAdapterMajorSegmentBoundaryFp32SmallT1406H256R16O264A13Off176
+  category: LoraServing
+  difficulty: L0
+  formula: "LoRA prefill segmented output update"
+  description: "20 public cases vary segment_boundary, adapter_major, and prefill while exercising contract fields [seq_len, lora_indices]. Include a small readable case where seq_len contains adjacent unequal segments; segment boundary token uses only its own lora_indices entry; SGMV seq_len boundaries split contiguous token segments and a boundary token must not leak into the next adapter segment. The reference must numerically check outputs [y_mutated_or_out[T,O]], not only the primary tensor."
+  shape_support: "x[T,R]; weight[N,O,R]; lora_indices[Segments]; seq_len[Segments]; y[T,O]"
+  attrs:
+  - name: slice_offset
+    type: int
+    default: 176
+    description: "Attribute from source contract: slice_offset"
+    required: false
+  - name: slice_size
+    type: int
+    default: 88
+    description: "Attribute from source contract: slice_size"
+    required: false
+  inputs:
+  - name: x
+    description: "Source contract input x[T,R]"
+    dtype:
+    - float32
+  - name: weight
+    description: "Source contract input weight[N,O,R]"
+    dtype:
+    - float32
+  - name: lora_indices
+    description: "Source contract input lora_indices[Segments]"
+    dtype:
+    - int32
+  - name: seq_len
+    description: "Source contract input seq_len[Segments]"
+    dtype:
+    - int32
+  - name: y
+    description: "Source contract input y[T,O]"
+    dtype:
+    - float32
+  outputs:
+  - name: y_mutated_or_out
+    description: "Source contract output y_mutated_or_out[T,O]"
+    dtype:
+    - float32
+  schema: lora_serving_sgmv_expand_prefill_adapter_major_segment_boundary_fp32_small_t1406_h256_r16_o264_a13_off176(Tensor x, Tensor weight, Tensor lora_indices, Tensor seq_len, Tensor y, int slice_offset=176, int slice_size=88) -> Tensor y_mutated_or_out
+  note: Training-ready Level0 serving-contract task with verifier coverage and pruned duplicate signatures.

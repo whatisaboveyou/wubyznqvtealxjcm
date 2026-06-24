@@ -1,0 +1,55 @@
+operator:
+  name: NormalizationFusionRmsNormDynamicQuantPrefillTokenMajorScaleOutAbsmaxToggleInt8MediumS435B1H512
+  category: NormalizationFusion
+  difficulty: L0
+  formula: "RMSNorm with dynamic quant output"
+  description: "20 public cases vary scale_out_absmax_toggle, token_major, and prefill while exercising contract fields [x, gamma, smooth_scale, beta, scale_out]. Include a small readable case where per-token absmax differs after gamma/smooth_scale/beta; scale_out changes while output signs remain comparable; scale_out follows the per-token absmax after gamma/smooth_scale/beta and changes independently from y_out sign patterns. The reference must numerically check outputs [y_out[T,D], scale_out[T]], not only the primary tensor."
+  shape_support: "x[T,D]; gamma[D]; smooth_scale[D]?; beta[D]?"
+  attrs:
+  - name: epsilon
+    type: float
+    default: 3e-06
+    description: "Attribute from source contract: epsilon"
+    required: false
+  - name: smooth_scale_present
+    type: int
+    default: 1
+    description: "Attribute from source contract: smooth_scale_present"
+    required: false
+  - name: beta_present
+    type: int
+    default: 1
+    description: "Attribute from source contract: beta_present"
+    required: false
+  inputs:
+  - name: x
+    description: "Source contract input x[T,D]"
+    dtype:
+    - int8
+  - name: gamma
+    description: "Source contract input gamma[D]"
+    dtype:
+    - float32
+  - name: smooth_scale
+    description: "Source contract input smooth_scale[D]?"
+    dtype:
+    - float32
+    required: false
+    nullable: true
+  - name: beta
+    description: "Source contract input beta[D]?"
+    dtype:
+    - float32
+    required: false
+    nullable: true
+  outputs:
+  - name: y_out
+    description: "Source contract output y_out[T,D]"
+    dtype:
+    - int8
+  - name: scale_out
+    description: "Source contract output scale_out[T]"
+    dtype:
+    - float32
+  schema: normalization_fusion_rms_norm_dynamic_quant_prefill_token_major_scale_out_absmax_toggle_int8_medium_s435_b1_h512(Tensor x, Tensor gamma, Tensor smooth_scale, Tensor beta, float epsilon=3e-06, int smooth_scale_present=1, int beta_present=1) -> (Tensor y_out, Tensor scale_out)
+  note: Materialized from the Level0 training bank with semantic, non-hash task naming.

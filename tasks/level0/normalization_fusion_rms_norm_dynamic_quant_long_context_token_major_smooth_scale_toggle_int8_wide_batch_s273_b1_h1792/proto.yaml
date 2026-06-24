@@ -1,0 +1,55 @@
+operator:
+  name: NormalizationFusionRmsNormDynamicQuantLongContextTokenMajorSmoothScaleToggleInt8WideBatchS273B1H1792
+  category: NormalizationFusion
+  difficulty: L0
+  formula: "RMSNorm with dynamic quant output"
+  description: "20 public cases vary smooth_scale_toggle, token_major, and long_context while exercising contract fields [smooth_scale_present]. Include a small readable case where smooth_scale_present toggles while beta_present is fixed; scale_out changes but RMS statistic is unchanged; smooth_scale switches on/off while beta stays fixed so scale_out and y_out expose the quantization path. The reference must numerically check outputs [y_out[T,D], scale_out[T]], not only the primary tensor."
+  shape_support: "x[T,D]; gamma[D]; smooth_scale[D]?; beta[D]?"
+  attrs:
+  - name: epsilon
+    type: float
+    default: 7e-06
+    description: "Attribute from source contract: epsilon"
+    required: false
+  - name: smooth_scale_present
+    type: int
+    default: 1
+    description: "Attribute from source contract: smooth_scale_present"
+    required: false
+  - name: beta_present
+    type: int
+    default: 1
+    description: "Attribute from source contract: beta_present"
+    required: false
+  inputs:
+  - name: x
+    description: "Source contract input x[T,D]"
+    dtype:
+    - int8
+  - name: gamma
+    description: "Source contract input gamma[D]"
+    dtype:
+    - float32
+  - name: smooth_scale
+    description: "Source contract input smooth_scale[D]?"
+    dtype:
+    - float32
+    required: false
+    nullable: true
+  - name: beta
+    description: "Source contract input beta[D]?"
+    dtype:
+    - float32
+    required: false
+    nullable: true
+  outputs:
+  - name: y_out
+    description: "Source contract output y_out[T,D]"
+    dtype:
+    - int8
+  - name: scale_out
+    description: "Source contract output scale_out[T]"
+    dtype:
+    - float32
+  schema: normalization_fusion_rms_norm_dynamic_quant_long_context_token_major_smooth_scale_toggle_int8_wide_batch_s273_b1_h1792(Tensor x, Tensor gamma, Tensor smooth_scale, Tensor beta, float epsilon=7e-06, int smooth_scale_present=1, int beta_present=1) -> (Tensor y_out, Tensor scale_out)
+  note: Materialized from the Level0 training bank with semantic, non-hash task naming.

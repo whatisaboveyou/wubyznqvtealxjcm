@@ -1,0 +1,141 @@
+cases:
+- operator: DsaSparseIndexIndexerCompressEpilogV2PrefillSlotMajorTailBlockFp16MediumT485Bs8
+  case_id: 1
+  input_shape: [[8, 7, 21], [484, 7, 21], [484]]
+  dtype: ["float16", "float16", "int32"]
+  attrs: {"layout": 2, "quant_mode": 1, "round_scale_flag": 1, "quant_group_size": 4}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-1-repaired-1-promoted-1389-1"
+- operator: DsaSparseIndexIndexerCompressEpilogV2PrefillSlotMajorTailBlockFp16MediumT485Bs8
+  case_id: 2
+  input_shape: [[8, 10, 34], [485, 10, 34], [485]]
+  dtype: ["float16", "float16", "int32"]
+  attrs: {"layout": 3, "quant_mode": 2, "round_scale_flag": 1, "quant_group_size": 8}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-2-repaired-2-promoted-1389-2"
+- operator: DsaSparseIndexIndexerCompressEpilogV2PrefillSlotMajorTailBlockFp16MediumT485Bs8
+  case_id: 3
+  input_shape: [[8, 8, 47], [486, 8, 47], [486]]
+  dtype: ["float16", "float16", "int32"]
+  attrs: {"layout": 0, "quant_mode": 0, "round_scale_flag": 0, "quant_group_size": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-3-repaired-3-promoted-1389-3"
+- operator: DsaSparseIndexIndexerCompressEpilogV2PrefillSlotMajorTailBlockFp16MediumT485Bs8
+  case_id: 4
+  input_shape: [[8, 6, 29], [487, 6, 29], [487]]
+  dtype: ["float16", "float16", "int32"]
+  attrs: {"layout": 1, "quant_mode": 1, "round_scale_flag": 0, "quant_group_size": 2}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-4-repaired-4-promoted-1389-4"
+- operator: DsaSparseIndexIndexerCompressEpilogV2PrefillSlotMajorTailBlockFp16MediumT485Bs8
+  case_id: 5
+  input_shape: [[8, 9, 42], [483, 9, 42], [483]]
+  dtype: ["float16", "float16", "int32"]
+  attrs: {"layout": 2, "quant_mode": 2, "round_scale_flag": 0, "quant_group_size": 4}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-5-repaired-5-promoted-1389-5"
+- operator: DsaSparseIndexIndexerCompressEpilogV2PrefillSlotMajorTailBlockFp16MediumT485Bs8
+  case_id: 6
+  input_shape: [[9, 7, 24], [484, 7, 24], [484]]
+  dtype: ["float16", "float16", "int32"]
+  attrs: {"layout": 3, "quant_mode": 0, "round_scale_flag": 1, "quant_group_size": 8}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-6-repaired-6-promoted-1389-6"
+- operator: DsaSparseIndexIndexerCompressEpilogV2PrefillSlotMajorTailBlockFp16MediumT485Bs8
+  case_id: 7
+  input_shape: [[9, 10, 37], [485, 10, 37], [485]]
+  dtype: ["float16", "float16", "int32"]
+  attrs: {"layout": 0, "quant_mode": 1, "round_scale_flag": 1, "quant_group_size": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-7-repaired-7-promoted-1389-7"
+- operator: DsaSparseIndexIndexerCompressEpilogV2PrefillSlotMajorTailBlockFp16MediumT485Bs8
+  case_id: 8
+  input_shape: [[9, 8, 19], [486, 8, 19], [486]]
+  dtype: ["float16", "float16", "int32"]
+  attrs: {"layout": 1, "quant_mode": 2, "round_scale_flag": 1, "quant_group_size": 2}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-8-repaired-8-promoted-1389-8"
+- operator: DsaSparseIndexIndexerCompressEpilogV2PrefillSlotMajorTailBlockFp16MediumT485Bs8
+  case_id: 9
+  input_shape: [[9, 6, 32], [487, 6, 32], [487]]
+  dtype: ["float16", "float16", "int32"]
+  attrs: {"layout": 2, "quant_mode": 0, "round_scale_flag": 0, "quant_group_size": 4}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-9-repaired-9-promoted-1389-9"
+- operator: DsaSparseIndexIndexerCompressEpilogV2PrefillSlotMajorTailBlockFp16MediumT485Bs8
+  case_id: 10
+  input_shape: [[9, 9, 45], [483, 9, 45], [483]]
+  dtype: ["float16", "float16", "int32"]
+  attrs: {"layout": 3, "quant_mode": 1, "round_scale_flag": 0, "quant_group_size": 8}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-10-repaired-10-promoted-1389-10"
+- operator: DsaSparseIndexIndexerCompressEpilogV2PrefillSlotMajorTailBlockFp16MediumT485Bs8
+  case_id: 11
+  input_shape: [[10, 7, 27], [484, 7, 27], [484]]
+  dtype: ["float16", "float16", "int32"]
+  attrs: {"layout": 0, "quant_mode": 2, "round_scale_flag": 0, "quant_group_size": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-11-repaired-11-promoted-1389-11"
+- operator: DsaSparseIndexIndexerCompressEpilogV2PrefillSlotMajorTailBlockFp16MediumT485Bs8
+  case_id: 12
+  input_shape: [[10, 10, 40], [485, 10, 40], [485]]
+  dtype: ["float16", "float16", "int32"]
+  attrs: {"layout": 1, "quant_mode": 0, "round_scale_flag": 1, "quant_group_size": 2}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-12-repaired-12-promoted-1389-12"
+- operator: DsaSparseIndexIndexerCompressEpilogV2PrefillSlotMajorTailBlockFp16MediumT485Bs8
+  case_id: 13
+  input_shape: [[10, 8, 22], [486, 8, 22], [486]]
+  dtype: ["float16", "float16", "int32"]
+  attrs: {"layout": 2, "quant_mode": 1, "round_scale_flag": 1, "quant_group_size": 4}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-13-repaired-13-promoted-1389-13"
+- operator: DsaSparseIndexIndexerCompressEpilogV2PrefillSlotMajorTailBlockFp16MediumT485Bs8
+  case_id: 14
+  input_shape: [[10, 6, 35], [487, 6, 35], [487]]
+  dtype: ["float16", "float16", "int32"]
+  attrs: {"layout": 3, "quant_mode": 2, "round_scale_flag": 1, "quant_group_size": 8}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-14-repaired-14-promoted-1389-14"
+- operator: DsaSparseIndexIndexerCompressEpilogV2PrefillSlotMajorTailBlockFp16MediumT485Bs8
+  case_id: 15
+  input_shape: [[10, 9, 17], [483, 9, 17], [483]]
+  dtype: ["float16", "float16", "int32"]
+  attrs: {"layout": 0, "quant_mode": 0, "round_scale_flag": 0, "quant_group_size": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-15-repaired-15-promoted-1389-15"
+- operator: DsaSparseIndexIndexerCompressEpilogV2PrefillSlotMajorTailBlockFp16MediumT485Bs8
+  case_id: 16
+  input_shape: [[11, 7, 30], [484, 7, 30], [484]]
+  dtype: ["float16", "float16", "int32"]
+  attrs: {"layout": 1, "quant_mode": 1, "round_scale_flag": 0, "quant_group_size": 2}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-16-repaired-16-promoted-1389-16"
+- operator: DsaSparseIndexIndexerCompressEpilogV2PrefillSlotMajorTailBlockFp16MediumT485Bs8
+  case_id: 17
+  input_shape: [[11, 10, 43], [485, 10, 43], [485]]
+  dtype: ["float16", "float16", "int32"]
+  attrs: {"layout": 2, "quant_mode": 2, "round_scale_flag": 0, "quant_group_size": 4}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-17-repaired-17-promoted-1389-17"
+- operator: DsaSparseIndexIndexerCompressEpilogV2PrefillSlotMajorTailBlockFp16MediumT485Bs8
+  case_id: 18
+  input_shape: [[11, 8, 25], [486, 8, 25], [486]]
+  dtype: ["float16", "float16", "int32"]
+  attrs: {"layout": 3, "quant_mode": 0, "round_scale_flag": 1, "quant_group_size": 8}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-18-repaired-18-promoted-1389-18"
+- operator: DsaSparseIndexIndexerCompressEpilogV2PrefillSlotMajorTailBlockFp16MediumT485Bs8
+  case_id: 19
+  input_shape: [[11, 6, 38], [487, 6, 38], [487]]
+  dtype: ["float16", "float16", "int32"]
+  attrs: {"layout": 0, "quant_mode": 1, "round_scale_flag": 1, "quant_group_size": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-19-repaired-19-promoted-1389-19"
+- operator: DsaSparseIndexIndexerCompressEpilogV2PrefillSlotMajorTailBlockFp16MediumT485Bs8
+  case_id: 20
+  input_shape: [[11, 9, 20], [483, 9, 20], [483]]
+  dtype: ["float16", "float16", "int32"]
+  attrs: {"layout": 1, "quant_mode": 2, "round_scale_flag": 1, "quant_group_size": 2}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 3]]
+  note: "tail_block-case-20-repaired-20-promoted-1389-20"

@@ -1,0 +1,72 @@
+# ----------------------------------------------------------------------------
+# Copyright (c) 2026 Huawei Technologies Co., Ltd.
+# This program is free software, you can redistribute it and/or modify it under the terms and conditions of
+# CANN Open Software License Agreement Version 2.0 (the "License").
+# Please refer to the License for details. You may not use this file except in compliance with the License.
+# THIS SOFTWARE IS PROVIDED ON AN "AS IS" BASIS, WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED,
+# INCLUDING BUT NOT LIMITED TO NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE.
+# See LICENSE in the root of the software repository for the full text of the License.
+# ----------------------------------------------------------------------------
+operator:
+  name: GatedDeltaMemoryUpdate
+  category: LinearAttentionStateUpdate
+  difficulty: L0
+  formula: S_t = exp(g_t) * S_{t-1}; u_t = beta_t * (v_t - k_t^T S_t); S_t = S_t + k_t u_t^T; o_t = scale * q_t^T S_t
+  description: Flash Linear Attention inspired gated delta recurrent memory update.
+  shape_support: q/k [B,T,H,K], v [B,T,H,V], beta/g [B,T,H], initial_state [B,H,K,V].
+  attrs:
+  - name: scale
+    type: float
+    default: -1.0
+    description: If <=0 use 1/sqrt(K).
+    required: false
+  inputs:
+  - name: q
+    description: Query tensor [B,T,H,K].
+    dtype:
+    - float16
+    - float32
+    - bfloat16
+  - name: k
+    description: Key tensor [B,T,H,K].
+    dtype:
+    - float16
+    - float32
+    - bfloat16
+  - name: v
+    description: Value tensor [B,T,H,V].
+    dtype:
+    - float16
+    - float32
+    - bfloat16
+  - name: beta
+    description: Write gate [B,T,H].
+    dtype:
+    - float32
+  - name: g
+    description: Log-space forget gate [B,T,H].
+    dtype:
+    - float32
+  - name: initial_state
+    description: Initial recurrent state [B,H,K,V].
+    dtype:
+    - float16
+    - float32
+    - bfloat16
+  outputs:
+  - name: o
+    description: Sequence output [B,T,H,V].
+    dtype:
+    - float16
+    - float32
+    - bfloat16
+  - name: final_state
+    description: Final recurrent state [B,H,K,V].
+    dtype:
+    - float16
+    - float32
+    - bfloat16
+  schema: gated_delta_memory_update(Tensor q, Tensor k, Tensor v, Tensor beta, Tensor g, Tensor initial_state, float scale=-1.0)
+    -> (Tensor o, Tensor final_state)
+  note: Level0 is a special marker for tasks not split by difficulty. Read from fla-org/flash-linear-attention gated_delta_rule
+    naive/chunk kernels.

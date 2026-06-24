@@ -1,0 +1,141 @@
+cases:
+- operator: MoeSchedulerEplbGreedyPlacementStepExpertMajorDeviceCapacityBoundaryFp32LargeE8
+  case_id: 1
+  input_shape: [[9, 33], [9, 33]]
+  dtype: ["int32", "int32"]
+  attrs: {"algorithm_type": 14675, "world_size": 9, "expert_num": 33, "max_move": 1, "redundant": 0}
+  value_range: [[0, 7], [0, 32]]
+  note: "device_capacity_boundary-case-1-repaired-1-promoted-1834-1"
+- operator: MoeSchedulerEplbGreedyPlacementStepExpertMajorDeviceCapacityBoundaryFp32LargeE8
+  case_id: 2
+  input_shape: [[6, 5], [6, 5]]
+  dtype: ["int32", "int32"]
+  attrs: {"algorithm_type": 14672, "world_size": 6, "expert_num": 5, "max_move": 6, "redundant": 4}
+  value_range: [[0, 7], [0, 4]]
+  note: "device_capacity_boundary-case-2-repaired-2-promoted-1834-2"
+- operator: MoeSchedulerEplbGreedyPlacementStepExpertMajorDeviceCapacityBoundaryFp32LargeE8
+  case_id: 3
+  input_shape: [[3, 9], [3, 9]]
+  dtype: ["int32", "int32"]
+  attrs: {"algorithm_type": 14673, "world_size": 3, "expert_num": 9, "max_move": 2, "redundant": 2}
+  value_range: [[0, 7], [0, 8]]
+  note: "device_capacity_boundary-case-3-repaired-3-promoted-1834-3"
+- operator: MoeSchedulerEplbGreedyPlacementStepExpertMajorDeviceCapacityBoundaryFp32LargeE8
+  case_id: 4
+  input_shape: [[8, 14], [8, 14]]
+  dtype: ["int32", "int32"]
+  attrs: {"algorithm_type": 14674, "world_size": 8, "expert_num": 14, "max_move": 6, "redundant": 7}
+  value_range: [[0, 7], [0, 13]]
+  note: "device_capacity_boundary-case-4-repaired-4-promoted-1834-4"
+- operator: MoeSchedulerEplbGreedyPlacementStepExpertMajorDeviceCapacityBoundaryFp32LargeE8
+  case_id: 5
+  input_shape: [[5, 18], [5, 18]]
+  dtype: ["int32", "int32"]
+  attrs: {"algorithm_type": 14675, "world_size": 5, "expert_num": 18, "max_move": 4, "redundant": 0}
+  value_range: [[0, 7], [0, 17]]
+  note: "device_capacity_boundary-case-5-repaired-5-promoted-1834-5"
+- operator: MoeSchedulerEplbGreedyPlacementStepExpertMajorDeviceCapacityBoundaryFp32LargeE8
+  case_id: 6
+  input_shape: [[2, 22], [2, 22]]
+  dtype: ["int32", "int32"]
+  attrs: {"algorithm_type": 14672, "world_size": 2, "expert_num": 22, "max_move": 2, "redundant": 1}
+  value_range: [[0, 7], [0, 21]]
+  note: "device_capacity_boundary-case-6-repaired-6-promoted-1834-6"
+- operator: MoeSchedulerEplbGreedyPlacementStepExpertMajorDeviceCapacityBoundaryFp32LargeE8
+  case_id: 7
+  input_shape: [[7, 27], [7, 27]]
+  dtype: ["int32", "int32"]
+  attrs: {"algorithm_type": 14673, "world_size": 7, "expert_num": 27, "max_move": 2, "redundant": 0}
+  value_range: [[0, 7], [0, 26]]
+  note: "device_capacity_boundary-case-7-repaired-7-promoted-1834-7"
+- operator: MoeSchedulerEplbGreedyPlacementStepExpertMajorDeviceCapacityBoundaryFp32LargeE8
+  case_id: 8
+  input_shape: [[4, 31], [4, 31]]
+  dtype: ["int32", "int32"]
+  attrs: {"algorithm_type": 14674, "world_size": 4, "expert_num": 31, "max_move": 1, "redundant": 3}
+  value_range: [[0, 7], [0, 30]]
+  note: "device_capacity_boundary-case-8-repaired-8-promoted-1834-8"
+- operator: MoeSchedulerEplbGreedyPlacementStepExpertMajorDeviceCapacityBoundaryFp32LargeE8
+  case_id: 9
+  input_shape: [[9, 35], [9, 35]]
+  dtype: ["int32", "int32"]
+  attrs: {"algorithm_type": 14675, "world_size": 9, "expert_num": 35, "max_move": 7, "redundant": 1}
+  value_range: [[0, 7], [0, 34]]
+  note: "device_capacity_boundary-case-9-repaired-9-promoted-1834-9"
+- operator: MoeSchedulerEplbGreedyPlacementStepExpertMajorDeviceCapacityBoundaryFp32LargeE8
+  case_id: 10
+  input_shape: [[6, 8], [6, 8]]
+  dtype: ["int32", "int32"]
+  attrs: {"algorithm_type": 14672, "world_size": 6, "expert_num": 8, "max_move": 3, "redundant": 2}
+  value_range: [[0, 7], [0, 7]]
+  note: "device_capacity_boundary-case-10-repaired-10-promoted-1834-10"
+- operator: MoeSchedulerEplbGreedyPlacementStepExpertMajorDeviceCapacityBoundaryFp32LargeE8
+  case_id: 11
+  input_shape: [[3, 12], [3, 12]]
+  dtype: ["int32", "int32"]
+  attrs: {"algorithm_type": 14673, "world_size": 3, "expert_num": 12, "max_move": 2, "redundant": 0}
+  value_range: [[0, 7], [0, 11]]
+  note: "device_capacity_boundary-case-11-repaired-11-promoted-1834-11"
+- operator: MoeSchedulerEplbGreedyPlacementStepExpertMajorDeviceCapacityBoundaryFp32LargeE8
+  case_id: 12
+  input_shape: [[8, 16], [8, 16]]
+  dtype: ["int32", "int32"]
+  attrs: {"algorithm_type": 14674, "world_size": 8, "expert_num": 16, "max_move": 5, "redundant": 0}
+  value_range: [[0, 7], [0, 15]]
+  note: "device_capacity_boundary-case-12-repaired-12-promoted-1834-12"
+- operator: MoeSchedulerEplbGreedyPlacementStepExpertMajorDeviceCapacityBoundaryFp32LargeE8
+  case_id: 13
+  input_shape: [[5, 21], [5, 21]]
+  dtype: ["int32", "int32"]
+  attrs: {"algorithm_type": 14675, "world_size": 5, "expert_num": 21, "max_move": 4, "redundant": 4}
+  value_range: [[0, 7], [0, 20]]
+  note: "device_capacity_boundary-case-13-repaired-13-promoted-1834-13"
+- operator: MoeSchedulerEplbGreedyPlacementStepExpertMajorDeviceCapacityBoundaryFp32LargeE8
+  case_id: 14
+  input_shape: [[2, 25], [2, 25]]
+  dtype: ["int32", "int32"]
+  attrs: {"algorithm_type": 14672, "world_size": 2, "expert_num": 25, "max_move": 1, "redundant": 0}
+  value_range: [[0, 7], [0, 24]]
+  note: "device_capacity_boundary-case-14-repaired-14-promoted-1834-14"
+- operator: MoeSchedulerEplbGreedyPlacementStepExpertMajorDeviceCapacityBoundaryFp32LargeE8
+  case_id: 15
+  input_shape: [[7, 29], [7, 29]]
+  dtype: ["int32", "int32"]
+  attrs: {"algorithm_type": 14673, "world_size": 7, "expert_num": 29, "max_move": 2, "redundant": 3}
+  value_range: [[0, 7], [0, 28]]
+  note: "device_capacity_boundary-case-15-repaired-15-promoted-1834-15"
+- operator: MoeSchedulerEplbGreedyPlacementStepExpertMajorDeviceCapacityBoundaryFp32LargeE8
+  case_id: 16
+  input_shape: [[4, 34], [4, 34]]
+  dtype: ["int32", "int32"]
+  attrs: {"algorithm_type": 14674, "world_size": 4, "expert_num": 34, "max_move": 4, "redundant": 1}
+  value_range: [[0, 7], [0, 33]]
+  note: "device_capacity_boundary-case-16-repaired-16-promoted-1834-16"
+- operator: MoeSchedulerEplbGreedyPlacementStepExpertMajorDeviceCapacityBoundaryFp32LargeE8
+  case_id: 17
+  input_shape: [[9, 6], [9, 6]]
+  dtype: ["int32", "int32"]
+  attrs: {"algorithm_type": 14675, "world_size": 9, "expert_num": 6, "max_move": 4, "redundant": 1}
+  value_range: [[0, 7], [0, 5]]
+  note: "device_capacity_boundary-case-17-repaired-17-promoted-1834-17"
+- operator: MoeSchedulerEplbGreedyPlacementStepExpertMajorDeviceCapacityBoundaryFp32LargeE8
+  case_id: 18
+  input_shape: [[6, 10], [6, 10]]
+  dtype: ["int32", "int32"]
+  attrs: {"algorithm_type": 14672, "world_size": 6, "expert_num": 10, "max_move": 6, "redundant": 5}
+  value_range: [[0, 7], [0, 9]]
+  note: "device_capacity_boundary-case-18-repaired-18-promoted-1834-18"
+- operator: MoeSchedulerEplbGreedyPlacementStepExpertMajorDeviceCapacityBoundaryFp32LargeE8
+  case_id: 19
+  input_shape: [[3, 15], [3, 15]]
+  dtype: ["int32", "int32"]
+  attrs: {"algorithm_type": 14673, "world_size": 3, "expert_num": 15, "max_move": 2, "redundant": 0}
+  value_range: [[0, 7], [0, 14]]
+  note: "device_capacity_boundary-case-19-repaired-19-promoted-1834-19"
+- operator: MoeSchedulerEplbGreedyPlacementStepExpertMajorDeviceCapacityBoundaryFp32LargeE8
+  case_id: 20
+  input_shape: [[8, 19], [8, 19]]
+  dtype: ["int32", "int32"]
+  attrs: {"algorithm_type": 14674, "world_size": 8, "expert_num": 19, "max_move": 4, "redundant": 2}
+  value_range: [[0, 7], [0, 18]]
+  note: "device_capacity_boundary-case-20-repaired-20-promoted-1834-20"

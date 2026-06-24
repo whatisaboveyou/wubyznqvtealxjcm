@@ -1,0 +1,46 @@
+operator:
+  name: LoraServingSgmvExpandPrefillTokenMajorSliceOffsetBoundaryFp16MediumT713H224R16O232A8Off174
+  category: LoraServing
+  difficulty: L0
+  formula: "LoRA prefill segmented output update"
+  description: "20 public cases vary slice_offset_boundary, token_major, and prefill while exercising contract fields [slice_offset, slice_size, lora_indices, seq_len, y]. Include a small readable case where slice_offset + slice_size == output_dim; indices or lora_indices vary adapters while y_out preserves values outside the slice; slice_offset plus slice_size lands exactly on the output slice boundary for LoRA expand. The reference must numerically check outputs [y_mutated_or_out[T,O]], not only the primary tensor."
+  shape_support: "x[T,R]; weight[N,O,R]; lora_indices[Segments]; seq_len[Segments]; y[T,O]"
+  attrs:
+  - name: slice_offset
+    type: int
+    default: 174
+    description: "Attribute from source contract: slice_offset"
+    required: false
+  - name: slice_size
+    type: int
+    default: 58
+    description: "Attribute from source contract: slice_size"
+    required: false
+  inputs:
+  - name: x
+    description: "Source contract input x[T,R]"
+    dtype:
+    - float16
+  - name: weight
+    description: "Source contract input weight[N,O,R]"
+    dtype:
+    - float16
+  - name: lora_indices
+    description: "Source contract input lora_indices[Segments]"
+    dtype:
+    - int32
+  - name: seq_len
+    description: "Source contract input seq_len[Segments]"
+    dtype:
+    - int32
+  - name: y
+    description: "Source contract input y[T,O]"
+    dtype:
+    - float16
+  outputs:
+  - name: y_mutated_or_out
+    description: "Source contract output y_mutated_or_out[T,O]"
+    dtype:
+    - float16
+  schema: lora_serving_sgmv_expand_prefill_token_major_slice_offset_boundary_fp16_medium_t713_h224_r16_o232_a8_off174(Tensor x, Tensor weight, Tensor lora_indices, Tensor seq_len, Tensor y, int slice_offset=174, int slice_size=58) -> Tensor y_mutated_or_out
+  note: Training-ready Level0 serving-contract task with verifier coverage and pruned duplicate signatures.

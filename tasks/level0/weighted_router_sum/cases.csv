@@ -1,0 +1,21 @@
+operator,case_id,input_shape,dtype,attrs,value_range,note
+WeightedRouterSum,1,"[[7, 5], [7, 2], [2, 5]]","[""float32"", ""float32"", ""float32""]",{},"[[-0.75, 0.75], [0.0, 1.0], [-2.0, 2.0]]",router-sum-minimal-boundary-float32
+WeightedRouterSum,2,"[[33, 9], [33, 5], [5, 9]]","[""float16"", ""float32"", ""float16""]",{},"[[-1.5, 1.5], [0.0, 0.05], [-0.5, 0.5]]",router-sum-small-prime-length-float16
+WeightedRouterSum,3,"[[23, 4], [23, 7], [7, 4]]","[""bfloat16"", ""float32"", ""bfloat16""]",{},"[[-4.0, 4.0], [0.8, 1.2], [-0.5, 0.5]]",router-sum-odd-tail-bfloat16
+WeightedRouterSum,4,"[[19, 13], [19, 3], [3, 13]]","[""float32"", ""float32"", ""float32""]",{},"[[-0.25, 0.25], [-0.25, 0.75], [-2.0, 2.0]]",router-sum-multi-batch-short-float32
+WeightedRouterSum,5,"[[41, 6], [41, 8], [8, 6]]","[""float16"", ""float32"", ""float16""]",{},"[[-1.0, 1.0], [0.0, 1.5], [-0.5, 0.5]]",router-sum-long-tail-float16
+WeightedRouterSum,6,"[[12, 17], [12, 4], [4, 17]]","[""bfloat16"", ""float32"", ""bfloat16""]",{},"[[-0.75, 0.75], [0.0, 1.0], [-0.5, 0.5]]",router-sum-wide-feature-bfloat16
+WeightedRouterSum,7,"[[65, 3], [65, 6], [6, 3]]","[""float32"", ""float32"", ""float32""]",{},"[[-1.5, 1.5], [0.0, 0.05], [-2.0, 2.0]]",router-sum-multi-batch-ragged-float32
+WeightedRouterSum,8,"[[29, 11], [29, 9], [9, 11]]","[""float16"", ""float32"", ""float16""]",{},"[[-4.0, 4.0], [0.8, 1.2], [-0.5, 0.5]]",router-sum-long-single-batch-float16
+WeightedRouterSum,9,"[[5, 24], [5, 3], [3, 24]]","[""bfloat16"", ""float32"", ""bfloat16""]",{},"[[-0.25, 0.25], [-0.25, 0.75], [-0.5, 0.5]]",router-sum-non-power-two-bfloat16
+WeightedRouterSum,10,"[[48, 7], [48, 5], [5, 7]]","[""float32"", ""float32"", ""float32""]",{},"[[-1.0, 1.0], [0.0, 1.5], [-2.0, 2.0]]",router-sum-mid-length-float32
+WeightedRouterSum,11,"[[31, 19], [31, 4], [4, 19]]","[""float16"", ""float32"", ""float16""]",{},"[[-0.75, 0.75], [0.0, 1.0], [-0.5, 0.5]]",router-sum-longer-accumulation-float16
+WeightedRouterSum,12,"[[14, 8], [14, 10], [10, 8]]","[""bfloat16"", ""float32"", ""bfloat16""]",{},"[[-1.5, 1.5], [0.0, 0.05], [-0.5, 0.5]]",router-sum-prime-time-bfloat16
+WeightedRouterSum,13,"[[57, 5], [57, 7], [7, 5]]","[""float32"", ""float32"", ""float32""]",{},"[[-4.0, 4.0], [0.8, 1.2], [-2.0, 2.0]]",router-sum-wide-state-float32
+WeightedRouterSum,14,"[[26, 14], [26, 2], [2, 14]]","[""float16"", ""float32"", ""float16""]",{},"[[-0.25, 0.25], [-0.25, 0.75], [-0.5, 0.5]]",router-sum-attr-nondivisible-float16
+WeightedRouterSum,15,"[[9, 32], [9, 6], [6, 32]]","[""bfloat16"", ""float32"", ""bfloat16""]",{},"[[-1.0, 1.0], [0.0, 1.5], [-0.5, 0.5]]",router-sum-short-wide-bfloat16
+WeightedRouterSum,16,"[[72, 6], [72, 11], [11, 6]]","[""float32"", ""float32"", ""float32""]",{},"[[-0.75, 0.75], [0.0, 1.0], [-2.0, 2.0]]",router-sum-stress-tail-float32
+WeightedRouterSum,17,"[[17, 21], [17, 5], [5, 21]]","[""float16"", ""float32"", ""float16""]",{},"[[-1.5, 1.5], [0.0, 0.05], [-0.5, 0.5]]",router-sum-multi-head-mixed-float16
+WeightedRouterSum,18,"[[38, 10], [38, 8], [8, 10]]","[""bfloat16"", ""float32"", ""bfloat16""]",{},"[[-4.0, 4.0], [0.8, 1.2], [-0.5, 0.5]]",router-sum-unseen-aspect-bfloat16
+WeightedRouterSum,19,"[[11, 27], [11, 4], [4, 27]]","[""float32"", ""float32"", ""float32""]",{},"[[-0.25, 0.25], [-0.25, 0.75], [-2.0, 2.0]]",router-sum-long-odd-float32
+WeightedRouterSum,20,"[[4, 40], [4, 9], [9, 40]]","[""float16"", ""float32"", ""float16""]",{},"[[-1.0, 1.0], [0.0, 1.5], [-0.5, 0.5]]",router-sum-micro-batch-wide-float16

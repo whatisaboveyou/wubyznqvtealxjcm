@@ -1,0 +1,33 @@
+operator:
+  name: DsaSparseIndexIndexerCompressEpilogV2DecodeSlotMajorTailBlockFp16PrimeT178Bs4
+  category: DsaSparseIndex
+  difficulty: L0
+  formula: "indexer compression epilog with DSA metadata"
+  description: "20 public cases vary tail_block, slot_major, and decode while exercising contract fields [x, slot_mapping, indexer_compress_cache]. Include a small readable case where tokens % block_size != 0; only valid tail x rows write through slot_mapping; the final compression block is partial and only valid x rows write their mapped cache slots. The reference must numerically check outputs [indexer_compress_cache_mutated_inplace[Slots,Group,D]], not only the primary tensor."
+  shape_support: "indexer_compress_cache[Slots,Group,D]; x[T,Group,D]; slot_mapping[T]"
+  attrs:
+  - name: layout
+    type: int
+    default: 1
+    description: "Attribute from source contract: layout"
+    required: false
+  inputs:
+  - name: indexer_compress_cache
+    description: "Source contract input indexer_compress_cache[Slots,Group,D]"
+    dtype:
+    - float16
+  - name: x
+    description: "Source contract input x[T,Group,D]"
+    dtype:
+    - float16
+  - name: slot_mapping
+    description: "Source contract input slot_mapping[T]"
+    dtype:
+    - int32
+  outputs:
+  - name: indexer_compress_cache_mutated_inplace
+    description: "Source contract output indexer_compress_cache_mutated_inplace[Slots,Group,D]"
+    dtype:
+    - float16
+  schema: dsa_sparse_index_indexer_compress_epilog_v2_decode_slot_major_tail_block_fp16_prime_t178_bs4(Tensor indexer_compress_cache, Tensor x, Tensor slot_mapping, int layout=1) -> Tensor indexer_compress_cache_mutated_inplace
+  note: Training-ready Level0 serving-contract task with verifier coverage and pruned duplicate signatures.

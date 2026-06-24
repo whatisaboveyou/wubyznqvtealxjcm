@@ -1,0 +1,660 @@
+# ----------------------------------------------------------------------------
+# Copyright (c) 2026 Huawei Technologies Co., Ltd.
+# This program is free software, you can redistribute it and/or modify it under the terms and conditions of
+# CANN Open Software License Agreement Version 2.0 (the "License").
+# Please refer to the License for details. You can not use this file except in compliance with the License.
+# THIS SOFTWARE IS PROVIDED ON AN "AS IS" BASIS, WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED,
+# INCLUDING BUT NOT LIMITED TO NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE.
+# See LICENSE in the root of the software repository for the full text of the License.
+# ----------------------------------------------------------------------------
+cases:
+- operator: DecayedKvScan
+  case_id: 1
+  input_shape:
+  - - 1
+    - 2
+    - 1
+    - 4
+  - - 1
+    - 2
+    - 1
+    - 4
+  - - 1
+    - 2
+    - 1
+    - 3
+  - - 1
+    - 2
+    - 1
+  dtype:
+  - float32
+  - float32
+  - float32
+  - float32
+  attrs:
+    scale: -1.0
+  value_range:
+  - &id001
+    - -0.5
+    - 0.5
+  - *id001
+  - &id006
+    - -0.75
+    - 0.75
+  - &id007
+    - 0.0
+    - 1.0
+  note: decayed-kv-scan-minimal-boundary-float32
+- operator: DecayedKvScan
+  case_id: 2
+  input_shape:
+  - - 2
+    - 5
+    - 1
+    - 3
+  - - 2
+    - 5
+    - 1
+    - 3
+  - - 2
+    - 5
+    - 1
+    - 5
+  - - 2
+    - 5
+    - 1
+  dtype:
+  - float16
+  - float16
+  - float16
+  - float16
+  attrs:
+    scale: 0.25
+  value_range:
+  - &id002
+    - -1.0
+    - 1.0
+  - *id002
+  - &id008
+    - -1.5
+    - 1.5
+  - &id009
+    - 0.85
+    - 0.999
+  note: decayed-kv-scan-small-prime-length-float16
+- operator: DecayedKvScan
+  case_id: 3
+  input_shape:
+  - - 1
+    - 9
+    - 2
+    - 5
+  - - 1
+    - 9
+    - 2
+    - 5
+  - - 1
+    - 9
+    - 2
+    - 2
+  - - 1
+    - 9
+    - 2
+  dtype:
+  - bfloat16
+  - bfloat16
+  - bfloat16
+  - bfloat16
+  attrs:
+    scale: 0.5
+  value_range:
+  - &id003
+    - -0.125
+    - 0.125
+  - *id003
+  - &id010
+    - -4.0
+    - 4.0
+  - &id011
+    - 0.0
+    - 0.2
+  note: decayed-kv-scan-odd-tail-bfloat16
+- operator: DecayedKvScan
+  case_id: 4
+  input_shape:
+  - - 3
+    - 4
+    - 1
+    - 7
+  - - 3
+    - 4
+    - 1
+    - 7
+  - - 3
+    - 4
+    - 1
+    - 4
+  - - 3
+    - 4
+    - 1
+  dtype:
+  - float32
+  - float32
+  - float32
+  - float32
+  attrs:
+    scale: 0.125
+  value_range:
+  - &id004
+    - -2.0
+    - 2.0
+  - *id004
+  - &id012
+    - -0.25
+    - 0.25
+  - &id013
+    - 0.45
+    - 0.7
+  note: decayed-kv-scan-multi-batch-short-float32
+- operator: DecayedKvScan
+  case_id: 5
+  input_shape:
+  - - 1
+    - 18
+    - 2
+    - 4
+  - - 1
+    - 18
+    - 2
+    - 4
+  - - 1
+    - 18
+    - 2
+    - 6
+  - - 1
+    - 18
+    - 2
+  dtype:
+  - float16
+  - float16
+  - float16
+  - float16
+  attrs:
+    scale: 0.03125
+  value_range:
+  - &id005
+    - 1.5
+    - 3.0
+  - *id005
+  - &id014
+    - -1.0
+    - 1.0
+  - &id015
+    - 0.95
+    - 1.0
+  note: decayed-kv-scan-long-tail-float16
+- operator: DecayedKvScan
+  case_id: 6
+  input_shape:
+  - - 2
+    - 13
+    - 3
+    - 3
+  - - 2
+    - 13
+    - 3
+    - 3
+  - - 2
+    - 13
+    - 3
+    - 3
+  - - 2
+    - 13
+    - 3
+  dtype:
+  - bfloat16
+  - bfloat16
+  - bfloat16
+  - bfloat16
+  attrs:
+    scale: 0.3535533905932738
+  value_range:
+  - *id001
+  - *id001
+  - *id006
+  - *id007
+  note: decayed-kv-scan-wide-feature-bfloat16
+- operator: DecayedKvScan
+  case_id: 7
+  input_shape:
+  - - 1
+    - 31
+    - 1
+    - 6
+  - - 1
+    - 31
+    - 1
+    - 6
+  - - 1
+    - 31
+    - 1
+    - 5
+  - - 1
+    - 31
+    - 1
+  dtype:
+  - float32
+  - float32
+  - float32
+  - float32
+  attrs:
+    scale: -1.0
+  value_range:
+  - *id002
+  - *id002
+  - *id008
+  - *id009
+  note: decayed-kv-scan-multi-batch-ragged-float32
+- operator: DecayedKvScan
+  case_id: 8
+  input_shape:
+  - - 4
+    - 6
+    - 2
+    - 4
+  - - 4
+    - 6
+    - 2
+    - 4
+  - - 4
+    - 6
+    - 2
+    - 2
+  - - 4
+    - 6
+    - 2
+  dtype:
+  - float16
+  - float16
+  - float16
+  - float16
+  attrs:
+    scale: 0.1767766952966369
+  value_range:
+  - *id003
+  - *id003
+  - *id010
+  - *id011
+  note: decayed-kv-scan-long-single-batch-float16
+- operator: DecayedKvScan
+  case_id: 9
+  input_shape:
+  - - 1
+    - 10
+    - 3
+    - 7
+  - - 1
+    - 10
+    - 3
+    - 7
+  - - 1
+    - 10
+    - 3
+    - 4
+  - - 1
+    - 10
+    - 3
+  dtype:
+  - bfloat16
+  - bfloat16
+  - bfloat16
+  - bfloat16
+  attrs:
+    scale: 0.0625
+  value_range:
+  - *id004
+  - *id004
+  - *id012
+  - *id013
+  note: decayed-kv-scan-non-power-two-bfloat16
+- operator: DecayedKvScan
+  case_id: 10
+  input_shape:
+  - - 2
+    - 23
+    - 1
+    - 5
+  - - 2
+    - 23
+    - 1
+    - 5
+  - - 2
+    - 23
+    - 1
+    - 7
+  - - 2
+    - 23
+    - 1
+  dtype:
+  - float32
+  - float32
+  - float32
+  - float32
+  attrs:
+    scale: -1.0
+  value_range:
+  - *id005
+  - *id005
+  - *id014
+  - *id015
+  note: decayed-kv-scan-mid-length-float32
+- operator: DecayedKvScan
+  case_id: 11
+  input_shape:
+  - - 3
+    - 7
+    - 2
+    - 8
+  - - 3
+    - 7
+    - 2
+    - 8
+  - - 3
+    - 7
+    - 2
+    - 3
+  - - 3
+    - 7
+    - 2
+  dtype:
+  - float16
+  - float16
+  - float16
+  - float16
+  attrs:
+    scale: 0.1111111111111111
+  value_range:
+  - *id001
+  - *id001
+  - *id006
+  - *id007
+  note: decayed-kv-scan-longer-accumulation-float16
+- operator: DecayedKvScan
+  case_id: 12
+  input_shape:
+  - - 1
+    - 35
+    - 2
+    - 3
+  - - 1
+    - 35
+    - 2
+    - 3
+  - - 1
+    - 35
+    - 2
+    - 6
+  - - 1
+    - 35
+    - 2
+  dtype:
+  - bfloat16
+  - bfloat16
+  - bfloat16
+  - bfloat16
+  attrs:
+    scale: 0.2041241452319315
+  value_range:
+  - *id002
+  - *id002
+  - *id008
+  - *id009
+  note: decayed-kv-scan-prime-time-bfloat16
+- operator: DecayedKvScan
+  case_id: 13
+  input_shape:
+  - - 2
+    - 11
+    - 4
+    - 4
+  - - 2
+    - 11
+    - 4
+    - 4
+  - - 2
+    - 11
+    - 4
+    - 5
+  - - 2
+    - 11
+    - 4
+  dtype:
+  - float32
+  - float32
+  - float32
+  - float32
+  attrs:
+    scale: -1.0
+  value_range:
+  - *id003
+  - *id003
+  - *id010
+  - *id011
+  note: decayed-kv-scan-wide-state-float32
+- operator: DecayedKvScan
+  case_id: 14
+  input_shape:
+  - - 1
+    - 16
+    - 1
+    - 9
+  - - 1
+    - 16
+    - 1
+    - 9
+  - - 1
+    - 16
+    - 1
+    - 8
+  - - 1
+    - 16
+    - 1
+  dtype:
+  - float16
+  - float16
+  - float16
+  - float16
+  attrs:
+    scale: 0.31622776601683794
+  value_range:
+  - *id004
+  - *id004
+  - *id012
+  - *id013
+  note: decayed-kv-scan-attr-nondivisible-float16
+- operator: DecayedKvScan
+  case_id: 15
+  input_shape:
+  - - 3
+    - 3
+    - 3
+    - 5
+  - - 3
+    - 3
+    - 3
+    - 5
+  - - 3
+    - 3
+    - 3
+    - 4
+  - - 3
+    - 3
+    - 3
+  dtype:
+  - bfloat16
+  - bfloat16
+  - bfloat16
+  - bfloat16
+  attrs:
+    scale: 0.2
+  value_range:
+  - *id005
+  - *id005
+  - *id014
+  - *id015
+  note: decayed-kv-scan-short-wide-bfloat16
+- operator: DecayedKvScan
+  case_id: 16
+  input_shape:
+  - - 2
+    - 28
+    - 2
+    - 7
+  - - 2
+    - 28
+    - 2
+    - 7
+  - - 2
+    - 28
+    - 2
+    - 2
+  - - 2
+    - 28
+    - 2
+  dtype:
+  - float32
+  - float32
+  - float32
+  - float32
+  attrs:
+    scale: -1.0
+  value_range:
+  - *id001
+  - *id001
+  - *id006
+  - *id007
+  note: decayed-kv-scan-stress-tail-float32
+- operator: DecayedKvScan
+  case_id: 17
+  input_shape:
+  - - 1
+    - 20
+    - 4
+    - 3
+  - - 1
+    - 20
+    - 4
+    - 3
+  - - 1
+    - 20
+    - 4
+    - 7
+  - - 1
+    - 20
+    - 4
+  dtype:
+  - float16
+  - float16
+  - float16
+  - float16
+  attrs:
+    scale: 0.30151134457776363
+  value_range:
+  - *id002
+  - *id002
+  - *id008
+  - *id009
+  note: decayed-kv-scan-multi-head-mixed-float16
+- operator: DecayedKvScan
+  case_id: 18
+  input_shape:
+  - - 4
+    - 9
+    - 1
+    - 6
+  - - 4
+    - 9
+    - 1
+    - 6
+  - - 4
+    - 9
+    - 1
+    - 3
+  - - 4
+    - 9
+    - 1
+  dtype:
+  - bfloat16
+  - bfloat16
+  - bfloat16
+  - bfloat16
+  attrs:
+    scale: 0.4082482904638631
+  value_range:
+  - *id003
+  - *id003
+  - *id010
+  - *id011
+  note: decayed-kv-scan-unseen-aspect-bfloat16
+- operator: DecayedKvScan
+  case_id: 19
+  input_shape:
+  - - 2
+    - 15
+    - 2
+    - 10
+  - - 2
+    - 15
+    - 2
+    - 10
+  - - 2
+    - 15
+    - 2
+    - 4
+  - - 2
+    - 15
+    - 2
+  dtype:
+  - float32
+  - float32
+  - float32
+  - float32
+  attrs:
+    scale: 0.3333333333333333
+  value_range:
+  - *id004
+  - *id004
+  - *id012
+  - *id013
+  note: decayed-kv-scan-long-odd-float32
+- operator: DecayedKvScan
+  case_id: 20
+  input_shape:
+  - - 1
+    - 39
+    - 3
+    - 4
+  - - 1
+    - 39
+    - 3
+    - 4
+  - - 1
+    - 39
+    - 3
+    - 5
+  - - 1
+    - 39
+    - 3
+  dtype:
+  - float16
+  - float16
+  - float16
+  - float16
+  attrs:
+    scale: -1.0
+  value_range:
+  - *id005
+  - *id005
+  - *id014
+  - *id015
+  note: decayed-kv-scan-micro-batch-wide-float16

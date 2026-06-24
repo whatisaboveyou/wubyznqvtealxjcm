@@ -1,0 +1,51 @@
+operator:
+  name: LoraServingSgmvShrinkPrefillAdapterMajorSegmentBoundaryFp32TinyT346H768R64O792A15
+  category: LoraServing
+  difficulty: L0
+  formula: "LoRA prefill segmented adapter projection"
+  description: "20 public cases vary segment_boundary, adapter_major, and prefill while exercising contract fields [seq_len, lora_indices]. Include a small readable case where seq_len contains adjacent unequal segments; segment boundary token uses only its own lora_indices entry; SGMV seq_len boundaries split contiguous token segments and a boundary token must not leak into the next adapter segment. The reference must numerically check outputs [y_mutated_inplace[T,R]], not only the primary tensor."
+  shape_support: "x[T,H]; weight[N,R,H]; lora_indices[Segments]; seq_len[Segments]; y[T,R]"
+  attrs:
+  - name: scale
+    type: float
+    default: 1.0
+    description: "Attribute from source contract: scale"
+    required: false
+  - name: zero_length_segment_policy
+    type: int
+    default: 1
+    description: "Attribute from source contract: zero_length_segment_policy"
+    required: false
+  - name: adapter_index_policy
+    type: int
+    default: 1
+    description: "Attribute from source contract: adapter_index_policy"
+    required: false
+  inputs:
+  - name: x
+    description: "Source contract input x[T,H]"
+    dtype:
+    - float32
+  - name: weight
+    description: "Source contract input weight[N,R,H]"
+    dtype:
+    - float32
+  - name: lora_indices
+    description: "Source contract input lora_indices[Segments]"
+    dtype:
+    - int32
+  - name: seq_len
+    description: "Source contract input seq_len[Segments]"
+    dtype:
+    - int32
+  - name: y
+    description: "Source contract input y[T,R]"
+    dtype:
+    - float32
+  outputs:
+  - name: y_mutated_inplace
+    description: "Source contract output y_mutated_inplace[T,R]"
+    dtype:
+    - float32
+  schema: lora_serving_sgmv_shrink_prefill_adapter_major_segment_boundary_fp32_tiny_t346_h768_r64_o792_a15(Tensor x, Tensor weight, Tensor lora_indices, Tensor seq_len, Tensor y, float scale=1.0, int zero_length_segment_policy=1, int adapter_index_policy=1) -> Tensor y_mutated_inplace
+  note: Training-ready Level0 serving-contract task with verifier coverage and pruned duplicate signatures.

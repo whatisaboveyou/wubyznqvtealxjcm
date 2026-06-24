@@ -1,0 +1,21 @@
+operator,case_id,input_shape,dtype,attrs,value_range,note
+CausalConv1dSilu,1,"[[1, 10, 5], [5, 1], [5]]","[""float32"", ""float32"", ""float32""]","{""kernel_size"": 1}","[[-0.75, 0.75], [-1.5, 1.5], [-1.0, 1.0]]",causal-conv1d-silu-minimal-boundary-float32
+CausalConv1dSilu,2,"[[2, 15, 7], [7, 2], [7]]","[""float16"", ""float16"", ""float16""]","{""kernel_size"": 2}","[[-1.5, 1.5], [-0.75, 0.75], [-0.25, 0.25]]",causal-conv1d-silu-small-prime-length-float16
+CausalConv1dSilu,3,"[[1, 22, 3], [3, 3], [3]]","[""bfloat16"", ""bfloat16"", ""bfloat16""]","{""kernel_size"": 3}","[[-4.0, 4.0], [-0.75, 0.75], [-0.25, 0.25]]",causal-conv1d-silu-odd-tail-bfloat16
+CausalConv1dSilu,4,"[[3, 9, 11], [11, 5], [11]]","[""float32"", ""float32"", ""float32""]","{""kernel_size"": 5}","[[-0.25, 0.25], [-1.5, 1.5], [-0.25, 0.25]]",causal-conv1d-silu-multi-batch-short-float32
+CausalConv1dSilu,5,"[[1, 37, 4], [4, 7], [4]]","[""float16"", ""float16"", ""float16""]","{""kernel_size"": 7}","[[-1.0, 1.0], [-0.75, 0.75], [-1.0, 1.0]]",causal-conv1d-silu-long-tail-float16
+CausalConv1dSilu,6,"[[2, 6, 13], [13, 3], [13]]","[""bfloat16"", ""bfloat16"", ""bfloat16""]","{""kernel_size"": 3}","[[-0.75, 0.75], [-0.75, 0.75], [-0.25, 0.25]]",causal-conv1d-silu-wide-feature-bfloat16
+CausalConv1dSilu,7,"[[4, 5, 6], [6, 4], [6]]","[""float32"", ""float32"", ""float32""]","{""kernel_size"": 4}","[[-1.5, 1.5], [-1.5, 1.5], [-0.25, 0.25]]",causal-conv1d-silu-multi-batch-ragged-float32
+CausalConv1dSilu,8,"[[1, 48, 9], [9, 5], [9]]","[""float16"", ""float16"", ""float16""]","{""kernel_size"": 5}","[[-4.0, 4.0], [-0.75, 0.75], [-0.25, 0.25]]",causal-conv1d-silu-long-single-batch-float16
+CausalConv1dSilu,9,"[[2, 23, 5], [5, 2], [5]]","[""bfloat16"", ""bfloat16"", ""bfloat16""]","{""kernel_size"": 2}","[[-0.25, 0.25], [-0.75, 0.75], [-1.0, 1.0]]",causal-conv1d-silu-non-power-two-bfloat16
+CausalConv1dSilu,10,"[[3, 14, 8], [8, 6], [8]]","[""float32"", ""float32"", ""float32""]","{""kernel_size"": 6}","[[-1.0, 1.0], [-1.5, 1.5], [-0.25, 0.25]]",causal-conv1d-silu-mid-length-float32
+CausalConv1dSilu,11,"[[1, 64, 7], [7, 9], [7]]","[""float16"", ""float16"", ""float16""]","{""kernel_size"": 9}","[[-0.75, 0.75], [-0.75, 0.75], [-0.25, 0.25]]",causal-conv1d-silu-longer-accumulation-float16
+CausalConv1dSilu,12,"[[2, 31, 3], [3, 3], [3]]","[""bfloat16"", ""bfloat16"", ""bfloat16""]","{""kernel_size"": 3}","[[-1.5, 1.5], [-0.75, 0.75], [-0.25, 0.25]]",causal-conv1d-silu-prime-time-bfloat16
+CausalConv1dSilu,13,"[[1, 17, 16], [16, 5], [16]]","[""float32"", ""float32"", ""float32""]","{""kernel_size"": 5}","[[-4.0, 4.0], [-1.5, 1.5], [-1.0, 1.0]]",causal-conv1d-silu-wide-state-float32
+CausalConv1dSilu,14,"[[4, 8, 10], [10, 7], [10]]","[""float16"", ""float16"", ""float16""]","{""kernel_size"": 7}","[[-0.25, 0.25], [-0.75, 0.75], [-0.25, 0.25]]",causal-conv1d-silu-attr-nondivisible-float16
+CausalConv1dSilu,15,"[[2, 19, 12], [12, 4], [12]]","[""bfloat16"", ""bfloat16"", ""bfloat16""]","{""kernel_size"": 4}","[[-1.0, 1.0], [-0.75, 0.75], [-0.25, 0.25]]",causal-conv1d-silu-short-wide-bfloat16
+CausalConv1dSilu,16,"[[1, 7, 32], [32, 3], [32]]","[""float32"", ""float32"", ""float32""]","{""kernel_size"": 3}","[[-0.75, 0.75], [-1.5, 1.5], [-0.25, 0.25]]",causal-conv1d-silu-stress-tail-float32
+CausalConv1dSilu,17,"[[3, 27, 4], [4, 5], [4]]","[""float16"", ""float16"", ""float16""]","{""kernel_size"": 5}","[[-1.5, 1.5], [-0.75, 0.75], [-1.0, 1.0]]",causal-conv1d-silu-multi-head-mixed-float16
+CausalConv1dSilu,18,"[[2, 11, 17], [17, 2], [17]]","[""bfloat16"", ""bfloat16"", ""bfloat16""]","{""kernel_size"": 2}","[[-4.0, 4.0], [-0.75, 0.75], [-0.25, 0.25]]",causal-conv1d-silu-unseen-aspect-bfloat16
+CausalConv1dSilu,19,"[[1, 53, 6], [6, 8], [6]]","[""float32"", ""float32"", ""float32""]","{""kernel_size"": 8}","[[-0.25, 0.25], [-1.5, 1.5], [-0.25, 0.25]]",causal-conv1d-silu-long-odd-float32
+CausalConv1dSilu,20,"[[2, 3, 24], [24, 3], [24]]","[""float16"", ""float16"", ""float16""]","{""kernel_size"": 3}","[[-1.0, 1.0], [-0.75, 0.75], [-0.25, 0.25]]",causal-conv1d-silu-micro-batch-wide-float16

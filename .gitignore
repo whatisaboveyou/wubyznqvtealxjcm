@@ -1,0 +1,91 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+kernel_meta/
+extra-info/
+fusion_result.json
+
+# Project specific
+benchmark_runs/
+.auto_pipeline/
+upstream/
+skill/
+case_generate/
+.claude/
+CLAUDE.md
+.understand-anything/
+.understand-thing/
+nouse/
+
+# Test reports (generated)
+test/reports/
+test/tmp/
+reports
+cann_bench_project/
+.arts
+# OpenCode 配置
+.opencode/
+
+# 编译日志（runtime 产出）
+_compile_logs/
+
+# msprof profile data — large, runtime-generated under inner/baseline_perf_prof/results/
+inner/baseline_perf_prof/results/msprof_level*/
+
+# torch_ops_extension/ 整个子树:个人 wrapper / 测试工程,不入 cann-bench 主仓.
+# 本地保留,只是 untrack —— xc/dev squash merge 时 master diff 不含此目录.
+torch_ops_extension/
+# 本地辅助文件（个人 working notes / skill / profiling output）
+output/
+SKILL_*.md
+skill_*.md
+待解决问题.md
+docs/superpowers/
+
+# inner/tests/baseline/results/ 是 runtime msprof JSON 落盘点，每次跑都更新
+inner/tests/baseline/results/*.json
+!inner/tests/baseline/results/.gitkeep
+
+# st/ golden-candidate ST output (junit + kernel_eval reports), ST-owned; never the shared build/
+/tests/st/_artifacts/
+/tests/st/_artifacts.*/
+# baseline 采集产出（collect_baseline.py 输出，不入主仓）
+scripts/baseline/output/

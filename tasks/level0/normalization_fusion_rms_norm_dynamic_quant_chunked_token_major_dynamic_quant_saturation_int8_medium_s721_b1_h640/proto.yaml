@@ -1,0 +1,55 @@
+operator:
+  name: NormalizationFusionRmsNormDynamicQuantChunkedTokenMajorDynamicQuantSaturationInt8MediumS721B1H640
+  category: NormalizationFusion
+  difficulty: L0
+  formula: "RMSNorm with dynamic quant output"
+  description: "20 public cases vary dynamic_quant_saturation, token_major, and chunked while exercising contract fields [epsilon, smooth_scale_present]. Include a small readable case where normalized values exceed int8 range before scaling; scale_out records the clipping boundary; RMSNorm output scale reaches an int8 clamp boundary and scale_out must record the clipped dynamic range. The reference must numerically check outputs [y_out[T,D], scale_out[T]], not only the primary tensor."
+  shape_support: "x[T,D]; gamma[D]; smooth_scale[D]?; beta[D]?"
+  attrs:
+  - name: epsilon
+    type: float
+    default: 7e-06
+    description: "Attribute from source contract: epsilon"
+    required: false
+  - name: smooth_scale_present
+    type: int
+    default: 1
+    description: "Attribute from source contract: smooth_scale_present"
+    required: false
+  - name: beta_present
+    type: int
+    default: 1
+    description: "Attribute from source contract: beta_present"
+    required: false
+  inputs:
+  - name: x
+    description: "Source contract input x[T,D]"
+    dtype:
+    - int8
+  - name: gamma
+    description: "Source contract input gamma[D]"
+    dtype:
+    - float32
+  - name: smooth_scale
+    description: "Source contract input smooth_scale[D]?"
+    dtype:
+    - float32
+    required: false
+    nullable: true
+  - name: beta
+    description: "Source contract input beta[D]?"
+    dtype:
+    - float32
+    required: false
+    nullable: true
+  outputs:
+  - name: y_out
+    description: "Source contract output y_out[T,D]"
+    dtype:
+    - int8
+  - name: scale_out
+    description: "Source contract output scale_out[T]"
+    dtype:
+    - float32
+  schema: normalization_fusion_rms_norm_dynamic_quant_chunked_token_major_dynamic_quant_saturation_int8_medium_s721_b1_h640(Tensor x, Tensor gamma, Tensor smooth_scale, Tensor beta, float epsilon=7e-06, int smooth_scale_present=1, int beta_present=1) -> (Tensor y_out, Tensor scale_out)
+  note: Materialized from the Level0 training bank with semantic, non-hash task naming.

@@ -1,0 +1,21 @@
+operator,case_id,input_shape,dtype,attrs,value_range,note
+ChunkedDecaySum,1,"[[1, 12, 4], [1, 12, 4]]","[""float32"", ""float32""]","{""chunk_size"": 5}","[[-0.75, 0.75], [-2.5, -0.05]]",chunked-decay-sum-minimal-boundary-float32
+ChunkedDecaySum,2,"[[2, 17, 9], [2, 17, 9]]","[""float16"", ""float16""]","{""chunk_size"": 4}","[[-1.5, 1.5], [-0.25, 0.25]]",chunked-decay-sum-small-prime-length-float16
+ChunkedDecaySum,3,"[[1, 28, 5], [1, 28, 5]]","[""bfloat16"", ""bfloat16""]","{""chunk_size"": 7}","[[-4.0, 4.0], [-4.0, -1.0]]",chunked-decay-sum-odd-tail-bfloat16
+ChunkedDecaySum,4,"[[3, 10, 7], [3, 10, 7]]","[""float32"", ""float32""]","{""chunk_size"": 3}","[[-0.25, 0.25], [0.01, 0.35]]",chunked-decay-sum-multi-batch-short-float32
+ChunkedDecaySum,5,"[[1, 45, 3], [1, 45, 3]]","[""float16"", ""float16""]","{""chunk_size"": 8}","[[-1.0, 1.0], [-1.0, 0.0]]",chunked-decay-sum-long-tail-float16
+ChunkedDecaySum,6,"[[2, 8, 15], [2, 8, 15]]","[""bfloat16"", ""bfloat16""]","{""chunk_size"": 6}","[[-0.75, 0.75], [-2.5, -0.05]]",chunked-decay-sum-wide-feature-bfloat16
+ChunkedDecaySum,7,"[[4, 6, 5], [4, 6, 5]]","[""float32"", ""float32""]","{""chunk_size"": 2}","[[-1.5, 1.5], [-0.25, 0.25]]",chunked-decay-sum-multi-batch-ragged-float32
+ChunkedDecaySum,8,"[[1, 52, 8], [1, 52, 8]]","[""float16"", ""float16""]","{""chunk_size"": 9}","[[-4.0, 4.0], [-4.0, -1.0]]",chunked-decay-sum-long-single-batch-float16
+ChunkedDecaySum,9,"[[2, 25, 6], [2, 25, 6]]","[""bfloat16"", ""bfloat16""]","{""chunk_size"": 5}","[[-0.25, 0.25], [0.01, 0.35]]",chunked-decay-sum-non-power-two-bfloat16
+ChunkedDecaySum,10,"[[3, 16, 9], [3, 16, 9]]","[""float32"", ""float32""]","{""chunk_size"": 4}","[[-1.0, 1.0], [-1.0, 0.0]]",chunked-decay-sum-mid-length-float32
+ChunkedDecaySum,11,"[[1, 63, 4], [1, 63, 4]]","[""float16"", ""float16""]","{""chunk_size"": 11}","[[-0.75, 0.75], [-2.5, -0.05]]",chunked-decay-sum-longer-accumulation-float16
+ChunkedDecaySum,12,"[[2, 29, 5], [2, 29, 5]]","[""bfloat16"", ""bfloat16""]","{""chunk_size"": 7}","[[-1.5, 1.5], [-0.25, 0.25]]",chunked-decay-sum-prime-time-bfloat16
+ChunkedDecaySum,13,"[[1, 18, 18], [1, 18, 18]]","[""float32"", ""float32""]","{""chunk_size"": 6}","[[-4.0, 4.0], [-4.0, -1.0]]",chunked-decay-sum-wide-state-float32
+ChunkedDecaySum,14,"[[4, 9, 7], [4, 9, 7]]","[""float16"", ""float16""]","{""chunk_size"": 5}","[[-0.25, 0.25], [0.01, 0.35]]",chunked-decay-sum-attr-nondivisible-float16
+ChunkedDecaySum,15,"[[2, 21, 11], [2, 21, 11]]","[""bfloat16"", ""bfloat16""]","{""chunk_size"": 3}","[[-1.0, 1.0], [-1.0, 0.0]]",chunked-decay-sum-short-wide-bfloat16
+ChunkedDecaySum,16,"[[1, 5, 28], [1, 5, 28]]","[""float32"", ""float32""]","{""chunk_size"": 4}","[[-0.75, 0.75], [-2.5, -0.05]]",chunked-decay-sum-stress-tail-float32
+ChunkedDecaySum,17,"[[3, 31, 3], [3, 31, 3]]","[""float16"", ""float16""]","{""chunk_size"": 10}","[[-1.5, 1.5], [-0.25, 0.25]]",chunked-decay-sum-multi-head-mixed-float16
+ChunkedDecaySum,18,"[[2, 13, 14], [2, 13, 14]]","[""bfloat16"", ""bfloat16""]","{""chunk_size"": 8}","[[-4.0, 4.0], [-4.0, -1.0]]",chunked-decay-sum-unseen-aspect-bfloat16
+ChunkedDecaySum,19,"[[1, 55, 5], [1, 55, 5]]","[""float32"", ""float32""]","{""chunk_size"": 12}","[[-0.25, 0.25], [0.01, 0.35]]",chunked-decay-sum-long-odd-float32
+ChunkedDecaySum,20,"[[2, 4, 22], [2, 4, 22]]","[""float16"", ""float16""]","{""chunk_size"": 7}","[[-1.0, 1.0], [-1.0, 0.0]]",chunked-decay-sum-micro-batch-wide-float16

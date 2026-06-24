@@ -1,0 +1,76 @@
+operator:
+  name: DiffusionSparseAttentionBsaSparseAttentionV3ChunkedGridThwRfv3ProtectFirstFrameFp16ManyHeadsS1536B3Heads4Hd48Bs32
+  category: DiffusionSparseAttention
+  difficulty: L0
+  formula: "RFv3 block-sparse attention rearrange"
+  description: "20 public cases vary rfv3_protect_first_frame, grid_thw, and chunked while exercising contract fields [cached_mask, new_mask, protect_first_frame, latent_shape_q, latent_shape_k]. Include a small readable case where protect_first_frame is true with grid_thw multi-frame input; new_mask keeps first-frame blocks dense while later frames are sparse; RFv3 protect_first_frame keeps the first frame dense while later frames use generated sparse mask blocks. The reference must numerically check outputs [out[B,H,S,Dv], new_mask[B,H,QBlk,KBlk]], not only the primary tensor."
+  shape_support: "query[B,H,S,D]; key[B,H,S,D]; value[B,H,S,Dv]; cached_mask[B,H,QBlk,KBlk]?; latent_shape_q[3]; latent_shape_k[3]; txt_len"
+  attrs:
+  - name: txt_len
+    type: int
+    default: 383
+    description: "Scalar contract field from source spec: txt_len"
+    required: false
+  - name: pool_size
+    type: int
+    default: 4
+    description: "Attribute from source contract: pool_size"
+    required: false
+  - name: sparsity
+    type: float
+    default: 0.0
+    description: "Attribute from source contract: sparsity"
+    required: false
+  - name: scale
+    type: float
+    default: 0.0
+    description: "Attribute from source contract: scale"
+    required: false
+  - name: input_layout
+    type: int
+    default: 0
+    description: "Attribute from source contract: input_layout"
+    required: false
+  - name: protect_first_frame
+    type: int
+    default: 0
+    description: "Attribute from source contract: protect_first_frame"
+    required: false
+  inputs:
+  - name: query
+    description: "Source contract input query[B,H,S,D]"
+    dtype:
+    - float16
+  - name: key
+    description: "Source contract input key[B,H,S,D]"
+    dtype:
+    - float16
+  - name: value
+    description: "Source contract input value[B,H,S,Dv]"
+    dtype:
+    - float16
+  - name: cached_mask
+    description: "Source contract input cached_mask[B,H,QBlk,KBlk]?"
+    dtype:
+    - int32
+    required: false
+    nullable: true
+  - name: latent_shape_q
+    description: "Source contract input latent_shape_q[3]"
+    dtype:
+    - int32
+  - name: latent_shape_k
+    description: "Source contract input latent_shape_k[3]"
+    dtype:
+    - int32
+  outputs:
+  - name: out
+    description: "Source contract output out[B,H,S,Dv]"
+    dtype:
+    - float16
+  - name: new_mask
+    description: "Source contract output new_mask[B,H,QBlk,KBlk]"
+    dtype:
+    - int32
+  schema: diffusion_sparse_attention_bsa_sparse_attention_v3_chunked_grid_thw_rfv3_protect_first_frame_fp16_many_heads_s1536_b3_heads4_hd48_bs32(Tensor query, Tensor key, Tensor value, Tensor cached_mask, Tensor latent_shape_q, Tensor latent_shape_k, int txt_len=383, int pool_size=4, float sparsity=0.0, float scale=0.0, int input_layout=0, int protect_first_frame=0) -> (Tensor out, Tensor new_mask)
+  note: Materialized from the Level0 training bank with semantic, non-hash task naming.

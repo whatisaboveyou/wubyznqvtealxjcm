@@ -1,0 +1,33 @@
+operator:
+  name: DsaSparseIndexIndexerCompressEpilogV2DecodeSlotMajorDuplicateSlotMappingBf16LargeT588Bs32
+  category: DsaSparseIndex
+  difficulty: L0
+  formula: "indexer compression epilog with DSA metadata"
+  description: "20 public cases vary duplicate_slot_mapping, slot_major, and decode while exercising contract fields [slot_mapping]. Include a small readable case where slot_mapping contains duplicate slot ids; mutated cache slot contents follow deterministic duplicate handling; two tokens map to the same compression slot and the mutated in-place cache must follow deterministic overwrite semantics. The reference must numerically check outputs [indexer_compress_cache_mutated_inplace[Slots,Group,D]], not only the primary tensor."
+  shape_support: "indexer_compress_cache[Slots,Group,D]; x[T,Group,D]; slot_mapping[T]"
+  attrs:
+  - name: layout
+    type: int
+    default: 3
+    description: "Attribute from source contract: layout"
+    required: false
+  inputs:
+  - name: indexer_compress_cache
+    description: "Source contract input indexer_compress_cache[Slots,Group,D]"
+    dtype:
+    - bfloat16
+  - name: x
+    description: "Source contract input x[T,Group,D]"
+    dtype:
+    - bfloat16
+  - name: slot_mapping
+    description: "Source contract input slot_mapping[T]"
+    dtype:
+    - int32
+  outputs:
+  - name: indexer_compress_cache_mutated_inplace
+    description: "Source contract output indexer_compress_cache_mutated_inplace[Slots,Group,D]"
+    dtype:
+    - bfloat16
+  schema: dsa_sparse_index_indexer_compress_epilog_v2_decode_slot_major_duplicate_slot_mapping_bf16_large_t588_bs32(Tensor indexer_compress_cache, Tensor x, Tensor slot_mapping, int layout=3) -> Tensor indexer_compress_cache_mutated_inplace
+  note: Materialized from the Level0 training bank with semantic, non-hash task naming.

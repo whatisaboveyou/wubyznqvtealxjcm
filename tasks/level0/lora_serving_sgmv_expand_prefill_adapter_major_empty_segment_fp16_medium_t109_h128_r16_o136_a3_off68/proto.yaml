@@ -1,0 +1,46 @@
+operator:
+  name: LoraServingSgmvExpandPrefillAdapterMajorEmptySegmentFp16MediumT109H128R16O136A3Off68
+  category: LoraServing
+  difficulty: L0
+  formula: "LoRA prefill segmented output update"
+  description: "20 public cases vary empty_segment, adapter_major, and prefill while exercising contract fields [seq_len, lora_indices, y]. Include a small readable case where seq_len contains a zero-length segment; lora_indices for adjacent non-empty segments remain isolated; a segment has seq_len zero and lora_indices for neighboring segments must not leak across the empty interval. The reference must numerically check outputs [y_mutated_or_out[T,O]], not only the primary tensor."
+  shape_support: "x[T,R]; weight[N,O,R]; lora_indices[Segments]; seq_len[Segments]; y[T,O]"
+  attrs:
+  - name: slice_offset
+    type: int
+    default: 68
+    description: "Attribute from source contract: slice_offset"
+    required: false
+  - name: slice_size
+    type: int
+    default: 68
+    description: "Attribute from source contract: slice_size"
+    required: false
+  inputs:
+  - name: x
+    description: "Source contract input x[T,R]"
+    dtype:
+    - float16
+  - name: weight
+    description: "Source contract input weight[N,O,R]"
+    dtype:
+    - float16
+  - name: lora_indices
+    description: "Source contract input lora_indices[Segments]"
+    dtype:
+    - int32
+  - name: seq_len
+    description: "Source contract input seq_len[Segments]"
+    dtype:
+    - int32
+  - name: y
+    description: "Source contract input y[T,O]"
+    dtype:
+    - float16
+  outputs:
+  - name: y_mutated_or_out
+    description: "Source contract output y_mutated_or_out[T,O]"
+    dtype:
+    - float16
+  schema: lora_serving_sgmv_expand_prefill_adapter_major_empty_segment_fp16_medium_t109_h128_r16_o136_a3_off68(Tensor x, Tensor weight, Tensor lora_indices, Tensor seq_len, Tensor y, int slice_offset=68, int slice_size=68) -> Tensor y_mutated_or_out
+  note: Training-ready Level0 serving-contract task with verifier coverage and pruned duplicate signatures.

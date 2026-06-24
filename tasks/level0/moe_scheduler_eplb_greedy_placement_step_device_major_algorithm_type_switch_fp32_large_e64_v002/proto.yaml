@@ -1,0 +1,78 @@
+operator:
+  name: MoeSchedulerEplbGreedyPlacementStepDeviceMajorAlgorithmTypeSwitchFp32LargeE64V002
+  category: MoeScheduler
+  difficulty: L0
+  formula: expert parallel load-balancing placement
+  description: 20 public cases vary algorithm_type_switch, device_major, and placement_step
+    while exercising contract fields [algorithm_type, device_indices, local_expert_indices,
+    expert_trans_tensor]. Include a small readable case where algorithm_type toggles
+    the CPU greedy load-ordering policy; even values select heaviest-device-first
+    ordering and odd values select lightest-device-first ordering; expert_trans_tensor
+    and device_indices follow that load-order policy. The reference must numerically
+    check outputs [update_flag, device_indices[Moves], local_expert_indices[Moves]],
+    not only the primary tensor.
+  shape_support: response_device_token_counts[Devices,E]; device_to_expert[Devices,E];
+    world_size; expert_num; max_move; redundant
+  attrs:
+  - name: world_size
+    type: int
+    default: 3
+    description: 'Scalar contract field from source spec: world_size'
+    required: false
+  - name: expert_num
+    type: int
+    default: 20
+    description: 'Scalar contract field from source spec: expert_num'
+    required: false
+  - name: max_move
+    type: int
+    default: 3
+    description: 'Scalar contract field from source spec: max_move'
+    required: false
+  - name: redundant
+    type: int
+    default: 0
+    description: 'Scalar contract field from source spec: redundant'
+    required: false
+  - name: algorithm_type
+    type: int
+    default: 33
+    description: CPU greedy ordering policy id; even values choose heaviest-device-first,
+      odd values choose lightest-device-first.
+    required: false
+  inputs:
+  - name: response_device_token_counts
+    description: Source contract input response_device_token_counts[Devices,E]
+    dtype:
+    - int32
+  - name: device_to_expert
+    description: Integer expert id mapping input device_to_expert[Devices,E]
+    dtype:
+    - int32
+  outputs:
+  - name: update_flag
+    description: Source contract output update_flag
+    dtype:
+    - int32
+  - name: device_indices
+    description: Source contract output device_indices[Moves]
+    dtype:
+    - int32
+  - name: local_expert_indices
+    description: Source contract output local_expert_indices[Moves]
+    dtype:
+    - int32
+  - name: local_expert_list
+    description: Source contract output local_expert_list[Devices,E]
+    dtype:
+    - int32
+  - name: expert_trans_tensor
+    description: Source contract output expert_trans_tensor[Moves,3]
+    dtype:
+    - int32
+  schema: moe_scheduler_eplb_greedy_placement_step_device_major_algorithm_type_switch_fp32_large_e64_v002(Tensor
+    response_device_token_counts, Tensor device_to_expert, int world_size=3, int expert_num=20,
+    int max_move=3, int redundant=0, int algorithm_type=1) -> (Tensor update_flag,
+    Tensor device_indices, Tensor local_expert_indices, Tensor local_expert_list,
+    Tensor expert_trans_tensor)
+  note: Materialized from the Level0 training bank with semantic, non-hash task naming.

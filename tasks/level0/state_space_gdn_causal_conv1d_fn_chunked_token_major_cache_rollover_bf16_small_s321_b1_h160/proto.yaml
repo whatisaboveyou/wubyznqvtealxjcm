@@ -1,0 +1,68 @@
+operator:
+  name: StateSpaceGdnCausalConv1dFnChunkedTokenMajorCacheRolloverBf16SmallS321B1H160
+  category: StateSpaceGdn
+  difficulty: L0
+  formula: "Mamba causal convolution front-end"
+  description: "20 public cases vary cache_rollover, token_major, and chunked while exercising contract fields [x, conv_states, cache_indices, has_initial_state, query_start_loc]. Include a small readable case where cache_indices selects an existing conv_states slot; conv_states_mutated_inplace rolls in the newest token while preserving Width-1 history; the convolution cache shifts by one token and preserves exactly kernel_size-1 previous values. The reference must numerically check outputs [y[B,C,S]|y[C,CuS], conv_states_mutated_inplace[Slots,C,Width-1]?], not only the primary tensor."
+  shape_support: "x[B,C,S]|x[C,CuS]; weight[C,Width]; bias[C]?; conv_states[Slots,C,Width-1]?; has_initial_state[B]?; cache_indices[B]?; query_start_loc[B+1]?"
+  attrs:
+  - name: activation
+    type: int
+    default: 1
+    description: "Attribute from source contract: activation"
+    required: false
+  - name: pad_slot_id
+    type: int
+    default: 1
+    description: "Attribute from source contract: pad_slot_id"
+    required: false
+  inputs:
+  - name: x
+    description: "Source contract input x[B,C,S]|x[C,CuS]"
+    dtype:
+    - bfloat16
+  - name: weight
+    description: "Source contract input weight[C,Width]"
+    dtype:
+    - bfloat16
+  - name: bias
+    description: "Source contract input bias[C]?"
+    dtype:
+    - float32
+    required: false
+    nullable: true
+  - name: conv_states
+    description: "Source contract input conv_states[Slots,C,Width-1]?"
+    dtype:
+    - bfloat16
+    required: false
+    nullable: true
+  - name: has_initial_state
+    description: "Source contract input has_initial_state[B]?"
+    dtype:
+    - bfloat16
+    required: false
+    nullable: true
+  - name: cache_indices
+    description: "Source contract input cache_indices[B]?"
+    dtype:
+    - int32
+    required: false
+    nullable: true
+  - name: query_start_loc
+    description: "Source contract input query_start_loc[B+1]?"
+    dtype:
+    - bfloat16
+    required: false
+    nullable: true
+  outputs:
+  - name: y
+    description: "Source contract output y[B,C,S]|y[C,CuS]"
+    dtype:
+    - bfloat16
+  - name: conv_states_mutated_inplace
+    description: "Source contract output conv_states_mutated_inplace[Slots,C,Width-1]?"
+    dtype:
+    - bfloat16
+  schema: state_space_gdn_causal_conv1d_fn_chunked_token_major_cache_rollover_bf16_small_s321_b1_h160(Tensor x, Tensor weight, Tensor bias, Tensor conv_states, Tensor has_initial_state, Tensor cache_indices, Tensor query_start_loc, int activation=1, int pad_slot_id=1) -> (Tensor y, Tensor conv_states_mutated_inplace)
+  note: Training-ready Level0 serving-contract task with verifier coverage and pruned duplicate signatures.

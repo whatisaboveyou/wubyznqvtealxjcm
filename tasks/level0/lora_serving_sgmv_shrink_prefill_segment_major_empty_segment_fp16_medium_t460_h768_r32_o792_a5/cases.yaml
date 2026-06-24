@@ -1,0 +1,161 @@
+cases:
+- operator: LoraServingSgmvShrinkPrefillSegmentMajorEmptySegmentFp16MediumT460H768R32O792A5
+  case_id: 1
+  input_shape: [[459, 768], [5, 32, 768], [6], [6], [459, 32]]
+  dtype: ["float16", "float16", "int32", "int32", "float16"]
+  attrs: {"scale": 1, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [0, 92], [-0.25, 0.25]]
+  input_values: [null, null, [1, 2, 3, 4, 0, 1], [0, 92, 92, 92, 92, 91], null]
+  note: "empty_segment-case-1-repaired-1-segment-values"
+- operator: LoraServingSgmvShrinkPrefillSegmentMajorEmptySegmentFp16MediumT460H768R32O792A5
+  case_id: 2
+  input_shape: [[460, 768], [5, 32, 768], [6], [6], [460, 32]]
+  dtype: ["float16", "float16", "int32", "int32", "float16"]
+  attrs: {"scale": 1, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [0, 92], [-0.25, 0.25]]
+  input_values: [null, null, [2, 3, 4, 0, 1, 2], [92, 0, 92, 92, 92, 92], null]
+  note: "empty_segment-case-2-repaired-2-segment-values"
+- operator: LoraServingSgmvShrinkPrefillSegmentMajorEmptySegmentFp16MediumT460H768R32O792A5
+  case_id: 3
+  input_shape: [[461, 768], [5, 32, 768], [6], [6], [461, 32]]
+  dtype: ["float16", "float16", "int32", "int32", "float16"]
+  attrs: {"scale": 1, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [0, 93], [-0.25, 0.25]]
+  input_values: [null, null, [3, 4, 0, 1, 2, 3], [93, 92, 0, 92, 92, 92], null]
+  note: "empty_segment-case-3-repaired-3-segment-values"
+- operator: LoraServingSgmvShrinkPrefillSegmentMajorEmptySegmentFp16MediumT460H768R32O792A5
+  case_id: 4
+  input_shape: [[462, 768], [5, 32, 768], [6], [6], [462, 32]]
+  dtype: ["float16", "float16", "int32", "int32", "float16"]
+  attrs: {"scale": 1, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [0, 93], [-0.25, 0.25]]
+  input_values: [null, null, [4, 0, 1, 2, 3, 4], [93, 93, 92, 0, 92, 92], null]
+  note: "empty_segment-case-4-repaired-4-segment-values"
+- operator: LoraServingSgmvShrinkPrefillSegmentMajorEmptySegmentFp16MediumT460H768R32O792A5
+  case_id: 5
+  input_shape: [[458, 768], [5, 32, 768], [6], [6], [458, 32]]
+  dtype: ["float16", "float16", "int32", "int32", "float16"]
+  attrs: {"scale": 1, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [0, 92], [-0.25, 0.25]]
+  input_values: [null, null, [0, 1, 2, 3, 4, 0], [92, 92, 92, 91, 0, 91], null]
+  note: "empty_segment-case-5-repaired-5-segment-values"
+- operator: LoraServingSgmvShrinkPrefillSegmentMajorEmptySegmentFp16MediumT460H768R32O792A5
+  case_id: 6
+  input_shape: [[460, 768], [5, 32, 768], [6], [6], [460, 32]]
+  dtype: ["float16", "float16", "int32", "int32", "float16"]
+  attrs: {"scale": 1.06, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [0, 92], [-0.25, 0.25]]
+  input_values: [null, null, [1, 2, 3, 4, 0, 1], [92, 92, 92, 92, 92, 0], null]
+  note: "empty_segment-case-6-repaired-6-segment-values"
+- operator: LoraServingSgmvShrinkPrefillSegmentMajorEmptySegmentFp16MediumT460H768R32O792A5
+  case_id: 7
+  input_shape: [[463, 768], [5, 32, 768], [6], [6], [463, 32]]
+  dtype: ["float16", "float16", "int32", "int32", "float16"]
+  attrs: {"scale": 1.018, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [0, 93], [-0.25, 0.25]]
+  input_values: [null, null, [2, 3, 4, 0, 1, 2], [0, 93, 93, 93, 92, 92], null]
+  note: "empty_segment-case-7-repaired-7-segment-values"
+- operator: LoraServingSgmvShrinkPrefillSegmentMajorEmptySegmentFp16MediumT460H768R32O792A5
+  case_id: 8
+  input_shape: [[462, 768], [5, 32, 768], [6], [6], [462, 32]]
+  dtype: ["float16", "float16", "int32", "int32", "float16"]
+  attrs: {"scale": 1.01, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [0, 93], [-0.25, 0.25]]
+  input_values: [null, null, [3, 4, 0, 1, 2, 3], [93, 0, 93, 92, 92, 92], null]
+  note: "empty_segment-case-8-repaired-8-segment-values"
+- operator: LoraServingSgmvShrinkPrefillSegmentMajorEmptySegmentFp16MediumT460H768R32O792A5
+  case_id: 9
+  input_shape: [[463, 768], [5, 32, 768], [6], [6], [463, 32]]
+  dtype: ["float16", "float16", "int32", "int32", "float16"]
+  attrs: {"scale": 1.02, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [0, 93], [-0.25, 0.25]]
+  input_values: [null, null, [4, 0, 1, 2, 3, 4], [93, 93, 0, 93, 92, 92], null]
+  note: "empty_segment-case-9-repaired-9-segment-values"
+- operator: LoraServingSgmvShrinkPrefillSegmentMajorEmptySegmentFp16MediumT460H768R32O792A5
+  case_id: 10
+  input_shape: [[459, 768], [5, 32, 768], [6], [6], [459, 32]]
+  dtype: ["float16", "float16", "int32", "int32", "float16"]
+  attrs: {"scale": 1.03, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [0, 92], [-0.25, 0.25]]
+  input_values: [null, null, [0, 1, 2, 3, 4, 0], [92, 92, 92, 0, 92, 91], null]
+  note: "empty_segment-case-10-repaired-10-segment-values"
+- operator: LoraServingSgmvShrinkPrefillSegmentMajorEmptySegmentFp16MediumT460H768R32O792A5
+  case_id: 11
+  input_shape: [[461, 768], [5, 32, 768], [6], [6], [461, 32]]
+  dtype: ["float16", "float16", "int32", "int32", "float16"]
+  attrs: {"scale": 1.04, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [0, 93], [-0.25, 0.25]]
+  input_values: [null, null, [1, 2, 3, 4, 0, 1], [93, 92, 92, 92, 0, 92], null]
+  note: "empty_segment-case-11-repaired-11-segment-values"
+- operator: LoraServingSgmvShrinkPrefillSegmentMajorEmptySegmentFp16MediumT460H768R32O792A5
+  case_id: 12
+  input_shape: [[462, 768], [5, 32, 768], [6], [6], [462, 32]]
+  dtype: ["float16", "float16", "int32", "int32", "float16"]
+  attrs: {"scale": 1.05, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [0, 93], [-0.25, 0.25]]
+  input_values: [null, null, [2, 3, 4, 0, 1, 2], [93, 93, 92, 92, 92, 0], null]
+  note: "empty_segment-case-12-repaired-12-segment-values"
+- operator: LoraServingSgmvShrinkPrefillSegmentMajorEmptySegmentFp16MediumT460H768R32O792A5
+  case_id: 13
+  input_shape: [[463, 768], [5, 32, 768], [6], [6], [463, 32]]
+  dtype: ["float16", "float16", "int32", "int32", "float16"]
+  attrs: {"scale": 1.06, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [0, 93], [-0.25, 0.25]]
+  input_values: [null, null, [3, 4, 0, 1, 2, 3], [0, 93, 93, 93, 92, 92], null]
+  note: "empty_segment-case-13-repaired-13-segment-values"
+- operator: LoraServingSgmvShrinkPrefillSegmentMajorEmptySegmentFp16MediumT460H768R32O792A5
+  case_id: 14
+  input_shape: [[464, 768], [5, 32, 768], [6], [6], [464, 32]]
+  dtype: ["float16", "float16", "int32", "int32", "float16"]
+  attrs: {"scale": 1, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [0, 93], [-0.25, 0.25]]
+  input_values: [null, null, [4, 0, 1, 2, 3, 4], [93, 0, 93, 93, 93, 92], null]
+  note: "empty_segment-case-14-repaired-14-segment-values"
+- operator: LoraServingSgmvShrinkPrefillSegmentMajorEmptySegmentFp16MediumT460H768R32O792A5
+  case_id: 15
+  input_shape: [[460, 768], [5, 32, 768], [6], [6], [460, 32]]
+  dtype: ["float16", "float16", "int32", "int32", "float16"]
+  attrs: {"scale": 1.01, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [0, 92], [-0.25, 0.25]]
+  input_values: [null, null, [0, 1, 2, 3, 4, 0], [92, 92, 0, 92, 92, 92], null]
+  note: "empty_segment-case-15-repaired-15-segment-values"
+- operator: LoraServingSgmvShrinkPrefillSegmentMajorEmptySegmentFp16MediumT460H768R32O792A5
+  case_id: 16
+  input_shape: [[462, 768], [5, 32, 768], [6], [6], [462, 32]]
+  dtype: ["float16", "float16", "int32", "int32", "float16"]
+  attrs: {"scale": 1.02, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [0, 93], [-0.25, 0.25]]
+  input_values: [null, null, [1, 2, 3, 4, 0, 1], [93, 93, 92, 0, 92, 92], null]
+  note: "empty_segment-case-16-repaired-16-segment-values"
+- operator: LoraServingSgmvShrinkPrefillSegmentMajorEmptySegmentFp16MediumT460H768R32O792A5
+  case_id: 17
+  input_shape: [[463, 768], [5, 32, 768], [6], [6], [463, 32]]
+  dtype: ["float16", "float16", "int32", "int32", "float16"]
+  attrs: {"scale": 1.03, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [0, 93], [-0.25, 0.25]]
+  input_values: [null, null, [2, 3, 4, 0, 1, 2], [93, 93, 93, 92, 0, 92], null]
+  note: "empty_segment-case-17-repaired-17-segment-values"
+- operator: LoraServingSgmvShrinkPrefillSegmentMajorEmptySegmentFp16MediumT460H768R32O792A5
+  case_id: 18
+  input_shape: [[464, 768], [5, 32, 768], [6], [6], [464, 32]]
+  dtype: ["float16", "float16", "int32", "int32", "float16"]
+  attrs: {"scale": 1.04, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [0, 93], [-0.25, 0.25]]
+  input_values: [null, null, [3, 4, 0, 1, 2, 3], [93, 93, 93, 93, 92, 0], null]
+  note: "empty_segment-case-18-repaired-18-segment-values"
+- operator: LoraServingSgmvShrinkPrefillSegmentMajorEmptySegmentFp16MediumT460H768R32O792A5
+  case_id: 19
+  input_shape: [[465, 768], [5, 32, 768], [6], [6], [465, 32]]
+  dtype: ["float16", "float16", "int32", "int32", "float16"]
+  attrs: {"scale": 1.05, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [0, 93], [-0.25, 0.25]]
+  input_values: [null, null, [4, 0, 1, 2, 3, 4], [0, 93, 93, 93, 93, 93], null]
+  note: "empty_segment-case-19-repaired-19-segment-values"
+- operator: LoraServingSgmvShrinkPrefillSegmentMajorEmptySegmentFp16MediumT460H768R32O792A5
+  case_id: 20
+  input_shape: [[461, 768], [5, 32, 768], [6], [6], [461, 32]]
+  dtype: ["float16", "float16", "int32", "int32", "float16"]
+  attrs: {"scale": 1.06, "zero_length_segment_policy": 1, "adapter_index_policy": 1}
+  value_range: [[-0.25, 0.25], [-0.25, 0.25], [0, 4], [0, 93], [-0.25, 0.25]]
+  input_values: [null, null, [0, 1, 2, 3, 4, 0], [93, 0, 92, 92, 92, 92], null]
+  note: "empty_segment-case-20-repaired-20-segment-values"
